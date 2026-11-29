@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-30",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 Liverpool players with the most Premier League goal contributions",
+  "note": "PL only · goals + assists combined · ranked by total contributions",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mohamed Salah",
+      "detail": "284 contributions",
+      "accept": [
+        "mohamed salah",
+        "salah",
+        "mo salah",
+        "mohammed salah"
+      ]
+    },
+    {
+      "display": "Steven Gerrard",
+      "detail": "210 contributions",
+      "accept": [
+        "steven gerrard",
+        "gerrard",
+        "stevie g",
+        "stevie gerrard"
+      ]
+    },
+    {
+      "display": "Robbie Fowler",
+      "detail": "158 contributions",
+      "accept": [
+        "robbie fowler",
+        "fowler",
+        "god"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "148 contributions",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Roberto Firmino",
+      "detail": "132 contributions",
+      "accept": [
+        "roberto firmino",
+        "firmino",
+        "bobby firmino"
+      ]
+    },
+    {
+      "display": "Sadio Mané",
+      "detail": "120 contributions",
+      "accept": [
+        "sadio mane",
+        "sadio mané",
+        "mane",
+        "mané"
+      ]
+    },
+    {
+      "display": "Steve McManaman",
+      "detail": "99 contributions",
+      "accept": [
+        "steve mcmanaman",
+        "mcmanaman",
+        "steve macmanaman"
+      ]
+    },
+    {
+      "display": "Luis Suárez",
+      "detail": "91 contributions",
+      "accept": [
+        "luis suarez",
+        "luis suárez",
+        "suarez",
+        "suárez"
+      ]
+    },
+    {
+      "display": "Trent Alexander-Arnold",
+      "detail": "82 contributions",
+      "accept": [
+        "trent alexander-arnold",
+        "alexander-arnold",
+        "trent",
+        "taa",
+        "alexander arnold",
+        "trent alexander arnold",
+        "trent arnold"
+      ]
+    },
+    {
+      "display": "Dirk Kuyt",
+      "detail": "78 contributions",
+      "accept": [
+        "dirk kuyt",
+        "kuyt"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.statmuse.com/fc (career Premier League goals + assists per club, incl. 2026-27 to 28 Nov 2026)"
+    ],
+    "cutoff": "2026-11-28",
+    "format": "Premier League only, goals + assists combined for that club, ranked by total."
+  }
+}
