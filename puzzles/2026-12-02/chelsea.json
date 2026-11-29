@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-02",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the last 10 different players assigned Chelsea's No. 8 shirt in the Premier League squad-number era",
+  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Enzo Fernández",
+      "detail": "2023-present",
+      "accept": [
+        "enzo",
+        "enzo fernandez",
+        "enzo fernández",
+        "fernandez",
+        "fernández"
+      ]
+    },
+    {
+      "display": "Mateo Kovačić",
+      "detail": "2021-2023",
+      "accept": [
+        "kovacic",
+        "kovačić",
+        "mateo",
+        "mateo kovacic",
+        "mateo kovačić"
+      ]
+    },
+    {
+      "display": "Ross Barkley",
+      "detail": "2018-2021",
+      "accept": [
+        "barkley",
+        "ross barkley"
+      ]
+    },
+    {
+      "display": "Oscar",
+      "detail": "2014-2017",
+      "accept": [
+        "oscar",
+        "oscar dos santos"
+      ]
+    },
+    {
+      "display": "Frank Lampard",
+      "detail": "2001-2014",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "Gustavo Poyet",
+      "detail": "1997-2001",
+      "accept": [
+        "gus poyet",
+        "gustavo poyet",
+        "poyet"
+      ]
+    },
+    {
+      "display": "Andy Myers",
+      "detail": "1996-1997",
+      "accept": [
+        "andy myers",
+        "myers"
+      ]
+    },
+    {
+      "display": "Mark Hughes",
+      "detail": "1995-1996",
+      "accept": [
+        "hughes",
+        "mark hughes",
+        "sparky"
+      ]
+    },
+    {
+      "display": "Paul Furlong",
+      "detail": "1994-1995",
+      "accept": [
+        "furlong",
+        "paul furlong"
+      ]
+    },
+    {
+      "display": "Damian Matthew",
+      "detail": "1993-1994",
+      "accept": [
+        "damian matthew",
+        "matthew"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "Historical squad-number records",
+      "Transfermarkt",
+      "MyFootballFacts",
+      "Official club squad announcements",
+      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
+    ],
+    "cutoff": "2026-11-28",
+    "shirtNumber": 8,
+    "eleventhPlaceCheck": "None. These ten are the only holders of Chelsea's No. 8 in the squad-number era.",
+    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
+    "checks": [
+      "Gustavo Poyet and Gus Poyet are the same player; both are accepted."
+    ]
+  }
+}

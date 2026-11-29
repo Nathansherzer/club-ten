@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-02",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the last 10 different players assigned Liverpool's No. 18 shirt in the Premier League squad-number era",
+  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Cody Gakpo",
+      "detail": "2023-present",
+      "accept": [
+        "cody gakpo",
+        "gakpo"
+      ]
+    },
+    {
+      "display": "Takumi Minamino",
+      "detail": "2020-2022",
+      "accept": [
+        "minamino",
+        "takumi minamino"
+      ]
+    },
+    {
+      "display": "Alberto Moreno",
+      "detail": "2014-2019",
+      "accept": [
+        "alberto moreno",
+        "moreno"
+      ]
+    },
+    {
+      "display": "Dirk Kuyt",
+      "detail": "2006-2012",
+      "accept": [
+        "dirk kuijt",
+        "dirk kuyt",
+        "kuijt",
+        "kuyt"
+      ]
+    },
+    {
+      "display": "Antonio Núñez",
+      "detail": "2004-2005",
+      "accept": [
+        "antonio nunez",
+        "antonio núñez",
+        "nunez",
+        "núñez"
+      ]
+    },
+    {
+      "display": "John Arne Riise",
+      "detail": "2001-2004",
+      "accept": [
+        "john arne riise",
+        "riise"
+      ]
+    },
+    {
+      "display": "Erik Meijer",
+      "detail": "1999-2000",
+      "accept": [
+        "erik meijer",
+        "meijer"
+      ]
+    },
+    {
+      "display": "Jean-Michel Ferri",
+      "detail": "1998-1999",
+      "accept": [
+        "ferri",
+        "jean-michel ferri"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "1996-1998",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Phil Charnock",
+      "detail": "1993-1996",
+      "accept": [
+        "charnock",
+        "phil charnock",
+        "philip charnock"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "Historical squad-number records",
+      "Transfermarkt",
+      "MyFootballFacts",
+      "Official club squad announcements",
+      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
+    ],
+    "cutoff": "2026-11-28",
+    "shirtNumber": 18,
+    "eleventhPlaceCheck": "Ronny Rosenthal (1993-1994)",
+    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
+    "checks": [
+      "No. 18 was vacant in 2005/06 and 2012-14 and is skipped."
+    ]
+  }
+}

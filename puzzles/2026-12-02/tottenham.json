@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-02",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the last 10 different players assigned Tottenham's No. 8 shirt in the Premier League squad-number era",
+  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Conor Gallagher",
+      "detail": "2026-present",
+      "accept": [
+        "conor gallagher",
+        "gallagher"
+      ]
+    },
+    {
+      "display": "Yves Bissouma",
+      "detail": "2023-2026",
+      "accept": [
+        "bissouma",
+        "yves bissouma"
+      ]
+    },
+    {
+      "display": "Harry Winks",
+      "detail": "2018-2023",
+      "accept": [
+        "harry winks",
+        "winks"
+      ]
+    },
+    {
+      "display": "Ryan Mason",
+      "detail": "2015-2016",
+      "accept": [
+        "mason",
+        "ryan mason"
+      ]
+    },
+    {
+      "display": "Paulinho",
+      "detail": "2013-2015",
+      "accept": [
+        "paulinho"
+      ]
+    },
+    {
+      "display": "Scott Parker",
+      "detail": "2011-2013",
+      "accept": [
+        "parker",
+        "scott parker"
+      ]
+    },
+    {
+      "display": "Jermaine Jenas",
+      "detail": "2006-2011",
+      "accept": [
+        "jenas",
+        "jermaine jenas"
+      ]
+    },
+    {
+      "display": "Danny Murphy",
+      "detail": "2006",
+      "accept": [
+        "danny murphy",
+        "murphy"
+      ]
+    },
+    {
+      "display": "Pedro Mendes",
+      "detail": "2004-2006",
+      "accept": [
+        "mendes",
+        "pedro mendes"
+      ]
+    },
+    {
+      "display": "Hélder Postiga",
+      "detail": "2003-2004",
+      "accept": [
+        "helder postiga",
+        "hélder postiga",
+        "postiga"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "Historical squad-number records",
+      "Transfermarkt",
+      "MyFootballFacts",
+      "Official club squad announcements",
+      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
+    ],
+    "cutoff": "2026-11-28",
+    "shirtNumber": 8,
+    "eleventhPlaceCheck": "Tim Sherwood (1999-2003)",
+    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
+    "checks": [
+      "No. 8 was vacant in 2017/18 and is skipped."
+    ]
+  }
+}
