@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-01",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 oldest players to make a Premier League appearance for Arsenal",
+  "note": "Premier League only, 1992/93 onward · ranked by age on latest PL appearance for the club, oldest first · cutoff 28 Nov 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jens Lehmann",
+      "detail": "41y 151d · 10 Apr 2011",
+      "accept": [
+        "jens lehmann",
+        "lehmann",
+        "mad jens"
+      ]
+    },
+    {
+      "display": "John Lukic",
+      "detail": "39y 336d · 11 Nov 2000",
+      "accept": [
+        "john lukic",
+        "lukic"
+      ]
+    },
+    {
+      "display": "David Seaman",
+      "detail": "39y 234d · 11 May 2003",
+      "accept": [
+        "david seaman",
+        "seaman"
+      ]
+    },
+    {
+      "display": "Lee Dixon",
+      "detail": "38y 55d · 11 May 2002",
+      "accept": [
+        "dixon",
+        "lee dixon"
+      ]
+    },
+    {
+      "display": "Martin Keown",
+      "detail": "37y 296d · 15 May 2004",
+      "accept": [
+        "keown",
+        "martin keown"
+      ]
+    },
+    {
+      "display": "Dennis Bergkamp",
+      "detail": "36y 362d · 7 May 2006",
+      "accept": [
+        "bergkamp",
+        "dennis bergkamp"
+      ]
+    },
+    {
+      "display": "Steve Bould",
+      "detail": "36y 167d · 2 May 1999",
+      "accept": [
+        "bould",
+        "steve bould",
+        "stevie bould"
+      ]
+    },
+    {
+      "display": "Nigel Winterburn",
+      "detail": "36y 155d · 14 May 2000",
+      "accept": [
+        "nigel winterburn",
+        "winterburn"
+      ]
+    },
+    {
+      "display": "Petr Čech",
+      "detail": "36y 132d · 29 Sep 2018",
+      "accept": [
+        "cech",
+        "petr cech",
+        "petr čech",
+        "čech"
+      ]
+    },
+    {
+      "display": "Sol Campbell",
+      "detail": "35y 233d · 9 May 2010",
+      "accept": [
+        "campbell",
+        "sol",
+        "sol campbell"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.11v11.com/teams/arsenal/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/chelsea/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/liverpool/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/manchester-city/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/manchester-united/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/tottenham-hotspur/tab/stats/option/oldest/",
+      "https://footballapi.pulselive.com/football/ (Premier League player records, birth-date cross-check)",
+      "https://www.mancity.com/news/mens/on-this-day-27-october-63739334",
+      "https://www.statcity.co.uk/Players/862/Michael-Tarnat",
+      "https://www.soccerway.com/player/naybet-noureddine/tfKKT1S9/"
+    ],
+    "researchConfidencePct": 98,
+    "eleventhPlaceCheck": "Tony Adams | 35y 201d | 2002-04-29",
+    "cutoff": "2026-11-28",
+    "ties": "No tie between 10th and 11th. No tiebreaker needed to determine this answer set.",
+    "format": "Premier League only, 1992/93 onward. Each player once, ranked by age (completed years plus days since last birthday) on his latest Premier League appearance for the club, oldest first. Substitutes who entered the pitch count; unused substitutes do not."
+  }
+}

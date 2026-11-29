@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-01",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 oldest players to make a Premier League appearance for Chelsea",
+  "note": "Premier League only, 1992/93 onward · ranked by age on latest PL appearance for the club, oldest first · cutoff 28 Nov 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mark Schwarzer",
+      "detail": "41y 217d · 11 May 2014",
+      "accept": [
+        "mark schwarzer",
+        "schwarzer"
+      ]
+    },
+    {
+      "display": "Thiago Silva",
+      "detail": "39y 240d · 19 May 2024",
+      "accept": [
+        "silva",
+        "thiago",
+        "thiago silva"
+      ]
+    },
+    {
+      "display": "Willy Caballero",
+      "detail": "38y 364d · 26 Sep 2020",
+      "accept": [
+        "caballero",
+        "william caballero",
+        "willy caballero"
+      ]
+    },
+    {
+      "display": "Graham Rix",
+      "detail": "37y 203d · 14 May 1995",
+      "accept": [
+        "graham rix",
+        "rix"
+      ]
+    },
+    {
+      "display": "Glenn Hoddle",
+      "detail": "37y 199d · 14 May 1995",
+      "accept": [
+        "glenn hoddle",
+        "hoddle"
+      ]
+    },
+    {
+      "display": "Didier Drogba",
+      "detail": "37y 74d · 24 May 2015",
+      "accept": [
+        "didier drogba",
+        "drogba",
+        "drogs"
+      ]
+    },
+    {
+      "display": "Gianfranco Zola",
+      "detail": "36y 310d · 11 May 2003",
+      "accept": [
+        "franco zola",
+        "gianfranco zola",
+        "zola"
+      ]
+    },
+    {
+      "display": "Gerry Peyton",
+      "detail": "36y 255d · 30 Jan 1993",
+      "accept": [
+        "gerald peyton",
+        "gerry peyton",
+        "peyton"
+      ]
+    },
+    {
+      "display": "Mal Donaghy",
+      "detail": "36y 233d · 4 May 1994",
+      "accept": [
+        "donaghy",
+        "mal donaghy",
+        "malachy donaghy"
+      ]
+    },
+    {
+      "display": "Kevin Hitchcock",
+      "detail": "36y 217d · 10 May 1999",
+      "accept": [
+        "hitchcock",
+        "kevin hitchcock"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.11v11.com/teams/arsenal/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/chelsea/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/liverpool/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/manchester-city/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/manchester-united/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/tottenham-hotspur/tab/stats/option/oldest/",
+      "https://footballapi.pulselive.com/football/ (Premier League player records, birth-date cross-check)",
+      "https://www.mancity.com/news/mens/on-this-day-27-october-63739334",
+      "https://www.statcity.co.uk/Players/862/Michael-Tarnat",
+      "https://www.soccerway.com/player/naybet-noureddine/tfKKT1S9/"
+    ],
+    "researchConfidencePct": 98,
+    "eleventhPlaceCheck": "John Terry | 36y 165d | 2017-05-21",
+    "cutoff": "2026-11-28",
+    "ties": "No tie between 10th and 11th. No tiebreaker needed to determine this answer set.",
+    "format": "Premier League only, 1992/93 onward. Each player once, ranked by age (completed years plus days since last birthday) on his latest Premier League appearance for the club, oldest first. Substitutes who entered the pitch count; unused substitutes do not."
+  }
+}

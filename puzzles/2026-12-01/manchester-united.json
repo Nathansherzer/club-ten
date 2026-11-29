@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-01",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 oldest players to make a Premier League appearance for Man United",
+  "note": "Premier League only, 1992/93 onward · ranked by age on latest PL appearance for the club, oldest first · cutoff 28 Nov 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Edwin van der Sar",
+      "detail": "40y 205d · 22 May 2011",
+      "accept": [
+        "edwin van der sar",
+        "van der sar",
+        "vandersar"
+      ]
+    },
+    {
+      "display": "Ryan Giggs",
+      "detail": "40y 158d · 6 May 2014",
+      "accept": [
+        "giggs",
+        "giggsy",
+        "ryan giggs"
+      ]
+    },
+    {
+      "display": "Raimond van der Gouw",
+      "detail": "39y 48d · 11 May 2002",
+      "accept": [
+        "raimond van der gouw",
+        "van der gouw"
+      ]
+    },
+    {
+      "display": "Paul Scholes",
+      "detail": "38y 184d · 19 May 2013",
+      "accept": [
+        "paul scholes",
+        "scholes",
+        "scholesy"
+      ]
+    },
+    {
+      "display": "Cristiano Ronaldo",
+      "detail": "37y 274d · 6 Nov 2022",
+      "accept": [
+        "cr7",
+        "cristiano ronaldo",
+        "ronaldo"
+      ]
+    },
+    {
+      "display": "Laurent Blanc",
+      "detail": "37y 173d · 11 May 2003",
+      "accept": [
+        "blanc",
+        "laurent blanc"
+      ]
+    },
+    {
+      "display": "Jonny Evans",
+      "detail": "37y 142d · 25 May 2025",
+      "accept": [
+        "evans",
+        "jonathan evans",
+        "jonny evans"
+      ]
+    },
+    {
+      "display": "Bryan Robson",
+      "detail": "37y 117d · 8 May 1994",
+      "accept": [
+        "bryan robson",
+        "robson"
+      ]
+    },
+    {
+      "display": "Andy Goram",
+      "detail": "37y 30d · 13 May 2001",
+      "accept": [
+        "andrew goram",
+        "andy goram",
+        "goram"
+      ]
+    },
+    {
+      "display": "Michael Carrick",
+      "detail": "36y 289d · 13 May 2018",
+      "accept": [
+        "carrick",
+        "michael carrick"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.11v11.com/teams/arsenal/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/chelsea/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/liverpool/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/manchester-city/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/manchester-united/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/tottenham-hotspur/tab/stats/option/oldest/",
+      "https://footballapi.pulselive.com/football/ (Premier League player records, birth-date cross-check)",
+      "https://www.mancity.com/news/mens/on-this-day-27-october-63739334",
+      "https://www.statcity.co.uk/Players/862/Michael-Tarnat",
+      "https://www.soccerway.com/player/naybet-noureddine/tfKKT1S9/"
+    ],
+    "researchConfidencePct": 98,
+    "eleventhPlaceCheck": "Denis Irwin | 36y 192d | 2002-05-11",
+    "cutoff": "2026-11-28",
+    "ties": "No tie between 10th and 11th. No tiebreaker needed to determine this answer set.",
+    "format": "Premier League only, 1992/93 onward. Each player once, ranked by age (completed years plus days since last birthday) on his latest Premier League appearance for the club, oldest first. Substitutes who entered the pitch count; unused substitutes do not."
+  }
+}

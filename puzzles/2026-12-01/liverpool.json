@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-01",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 oldest players to make a Premier League appearance for Liverpool",
+  "note": "Premier League only, 1992/93 onward · ranked by age on latest PL appearance for the club, oldest first · cutoff 28 Nov 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "James Milner",
+      "detail": "37y 144d · 28 May 2023",
+      "accept": [
+        "james milner",
+        "milner"
+      ]
+    },
+    {
+      "display": "Gary McAllister",
+      "detail": "37y 137d · 11 May 2002",
+      "accept": [
+        "gary mcallister",
+        "mcallister"
+      ]
+    },
+    {
+      "display": "Paul Jones",
+      "detail": "36y 274d · 17 Jan 2004",
+      "accept": [
+        "jones",
+        "paul jones"
+      ]
+    },
+    {
+      "display": "Bruce Grobbelaar",
+      "detail": "36y 136d · 19 Feb 1994",
+      "accept": [
+        "bruce grobbelaar",
+        "grobbelaar",
+        "grobbs"
+      ]
+    },
+    {
+      "display": "Sami Hyypiä",
+      "detail": "35y 229d · 24 May 2009",
+      "accept": [
+        "hyypia",
+        "hyypiä",
+        "sami hyypia",
+        "sami hyypiä"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "35y 137d · 22 Nov 2026",
+      "accept": [
+        "van dijk",
+        "virgil",
+        "virgil van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Jamie Carragher",
+      "detail": "35y 111d · 19 May 2013",
+      "accept": [
+        "carra",
+        "carragher",
+        "jamie carragher"
+      ]
+    },
+    {
+      "display": "Kolo Touré",
+      "detail": "35y 53d · 11 May 2016",
+      "accept": [
+        "kolo toure",
+        "kolo touré",
+        "toure",
+        "touré"
+      ]
+    },
+    {
+      "display": "Steven Gerrard",
+      "detail": "34y 359d · 24 May 2015",
+      "accept": [
+        "gerrard",
+        "steve gerrard",
+        "steven gerrard",
+        "stevie g",
+        "stevie gerrard"
+      ]
+    },
+    {
+      "display": "Ian Rush",
+      "detail": "34y 198d · 5 May 1996",
+      "accept": [
+        "ian rush",
+        "rush",
+        "rushie"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.11v11.com/teams/arsenal/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/chelsea/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/liverpool/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/manchester-city/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/manchester-united/tab/stats/option/oldest/",
+      "https://www.11v11.com/teams/tottenham-hotspur/tab/stats/option/oldest/",
+      "https://footballapi.pulselive.com/football/ (Premier League player records, birth-date cross-check)",
+      "https://www.mancity.com/news/mens/on-this-day-27-october-63739334",
+      "https://www.statcity.co.uk/Players/862/Michael-Tarnat",
+      "https://www.soccerway.com/player/naybet-noureddine/tfKKT1S9/"
+    ],
+    "researchConfidencePct": 98,
+    "eleventhPlaceCheck": "Adrián | 34y 56d | 2021-02-28",
+    "cutoff": "2026-11-28",
+    "ties": "No tie between 10th and 11th. No tiebreaker needed to determine this answer set.",
+    "format": "Premier League only, 1992/93 onward. Each player once, ranked by age (completed years plus days since last birthday) on his latest Premier League appearance for the club, oldest first. Substitutes who entered the pitch count; unused substitutes do not.",
+    "checks": [
+      "Federico Chiesa excluded: born 25 Oct 1997.",
+      "Van Dijk's age is taken from his Premier League appearance on 22 Nov 2026, not a European match or the cutoff date."
+    ]
+  }
+}
