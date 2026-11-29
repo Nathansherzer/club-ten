@@ -10,7 +10,7 @@
   "answers": [
     {
       "display": "NS Mura",
-      "detail": "Harry Kane · 30 Sep 2021 · Conference League",
+      "detail": "30 Sep 2021 · Conference League",
       "accept": [
         "mura",
         "murska sobota",
@@ -20,7 +20,7 @@
     },
     {
       "display": "Maccabi Haifa",
-      "detail": "Harry Kane · 1 Oct 2020 · Europa League qualifying",
+      "detail": "1 Oct 2020 · Europa League qualifying",
       "accept": [
         "haifa",
         "maccabi haifa"
@@ -28,7 +28,7 @@
     },
     {
       "display": "Southampton",
-      "detail": "Harry Kane · 26 Dec 2017 · Premier League",
+      "detail": "26 Dec 2017 · Premier League",
       "accept": [
         "saints",
         "southampton"
@@ -36,14 +36,14 @@
     },
     {
       "display": "Burnley",
-      "detail": "Harry Kane · 23 Dec 2017 · Premier League",
+      "detail": "23 Dec 2017 · Premier League",
       "accept": [
         "burnley"
       ]
     },
     {
       "display": "APOEL",
-      "detail": "Harry Kane · 26 Sep 2017 · Champions League",
+      "detail": "26 Sep 2017 · Champions League",
       "accept": [
         "apoel",
         "apoel nicosia"
@@ -51,7 +51,7 @@
     },
     {
       "display": "Hull City",
-      "detail": "Harry Kane · 21 May 2017 · Premier League",
+      "detail": "21 May 2017 · Premier League",
       "accept": [
         "hull",
         "hull city"
@@ -59,7 +59,7 @@
     },
     {
       "display": "Leicester City",
-      "detail": "Harry Kane · 18 May 2017 · Premier League · 4 goals",
+      "detail": "18 May 2017 · Premier League · 4 goals",
       "accept": [
         "lcfc",
         "leicester",
@@ -68,7 +68,7 @@
     },
     {
       "display": "Stoke City",
-      "detail": "Harry Kane · 26 Feb 2017 · Premier League",
+      "detail": "26 Feb 2017 · Premier League",
       "accept": [
         "stoke",
         "stoke city"
@@ -76,14 +76,14 @@
     },
     {
       "display": "Fulham",
-      "detail": "Harry Kane · 19 Feb 2017 · FA Cup",
+      "detail": "19 Feb 2017 · FA Cup",
       "accept": [
         "fulham"
       ]
     },
     {
       "display": "West Bromwich Albion",
-      "detail": "Harry Kane · 14 Jan 2017 · Premier League",
+      "detail": "14 Jan 2017 · Premier League",
       "accept": [
         "wba",
         "west brom",

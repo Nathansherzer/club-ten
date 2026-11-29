@@ -10,7 +10,7 @@
   "answers": [
     {
       "display": "Aston Villa",
-      "detail": "Sergio Agüero · 12 Jan 2020 · Premier League",
+      "detail": "12 Jan 2020 · Premier League",
       "accept": [
         "aston villa",
         "villa"
@@ -18,21 +18,21 @@
     },
     {
       "display": "Chelsea",
-      "detail": "Sergio Agüero · 10 Feb 2019 · Premier League",
+      "detail": "10 Feb 2019 · Premier League",
       "accept": [
         "chelsea"
       ]
     },
     {
       "display": "Arsenal",
-      "detail": "Sergio Agüero · 3 Feb 2019 · Premier League",
+      "detail": "3 Feb 2019 · Premier League",
       "accept": [
         "arsenal"
       ]
     },
     {
       "display": "Huddersfield Town",
-      "detail": "Sergio Agüero · 19 Aug 2018 · Premier League",
+      "detail": "19 Aug 2018 · Premier League",
       "accept": [
         "huddersfield",
         "huddersfield town"
@@ -40,7 +40,7 @@
     },
     {
       "display": "Leicester City",
-      "detail": "Sergio Agüero · 10 Feb 2018 · Premier League · 4 goals",
+      "detail": "10 Feb 2018 · Premier League · 4 goals",
       "accept": [
         "lcfc",
         "leicester",
@@ -49,7 +49,7 @@
     },
     {
       "display": "Newcastle United",
-      "detail": "Sergio Agüero · 20 Jan 2018 · Premier League",
+      "detail": "20 Jan 2018 · Premier League",
       "accept": [
         "newcastle",
         "newcastle united",
@@ -59,14 +59,14 @@
     },
     {
       "display": "Watford",
-      "detail": "Sergio Agüero · 16 Sep 2017 · Premier League",
+      "detail": "16 Sep 2017 · Premier League",
       "accept": [
         "watford"
       ]
     },
     {
       "display": "Borussia Mönchengladbach",
-      "detail": "Sergio Agüero · 14 Sep 2016 · Champions League",
+      "detail": "14 Sep 2016 · Champions League",
       "accept": [
         "borussia mgladbach",
         "borussia monchengladbach",
@@ -78,7 +78,7 @@
     },
     {
       "display": "Steaua Bucharest",
-      "detail": "Sergio Agüero · 16 Aug 2016 · Champions League qualifying",
+      "detail": "16 Aug 2016 · Champions League qualifying",
       "accept": [
         "fcsb",
         "steaua",
@@ -88,7 +88,7 @@
     },
     {
       "display": "Queens Park Rangers",
-      "detail": "Sergio Agüero · 10 May 2015 · Premier League",
+      "detail": "10 May 2015 · Premier League",
       "accept": [
         "qpr",
         "queens park rangers"
