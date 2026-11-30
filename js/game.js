@@ -960,8 +960,19 @@ function buildShareRow() {
     row = document.createElement("div");
     row.id = "shareRow";
     row.className = "share-row";
+    // Share block sits directly under the score and streak lines, above
+    // Score history: heading, then the buttons, then the copy feedback note.
+    const block = document.createElement("div");
+    block.id = "shareBlock";
+    block.className = "share-block";
+    const heading = document.createElement("div");
+    heading.className = "share-heading";
+    heading.textContent = "Can your mates beat you?";
+    block.appendChild(heading);
+    block.appendChild(row);
     const note = document.getElementById("sharedNote");
-    endcard.insertBefore(row, note || null);
+    if (note) block.appendChild(note);
+    endcard.insertBefore(block, document.getElementById("scoreChart") || null);
   }
   row.innerHTML =
     `<a class="sbtn b-x" target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=${enc(withGrid("x"))}">${SHARE_ICONS.x}X</a>` +

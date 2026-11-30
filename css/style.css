@@ -849,6 +849,9 @@ header .logo a:hover { opacity: 0.85; }
 a.clubbtn { text-decoration: none; }
 
 /* ---- end-card share row (X / WhatsApp / Facebook / Copy) ---- */
+.share-block { margin: 4px 0 6px; }
+.share-heading { font-size: 0.95rem; font-weight: 700; color: var(--text); }
+.share-block .share-row { margin-top: 10px; }
 .share-row { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:14px; }
 .share-row .sbtn {
   display:inline-flex; align-items:center; gap:7px;
