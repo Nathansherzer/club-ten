@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-03",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 most recent different goalkeepers to make a Premier League appearance for Chelsea",
+  "note": "Recognised goalkeepers only. Substitute appearances count. Ranked by their most recent Premier League appearance for the club.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Emiliano Martínez",
+      "detail": "27 Nov 2026",
+      "accept": [
+        "emi martinez",
+        "emiliano martinez",
+        "martinez"
+      ]
+    },
+    {
+      "display": "Mike Penders",
+      "detail": "8 Nov 2026",
+      "accept": [
+        "mike penders",
+        "penders"
+      ]
+    },
+    {
+      "display": "Robert Sánchez",
+      "detail": "24 May 2026",
+      "accept": [
+        "robert sanchez",
+        "sanchez"
+      ]
+    },
+    {
+      "display": "Filip Jørgensen",
+      "detail": "9 May 2026",
+      "accept": [
+        "filip jorgensen",
+        "jorgensen"
+      ]
+    },
+    {
+      "display": "Đorđe Petrović",
+      "detail": "19 May 2024",
+      "accept": [
+        "djordje petrovic",
+        "dorde petrovic",
+        "petrovic"
+      ]
+    },
+    {
+      "display": "Kepa Arrizabalaga",
+      "detail": "28 May 2023",
+      "accept": [
+        "kepa",
+        "kepa arrizabalaga"
+      ]
+    },
+    {
+      "display": "Édouard Mendy",
+      "detail": "13 May 2023",
+      "accept": [
+        "edouard mendy",
+        "mendy"
+      ]
+    },
+    {
+      "display": "Willy Caballero",
+      "detail": "26 Sep 2020",
+      "accept": [
+        "caballero",
+        "william caballero",
+        "willy caballero"
+      ]
+    },
+    {
+      "display": "Thibaut Courtois",
+      "detail": "13 May 2018",
+      "accept": [
+        "courtois",
+        "thibaut courtois"
+      ]
+    },
+    {
+      "display": "Asmir Begović",
+      "detail": "15 May 2017",
+      "accept": [
+        "asmir begovic",
+        "begovic"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "Premier League appearance data: https://footballapi.pulselive.com/football/stats/ranked/players/appearances?comps=1&teams=4&page=0&pageSize=500",
+      "11v11 appearance records (https://www.11v11.com/teams/)",
+      "footballwebpages (Newcastle v Arsenal, 21 Nov 2026)",
+      "statcity.co.uk (Trafford, Fülöp)",
+      "lfchistory.net",
+      "mufcinfo.com all goalkeepers",
+      "tottenhamhotspur.com archive (Spurs 5-1 Asteras Tripolis, 23 Oct 2014)"
+    ],
+    "researchConfidencePct": 98,
+    "cutoff": "2026-11-28",
+    "eleventhPlaceCheck": "Petr Čech | 24 May 2015 (editorial verification only, not an accepted answer)",
+    "ties": "No tie between 10th and 11th. Same-match tie-break: the goalkeeper on the pitch later ranks higher.",
+    "format": "Premier League only, 1992/93 onward. Recognised goalkeepers only; emergency outfield goalkeepers excluded (e.g. Harry Kane, whose 23 Oct 2014 appearance was in the Europa League). Starting and substitute appearances count; unused substitutes do not. Only appearances for the selected club count. Ranked by latest PL appearance for the club, newest first; each goalkeeper counted once."
+  }
+}

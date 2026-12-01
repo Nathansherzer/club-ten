@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 most recent different goalkeepers to make a Premier League appearance for Liverpool",
+  "note": "Recognised goalkeepers only. Substitute appearances count. Ranked by their most recent Premier League appearance for the club.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alisson Becker",
+      "detail": "22 Nov 2026",
+      "accept": [
+        "alisson",
+        "alisson becker"
+      ]
+    },
+    {
+      "display": "Giorgi Mamardashvili",
+      "detail": "15 May 2026",
+      "accept": [
+        "giorgi mamardashvili",
+        "mama",
+        "mamardashvili"
+      ]
+    },
+    {
+      "display": "Freddie Woodman",
+      "detail": "3 May 2026",
+      "accept": [
+        "freddie woodman",
+        "woodman"
+      ]
+    },
+    {
+      "display": "Caoimhín Kelleher",
+      "detail": "6 Apr 2025",
+      "accept": [
+        "caoimhin kelleher",
+        "kelleher"
+      ]
+    },
+    {
+      "display": "Vítězslav Jaroš",
+      "detail": "5 Oct 2024",
+      "accept": [
+        "jaros",
+        "vitezslav jaros"
+      ]
+    },
+    {
+      "display": "Adrián",
+      "detail": "28 Feb 2021",
+      "accept": [
+        "adrian"
+      ]
+    },
+    {
+      "display": "Loris Karius",
+      "detail": "13 May 2018",
+      "accept": [
+        "karius",
+        "loris karius"
+      ]
+    },
+    {
+      "display": "Simon Mignolet",
+      "detail": "1 Jan 2018",
+      "accept": [
+        "mignolet",
+        "simon mignolet"
+      ]
+    },
+    {
+      "display": "Ádám Bogdán",
+      "detail": "15 May 2016",
+      "accept": [
+        "adam bogdan",
+        "bogdan"
+      ]
+    },
+    {
+      "display": "Danny Ward",
+      "detail": "1 May 2016",
+      "accept": [
+        "danny ward",
+        "ward"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "Premier League appearance data: https://footballapi.pulselive.com/football/stats/ranked/players/appearances?comps=1&teams=10&page=0&pageSize=500",
+      "11v11 appearance records (https://www.11v11.com/teams/)",
+      "footballwebpages (Newcastle v Arsenal, 21 Nov 2026)",
+      "statcity.co.uk (Trafford, Fülöp)",
+      "lfchistory.net",
+      "mufcinfo.com all goalkeepers",
+      "tottenhamhotspur.com archive (Spurs 5-1 Asteras Tripolis, 23 Oct 2014)"
+    ],
+    "researchConfidencePct": 98,
+    "cutoff": "2026-11-28",
+    "eleventhPlaceCheck": "Brad Jones | 26 Dec 2014 (editorial verification only, not an accepted answer)",
+    "ties": "No tie between 10th and 11th. Same-match tie-break: the goalkeeper on the pitch later ranks higher.",
+    "format": "Premier League only, 1992/93 onward. Recognised goalkeepers only; emergency outfield goalkeepers excluded (e.g. Harry Kane, whose 23 Oct 2014 appearance was in the Europa League). Starting and substitute appearances count; unused substitutes do not. Only appearances for the selected club count. Ranked by latest PL appearance for the club, newest first; each goalkeeper counted once."
+  }
+}

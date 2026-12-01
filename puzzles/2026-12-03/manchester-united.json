@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-03",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 most recent different goalkeepers to make a Premier League appearance for Man United",
+  "note": "Recognised goalkeepers only. Substitute appearances count. Ranked by their most recent Premier League appearance for the club.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Senne Lammens",
+      "detail": "28 Nov 2026",
+      "accept": [
+        "lammens",
+        "senne lammens"
+      ]
+    },
+    {
+      "display": "Altay Bayındır",
+      "detail": "27 Sep 2025",
+      "accept": [
+        "altay bayindir",
+        "altay bayndr",
+        "bayindir"
+      ]
+    },
+    {
+      "display": "André Onana",
+      "detail": "16 May 2025",
+      "accept": [
+        "andre onana",
+        "onana"
+      ]
+    },
+    {
+      "display": "David de Gea",
+      "detail": "28 May 2023",
+      "accept": [
+        "david de gea",
+        "de gea",
+        "degea",
+        "gea"
+      ]
+    },
+    {
+      "display": "Dean Henderson",
+      "detail": "23 May 2021",
+      "accept": [
+        "dean henderson",
+        "henderson"
+      ]
+    },
+    {
+      "display": "Sergio Romero",
+      "detail": "13 May 2018",
+      "accept": [
+        "chiquito romero",
+        "romero",
+        "sergio romero"
+      ]
+    },
+    {
+      "display": "Joel Pereira",
+      "detail": "21 May 2017",
+      "accept": [
+        "joel castro pereira",
+        "joel pereira",
+        "pereira"
+      ]
+    },
+    {
+      "display": "Víctor Valdés",
+      "detail": "24 May 2015",
+      "accept": [
+        "valdes",
+        "victor valdes"
+      ]
+    },
+    {
+      "display": "Anders Lindegaard",
+      "detail": "5 Apr 2014",
+      "accept": [
+        "anders lindegaard",
+        "lindegaard"
+      ]
+    },
+    {
+      "display": "Ben Amos",
+      "detail": "31 Jan 2012",
+      "accept": [
+        "amos",
+        "ben amos"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "Premier League appearance data: https://footballapi.pulselive.com/football/stats/ranked/players/appearances?comps=1&teams=12&page=0&pageSize=500",
+      "11v11 appearance records (https://www.11v11.com/teams/)",
+      "footballwebpages (Newcastle v Arsenal, 21 Nov 2026)",
+      "statcity.co.uk (Trafford, Fülöp)",
+      "lfchistory.net",
+      "mufcinfo.com all goalkeepers",
+      "tottenhamhotspur.com archive (Spurs 5-1 Asteras Tripolis, 23 Oct 2014)"
+    ],
+    "researchConfidencePct": 98,
+    "cutoff": "2026-11-28",
+    "eleventhPlaceCheck": "Edwin van der Sar | 22 May 2011 (editorial verification only, not an accepted answer)",
+    "ties": "No tie between 10th and 11th. Same-match tie-break: the goalkeeper on the pitch later ranks higher.",
+    "format": "Premier League only, 1992/93 onward. Recognised goalkeepers only; emergency outfield goalkeepers excluded (e.g. Harry Kane, whose 23 Oct 2014 appearance was in the Europa League). Starting and substitute appearances count; unused substitutes do not. Only appearances for the selected club count. Ranked by latest PL appearance for the club, newest first; each goalkeeper counted once."
+  }
+}

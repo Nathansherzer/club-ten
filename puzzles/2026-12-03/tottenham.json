@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Tottenham",
+  "question": "name the 10 most recent different goalkeepers to make a Premier League appearance for Tottenham",
+  "note": "Recognised goalkeepers only. Substitute appearances count. Ranked by their most recent Premier League appearance for the club.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Antonín Kinský",
+      "detail": "21 Nov 2026",
+      "accept": [
+        "antonin kinsky",
+        "kinsky"
+      ]
+    },
+    {
+      "display": "Guglielmo Vicario",
+      "detail": "22 Mar 2026",
+      "accept": [
+        "guglielmo vicario",
+        "vicario"
+      ]
+    },
+    {
+      "display": "Brandon Austin",
+      "detail": "4 Jan 2025",
+      "accept": [
+        "austin",
+        "brandon austin"
+      ]
+    },
+    {
+      "display": "Fraser Forster",
+      "detail": "29 Dec 2024",
+      "accept": [
+        "forster",
+        "fraser forster"
+      ]
+    },
+    {
+      "display": "Hugo Lloris",
+      "detail": "23 Apr 2023",
+      "accept": [
+        "hugo lloris",
+        "lloris"
+      ]
+    },
+    {
+      "display": "Paulo Gazzaniga",
+      "detail": "1 Mar 2020",
+      "accept": [
+        "gazzaniga",
+        "paulo gazzaniga"
+      ]
+    },
+    {
+      "display": "Michel Vorm",
+      "detail": "15 Sep 2018",
+      "accept": [
+        "michel vorm",
+        "vorm"
+      ]
+    },
+    {
+      "display": "Brad Friedel",
+      "detail": "10 Nov 2013",
+      "accept": [
+        "brad friedel",
+        "friedel"
+      ]
+    },
+    {
+      "display": "Carlo Cudicini",
+      "detail": "22 May 2011",
+      "accept": [
+        "carlo cudicini",
+        "cudicini"
+      ]
+    },
+    {
+      "display": "Heurelho Gomes",
+      "detail": "7 May 2011",
+      "accept": [
+        "gomes",
+        "heurelho gomes"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "Premier League appearance data: https://footballapi.pulselive.com/football/stats/ranked/players/appearances?comps=1&teams=21&page=0&pageSize=500",
+      "11v11 appearance records (https://www.11v11.com/teams/)",
+      "footballwebpages (Newcastle v Arsenal, 21 Nov 2026)",
+      "statcity.co.uk (Trafford, Fülöp)",
+      "lfchistory.net",
+      "mufcinfo.com all goalkeepers",
+      "tottenhamhotspur.com archive (Spurs 5-1 Asteras Tripolis, 23 Oct 2014)"
+    ],
+    "researchConfidencePct": 98,
+    "cutoff": "2026-11-28",
+    "eleventhPlaceCheck": "Ben Alnwick | 9 May 2010 (editorial verification only, not an accepted answer)",
+    "ties": "No tie between 10th and 11th. Same-match tie-break: the goalkeeper on the pitch later ranks higher.",
+    "format": "Premier League only, 1992/93 onward. Recognised goalkeepers only; emergency outfield goalkeepers excluded (e.g. Harry Kane, whose 23 Oct 2014 appearance was in the Europa League). Starting and substitute appearances count; unused substitutes do not. Only appearances for the selected club count. Ranked by latest PL appearance for the club, newest first; each goalkeeper counted once."
+  }
+}

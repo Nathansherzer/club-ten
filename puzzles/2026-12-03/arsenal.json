@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-03",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 most recent different goalkeepers to make a Premier League appearance for Arsenal",
+  "note": "Recognised goalkeepers only. Substitute appearances count. Ranked by their most recent Premier League appearance for the club.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Kepa Arrizabalaga",
+      "detail": "21 Nov 2026",
+      "accept": [
+        "kepa",
+        "kepa arrizabalaga"
+      ]
+    },
+    {
+      "display": "David Raya",
+      "detail": "21 Nov 2026",
+      "accept": [
+        "david raya",
+        "raya"
+      ]
+    },
+    {
+      "display": "Aaron Ramsdale",
+      "detail": "9 Mar 2024",
+      "accept": [
+        "aaron ramsdale",
+        "ramsdale"
+      ]
+    },
+    {
+      "display": "Bernd Leno",
+      "detail": "19 Mar 2022",
+      "accept": [
+        "bernd leno",
+        "leno"
+      ]
+    },
+    {
+      "display": "Mat Ryan",
+      "detail": "2 May 2021",
+      "accept": [
+        "mat ryan",
+        "mathew ryan",
+        "ryan"
+      ]
+    },
+    {
+      "display": "Rúnar Alex Rúnarsson",
+      "detail": "2 Feb 2021",
+      "accept": [
+        "alex runarsson",
+        "runar",
+        "runar alex runarsson",
+        "runarsson"
+      ]
+    },
+    {
+      "display": "Emiliano Martínez",
+      "detail": "26 Jul 2020",
+      "accept": [
+        "emi martinez",
+        "emiliano martinez",
+        "martinez"
+      ]
+    },
+    {
+      "display": "Petr Čech",
+      "detail": "29 Sep 2018",
+      "accept": [
+        "cech",
+        "petr cech"
+      ]
+    },
+    {
+      "display": "David Ospina",
+      "detail": "13 May 2018",
+      "accept": [
+        "david ospina",
+        "ospina"
+      ]
+    },
+    {
+      "display": "Wojciech Szczęsny",
+      "detail": "1 Jan 2015",
+      "accept": [
+        "szczesny",
+        "wojciech szczesny"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "Premier League appearance data: https://footballapi.pulselive.com/football/stats/ranked/players/appearances?comps=1&teams=1&page=0&pageSize=500",
+      "11v11 appearance records (https://www.11v11.com/teams/)",
+      "footballwebpages (Newcastle v Arsenal, 21 Nov 2026)",
+      "statcity.co.uk (Trafford, Fülöp)",
+      "lfchistory.net",
+      "mufcinfo.com all goalkeepers",
+      "tottenhamhotspur.com archive (Spurs 5-1 Asteras Tripolis, 23 Oct 2014)"
+    ],
+    "researchConfidencePct": 98,
+    "cutoff": "2026-11-28",
+    "eleventhPlaceCheck": "Łukasz Fabiański | 11 May 2014 (editorial verification only, not an accepted answer)",
+    "ties": "No tie between 10th and 11th. Same-match tie-break: the goalkeeper on the pitch later ranks higher. Arsenal: Kepa replaced Raya in the 70th minute v Newcastle on 21 Nov 2026, so Kepa ranks first.",
+    "format": "Premier League only, 1992/93 onward. Recognised goalkeepers only; emergency outfield goalkeepers excluded (e.g. Harry Kane, whose 23 Oct 2014 appearance was in the Europa League). Starting and substitute appearances count; unused substitutes do not. Only appearances for the selected club count. Ranked by latest PL appearance for the club, newest first; each goalkeeper counted once."
+  }
+}
