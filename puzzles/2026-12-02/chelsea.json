@@ -3,113 +3,99 @@
   "club": "chelsea",
   "clubLabel": "Chelsea:",
   "clubShort": "Chelsea",
-  "question": "name the last 10 different players assigned Chelsea's No. 8 shirt in the Premier League squad-number era",
-  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
+  "question": "name the 10 outfield players who started for Chelsea against Nottingham Forest in Gameweek 12",
+  "note": "Nottingham Forest 3-2 Chelsea, 27 Nov 2026 · outfield players only · unordered",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Enzo Fernández",
-      "detail": "2023-present",
+      "display": "Josh Acheampong",
+      "detail": "",
       "accept": [
-        "enzo",
-        "enzo fernandez",
-        "enzo fernández",
-        "fernandez",
-        "fernández"
+        "acheampong",
+        "josh acheampong"
       ]
     },
     {
-      "display": "Mateo Kovačić",
-      "detail": "2021-2023",
+      "display": "Wesley Fofana",
+      "detail": "",
       "accept": [
-        "kovacic",
-        "kovačić",
-        "mateo",
-        "mateo kovacic",
-        "mateo kovačić"
+        "fofana",
+        "wesley fofana"
       ]
     },
     {
-      "display": "Ross Barkley",
-      "detail": "2018-2021",
+      "display": "Moisés Caicedo",
+      "detail": "",
       "accept": [
-        "barkley",
-        "ross barkley"
+        "caicedo",
+        "moises caicedo"
       ]
     },
     {
-      "display": "Oscar",
-      "detail": "2014-2017",
+      "display": "Pep Chavarría",
+      "detail": "",
       "accept": [
-        "oscar",
-        "oscar dos santos"
+        "chavarria",
+        "pep chavarria"
       ]
     },
     {
-      "display": "Frank Lampard",
-      "detail": "2001-2014",
+      "display": "Roméo Lavia",
+      "detail": "",
       "accept": [
-        "frank lampard",
-        "lampard"
+        "lavia",
+        "romeo lavia"
       ]
     },
     {
-      "display": "Gustavo Poyet",
-      "detail": "1997-2001",
+      "display": "Jordan Henderson",
+      "detail": "",
       "accept": [
-        "gus poyet",
-        "gustavo poyet",
-        "poyet"
+        "henderson",
+        "jordan henderson"
       ]
     },
     {
-      "display": "Andy Myers",
-      "detail": "1996-1997",
+      "display": "Pedro Neto",
+      "detail": "",
       "accept": [
-        "andy myers",
-        "myers"
+        "neto",
+        "pedro neto"
       ]
     },
     {
-      "display": "Mark Hughes",
-      "detail": "1995-1996",
+      "display": "Cole Palmer",
+      "detail": "",
       "accept": [
-        "hughes",
-        "mark hughes",
-        "sparky"
+        "cole palmer",
+        "palmer"
       ]
     },
     {
-      "display": "Paul Furlong",
-      "detail": "1994-1995",
+      "display": "Morgan Rogers",
+      "detail": "",
       "accept": [
-        "furlong",
-        "paul furlong"
+        "morgan rogers",
+        "rogers"
       ]
     },
     {
-      "display": "Damian Matthew",
-      "detail": "1993-1994",
+      "display": "Danny Welbeck",
+      "detail": "",
       "accept": [
-        "damian matthew",
-        "matthew"
+        "danny welbeck",
+        "welbeck"
       ]
     }
   ],
   "editorial": {
     "sources": [
-      "Historical squad-number records",
-      "Transfermarkt",
-      "MyFootballFacts",
-      "Official club squad announcements",
-      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
+      "https://www.skysports.com/football/nottingham-forest-vs-chelsea/teams/559562"
     ],
-    "cutoff": "2026-11-28",
-    "shirtNumber": 8,
-    "eleventhPlaceCheck": "None. These ten are the only holders of Chelsea's No. 8 in the squad-number era.",
-    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
+    "researchConfidencePct": 98,
+    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies.",
     "checks": [
-      "Gustavo Poyet and Gus Poyet are the same player; both are accepted."
+      "Fofana was sent off but still qualifies because he started. Emegha came on as a substitute and does not qualify."
     ]
   }
 }

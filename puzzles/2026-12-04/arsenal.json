@@ -3,99 +3,115 @@
   "club": "arsenal",
   "clubLabel": "Arsenal:",
   "clubShort": "Arsenal",
-  "question": "name the 10 outfield players who started for Arsenal against Manchester City in Gameweek 12",
-  "note": "Arsenal 2-2 Manchester City, 29 Nov 2026 · outfield players only · unordered",
+  "question": "name the last 10 different players assigned Arsenal's No. 17 shirt in the Premier League squad-number era",
+  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Jurriën Timber",
-      "detail": "",
-      "accept": [
-        "jurrien timber",
-        "timber"
-      ]
-    },
-    {
-      "display": "Ezri Konsa",
-      "detail": "",
-      "accept": [
-        "ezri konsa",
-        "konsa"
-      ]
-    },
-    {
-      "display": "Gabriel Magalhães",
-      "detail": "",
-      "accept": [
-        "gabriel",
-        "gabriel magalhaes",
-        "magalhaes"
-      ]
-    },
-    {
-      "display": "Riccardo Calafiori",
-      "detail": "",
-      "accept": [
-        "calafiori",
-        "riccardo calafiori"
-      ]
-    },
-    {
-      "display": "Bruno Guimarães",
-      "detail": "",
-      "accept": [
-        "bruno",
-        "bruno guimaraes",
-        "guimaraes"
-      ]
-    },
-    {
-      "display": "Mikel Merino",
-      "detail": "",
-      "accept": [
-        "merino",
-        "mikel merino"
-      ]
-    },
-    {
-      "display": "Noni Madueke",
-      "detail": "",
-      "accept": [
-        "madueke",
-        "noni",
-        "noni madueke"
-      ]
-    },
-    {
-      "display": "Martin Ødegaard",
-      "detail": "",
-      "accept": [
-        "martin odegaard",
-        "odegaard"
-      ]
-    },
-    {
       "display": "Christos Tzolis",
-      "detail": "",
+      "detail": "2026-present",
       "accept": [
         "christos tzolis",
         "tzolis"
       ]
     },
     {
-      "display": "Kai Havertz",
-      "detail": "",
+      "display": "Oleksandr Zinchenko",
+      "detail": "2024-2025",
       "accept": [
-        "havertz",
-        "kai havertz"
+        "oleksandr zinchenko",
+        "zinchenko"
+      ]
+    },
+    {
+      "display": "Cédric Soares",
+      "detail": "2020-2024",
+      "accept": [
+        "cedric",
+        "cedric soares",
+        "cédric soares",
+        "soares"
+      ]
+    },
+    {
+      "display": "Alex Iwobi",
+      "detail": "2016-2019",
+      "accept": [
+        "alex iwobi",
+        "iwobi"
+      ]
+    },
+    {
+      "display": "Alexis Sánchez",
+      "detail": "2014-2016",
+      "accept": [
+        "alexis",
+        "alexis sanchez",
+        "alexis sánchez",
+        "sanchez",
+        "sánchez"
+      ]
+    },
+    {
+      "display": "Nacho Monreal",
+      "detail": "2013-2014",
+      "accept": [
+        "ignacio monreal",
+        "monreal",
+        "nacho monreal"
+      ]
+    },
+    {
+      "display": "Alex Song",
+      "detail": "2005-2012",
+      "accept": [
+        "alex song",
+        "alexandre song",
+        "song"
+      ]
+    },
+    {
+      "display": "Edu Gaspar",
+      "detail": "2000-2005",
+      "accept": [
+        "edu",
+        "edu gaspar",
+        "edú",
+        "gaspar"
+      ]
+    },
+    {
+      "display": "Emmanuel Petit",
+      "detail": "1997-2000",
+      "accept": [
+        "emmanuel petit",
+        "petit"
+      ]
+    },
+    {
+      "display": "David Hillier",
+      "detail": "1995-1996",
+      "accept": [
+        "david hillier",
+        "hillier"
       ]
     }
   ],
   "editorial": {
     "sources": [
-      "https://www.skysports.com/football/arsenal-vs-manchester-city/teams/559554"
+      "Historical squad-number records",
+      "Transfermarkt",
+      "MyFootballFacts",
+      "Official club squad announcements",
+      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
     ],
-    "researchConfidencePct": 98,
-    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies."
+    "cutoff": "2026-11-28",
+    "shirtNumber": 17,
+    "eleventhPlaceCheck": "John Jensen (1993-1995)",
+    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
+    "checks": [
+      "Zinchenko was sold to Ajax in Feb 2026 after a loan at Nottingham Forest; years show 2024-2025 as supplied.",
+      "Monreal is listed as 17 in 2012-13 (shared with Song) and 2013-14 in the season tables; kept as 2013-2014."
+    ]
   }
 }

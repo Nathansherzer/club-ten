@@ -3,100 +3,113 @@
   "club": "manchester-united",
   "clubLabel": "Man United:",
   "clubShort": "Man United",
-  "question": "name the 10 outfield players who started for Man United against Brentford in Gameweek 12",
-  "note": "Manchester United 0-4 Brentford, 28 Nov 2026 · outfield players only · unordered",
+  "question": "name the last 10 different players assigned Man United's No. 15 shirt in the Premier League squad-number era",
+  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Diogo Dalot",
-      "detail": "",
-      "accept": [
-        "dalot",
-        "diogo dalot"
-      ]
-    },
-    {
-      "display": "Harry Maguire",
-      "detail": "",
-      "accept": [
-        "harry maguire",
-        "maguire"
-      ]
-    },
-    {
-      "display": "Lisandro Martínez",
-      "detail": "",
-      "accept": [
-        "licha",
-        "lisandro martinez",
-        "martinez"
-      ]
-    },
-    {
       "display": "Leny Yoro",
-      "detail": "",
+      "detail": "2024-present",
       "accept": [
         "leny yoro",
         "yoro"
       ]
     },
     {
-      "display": "Patrick Dorgu",
-      "detail": "",
+      "display": "Sergio Reguilón",
+      "detail": "2023-2024",
       "accept": [
-        "dorgu",
-        "patrick dorgu"
+        "reguilon",
+        "reguilón",
+        "sergio reguilon",
+        "sergio reguilón"
       ]
     },
     {
-      "display": "Kobbie Mainoo",
-      "detail": "",
+      "display": "Marcel Sabitzer",
+      "detail": "2023",
       "accept": [
-        "kobbie mainoo",
-        "mainoo"
+        "marcel sabitzer",
+        "sabitzer"
       ]
     },
     {
-      "display": "Youri Tielemans",
-      "detail": "",
+      "display": "Andreas Pereira",
+      "detail": "2017-2022",
       "accept": [
-        "tielemans",
-        "youri tielemans"
+        "andreas",
+        "andreas pereira",
+        "pereira"
       ]
     },
     {
-      "display": "Bruno Fernandes",
-      "detail": "",
+      "display": "Adnan Januzaj",
+      "detail": "2016-2017",
       "accept": [
-        "bruno",
-        "bruno fernandes",
-        "fernandes"
+        "adnan januzaj",
+        "januzaj"
       ]
     },
     {
-      "display": "Amad Diallo",
-      "detail": "",
+      "display": "Nemanja Vidić",
+      "detail": "2006-2014",
       "accept": [
-        "amad",
-        "amad diallo",
-        "diallo"
+        "nemanja vidic",
+        "nemanja vidić",
+        "vidic",
+        "vidić"
       ]
     },
     {
-      "display": "Joshua Zirkzee",
-      "detail": "",
+      "display": "Kléberson",
+      "detail": "2003-2005",
       "accept": [
-        "josh zirkzee",
-        "joshua zirkzee",
-        "zirkzee"
+        "kleberson",
+        "kléberson"
+      ]
+    },
+    {
+      "display": "Luke Chadwick",
+      "detail": "2001-2003",
+      "accept": [
+        "chadwick",
+        "luke chadwick"
+      ]
+    },
+    {
+      "display": "Jesper Blomqvist",
+      "detail": "1998-2001",
+      "accept": [
+        "blomqvist",
+        "jesper blomqvist"
+      ]
+    },
+    {
+      "display": "Karel Poborský",
+      "detail": "1996-1997",
+      "accept": [
+        "karel poborsky",
+        "karel poborský",
+        "poborsky",
+        "poborský"
       ]
     }
   ],
   "editorial": {
     "sources": [
-      "https://www.skysports.com/football/manchester-united-vs-brentford/teams/5218352793467534232"
+      "Historical squad-number records",
+      "Transfermarkt",
+      "MyFootballFacts",
+      "Official club squad announcements",
+      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
     ],
-    "researchConfidencePct": 98,
-    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies."
+    "cutoff": "2026-11-28",
+    "shirtNumber": 15,
+    "eleventhPlaceCheck": "Graeme Tomlinson (1994-1996)",
+    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
+    "checks": [
+      "Adnan Januzaj qualifies because he was officially assigned No. 15 for 2016/17, despite never wearing it in a competitive match.",
+      "No. 15 was vacant in 2014/15 and 2015/16 and is skipped."
+    ]
   }
 }

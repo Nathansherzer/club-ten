@@ -3,100 +3,110 @@
   "club": "liverpool",
   "clubLabel": "Liverpool:",
   "clubShort": "Liverpool",
-  "question": "name the 10 outfield players who started for Liverpool against Everton in Gameweek 12",
-  "note": "Everton 1-1 Liverpool, 29 Nov 2026 · outfield players only · unordered",
+  "question": "name the last 10 different players assigned Liverpool's No. 18 shirt in the Premier League squad-number era",
+  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Jeremie Frimpong",
-      "detail": "",
+      "display": "Cody Gakpo",
+      "detail": "2023-present",
       "accept": [
-        "frimpong",
-        "jeremie frimpong"
+        "cody gakpo",
+        "gakpo"
       ]
     },
     {
-      "display": "Jérémy Jacquet",
-      "detail": "",
+      "display": "Takumi Minamino",
+      "detail": "2020-2022",
       "accept": [
-        "jacquet",
-        "jeremy jacquet"
+        "minamino",
+        "takumi minamino"
       ]
     },
     {
-      "display": "Virgil van Dijk",
-      "detail": "",
+      "display": "Alberto Moreno",
+      "detail": "2014-2019",
       "accept": [
-        "van dijk",
-        "virgil van dijk",
-        "vvd"
+        "alberto moreno",
+        "moreno"
       ]
     },
     {
-      "display": "Milos Kerkez",
-      "detail": "",
+      "display": "Dirk Kuyt",
+      "detail": "2006-2012",
       "accept": [
-        "kerkez",
-        "milos kerkez"
+        "dirk kuijt",
+        "dirk kuyt",
+        "kuijt",
+        "kuyt"
       ]
     },
     {
-      "display": "Alexis Mac Allister",
-      "detail": "",
+      "display": "Antonio Núñez",
+      "detail": "2004-2005",
       "accept": [
-        "alexis mac allister",
-        "mac allister",
-        "macallister"
+        "antonio nunez",
+        "antonio núñez",
+        "nunez",
+        "núñez"
       ]
     },
     {
-      "display": "Dominik Szoboszlai",
-      "detail": "",
+      "display": "John Arne Riise",
+      "detail": "2001-2004",
       "accept": [
-        "dominik",
-        "dominik szoboszlai",
-        "szoboszlai"
+        "john arne riise",
+        "riise"
       ]
     },
     {
-      "display": "Florian Wirtz",
-      "detail": "",
+      "display": "Erik Meijer",
+      "detail": "1999-2000",
       "accept": [
-        "florian wirtz",
-        "wirtz"
+        "erik meijer",
+        "meijer"
       ]
     },
     {
-      "display": "Rio Ngumoha",
-      "detail": "",
+      "display": "Jean-Michel Ferri",
+      "detail": "1998-1999",
       "accept": [
-        "ngumoha",
-        "rio ngumoha"
+        "ferri",
+        "jean-michel ferri"
       ]
     },
     {
-      "display": "Bradley Barcola",
-      "detail": "",
+      "display": "Michael Owen",
+      "detail": "1996-1998",
       "accept": [
-        "barcola",
-        "bradley barcola"
+        "michael owen",
+        "owen"
       ]
     },
     {
-      "display": "Alexander Isak",
-      "detail": "",
+      "display": "Phil Charnock",
+      "detail": "1993-1996",
       "accept": [
-        "alex isak",
-        "alexander isak",
-        "isak"
+        "charnock",
+        "phil charnock",
+        "philip charnock"
       ]
     }
   ],
   "editorial": {
     "sources": [
-      "https://www.skysports.com/football/everton-vs-liverpool/teams/559557"
+      "Historical squad-number records",
+      "Transfermarkt",
+      "MyFootballFacts",
+      "Official club squad announcements",
+      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
     ],
-    "researchConfidencePct": 98,
-    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies."
+    "cutoff": "2026-11-28",
+    "shirtNumber": 18,
+    "eleventhPlaceCheck": "Ronny Rosenthal (1993-1994)",
+    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
+    "checks": [
+      "No. 18 was vacant in 2005/06 and 2012-14 and is skipped."
+    ]
   }
 }

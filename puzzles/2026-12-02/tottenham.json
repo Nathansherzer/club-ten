@@ -2,106 +2,109 @@
   "date": "2026-12-02",
   "club": "tottenham",
   "clubLabel": "Spurs:",
-  "clubShort": "Spurs",
-  "question": "name the last 10 different players assigned Tottenham's No. 8 shirt in the Premier League squad-number era",
-  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
+  "clubShort": "Tottenham",
+  "question": "who were Spurs' 10 outfield starters against Sunderland in Gameweek 12",
+  "note": "Sunderland 0-2 Tottenham, 29 Nov 2026 · outfield players only · any order. Ties are broken by higher expected goals (xG).",
+  "bonus": "For an extra bonus, try to rank them from highest to lowest combined expected goals and expected assists (xG + xA) in that match.",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Conor Gallagher",
-      "detail": "2026-present",
+      "display": "Sandro Tonali",
+      "detail": "xG 0.59 · xA 0.16 · xG+xA 0.75",
       "accept": [
-        "conor gallagher",
-        "gallagher"
+        "sandro tonali",
+        "tonali"
       ]
     },
     {
-      "display": "Yves Bissouma",
-      "detail": "2023-2026",
+      "display": "James Maddison",
+      "detail": "xG 0.55 · xA 0.04 · xG+xA 0.59",
       "accept": [
-        "bissouma",
-        "yves bissouma"
+        "james maddison",
+        "maddison"
       ]
     },
     {
-      "display": "Harry Winks",
-      "detail": "2018-2023",
+      "display": "Archie Gray",
+      "detail": "xG 0.00 · xA 0.55 · xG+xA 0.55",
       "accept": [
-        "harry winks",
-        "winks"
+        "archie gray",
+        "gray"
       ]
     },
     {
-      "display": "Ryan Mason",
-      "detail": "2015-2016",
+      "display": "Andrew Robertson",
+      "detail": "xG 0.00 · xA 0.52 · xG+xA 0.52",
       "accept": [
-        "mason",
-        "ryan mason"
+        "andrew robertson",
+        "andy robertson",
+        "robertson"
       ]
     },
     {
-      "display": "Paulinho",
-      "detail": "2013-2015",
+      "display": "Rodrigo Bentancur",
+      "detail": "xG 0.10 · xA 0.03 · xG+xA 0.13",
       "accept": [
-        "paulinho"
+        "bentancur",
+        "rodrigo bentancur"
       ]
     },
     {
-      "display": "Scott Parker",
-      "detail": "2011-2013",
+      "display": "Jan Paul van Hecke",
+      "detail": "xG 0.02 · xA 0.11 · xG+xA 0.13",
       "accept": [
-        "parker",
-        "scott parker"
+        "hecke",
+        "jan paul van hecke",
+        "jpvh",
+        "van hecke"
       ]
     },
     {
-      "display": "Jermaine Jenas",
-      "detail": "2006-2011",
+      "display": "Mohammed Kudus",
+      "detail": "xG 0.02 · xA 0.09 · xG+xA 0.11",
       "accept": [
-        "jenas",
-        "jermaine jenas"
+        "kudus",
+        "mohammed kudus"
       ]
     },
     {
-      "display": "Danny Murphy",
-      "detail": "2006",
+      "display": "Omar Marmoush",
+      "detail": "xG 0.02 · xA 0.08 · xG+xA 0.10",
       "accept": [
-        "danny murphy",
-        "murphy"
+        "marmoush",
+        "omar marmoush"
       ]
     },
     {
-      "display": "Pedro Mendes",
-      "detail": "2004-2006",
+      "display": "Micky van de Ven",
+      "detail": "xG 0.03 · xA 0.06 · xG+xA 0.09",
       "accept": [
-        "mendes",
-        "pedro mendes"
+        "micky van de ven",
+        "van de ven",
+        "vandeven"
       ]
     },
     {
-      "display": "Hélder Postiga",
-      "detail": "2003-2004",
+      "display": "Dominic Solanke",
+      "detail": "xG 0.06 · xA 0.00 · xG+xA 0.06",
       "accept": [
-        "helder postiga",
-        "hélder postiga",
-        "postiga"
+        "dominic solanke",
+        "solanke"
       ]
     }
   ],
   "editorial": {
     "sources": [
-      "Historical squad-number records",
-      "Transfermarkt",
-      "MyFootballFacts",
-      "Official club squad announcements",
-      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
+      "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/teams/559563",
+      "https://fantasy.premierleague.com/api/event/12/live/",
+      "https://fantasy.premierleague.com/api/bootstrap-static/"
     ],
-    "cutoff": "2026-11-28",
-    "shirtNumber": 8,
-    "eleventhPlaceCheck": "Tim Sherwood (1999-2003)",
-    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
+    "researchConfidencePct": 98,
+    "cutoff": "2026-11-29",
+    "format": "Premier League 2026/27, Gameweek 12, Sunderland 0-2 Tottenham. The ten outfield players who started; goalkeeper and substitutes excluded. Names accepted in any order; answer order (slots 1-10) is the xG + xA ranking (match figures only, official FPL values at published two-decimal precision). Bonus scoring not yet decided.",
+    "ties": "Higher xG ranks first when xG + xA is equal. Bentancur (0.10) ranks above Van Hecke (0.02): both total 0.13.",
     "checks": [
-      "No. 8 was vacant in 2017/18 and is skipped."
+      "No 11th-place cutoff: eligibility is exactly ten outfield starters."
     ]
   }
 }

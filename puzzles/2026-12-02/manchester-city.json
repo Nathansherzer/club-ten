@@ -3,114 +3,98 @@
   "club": "manchester-city",
   "clubLabel": "Man City:",
   "clubShort": "Man City",
-  "question": "name the last 10 different players assigned Man City's No. 8 shirt in the Premier League squad-number era",
-  "note": "Sources: Historical squad-number records, Transfermarkt, MyFootballFacts and official club squad announcements. Data as of November 28, 2026.",
+  "question": "name the 10 outfield players who started for Man City against Arsenal in Gameweek 12",
+  "note": "Arsenal 2-2 Manchester City, 29 Nov 2026 · outfield players only · unordered",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Mateo Kovačić",
-      "detail": "2023-present",
+      "display": "Matheus Nunes",
+      "detail": "",
       "accept": [
-        "kovacic",
-        "kovačić",
-        "mateo",
-        "mateo kovacic",
-        "mateo kovačić"
+        "matheus nunes",
+        "nunes"
       ]
     },
     {
-      "display": "İlkay Gündoğan",
-      "detail": "2016-2023",
+      "display": "Abdukodir Khusanov",
+      "detail": "",
       "accept": [
-        "gundogan",
-        "gündoğan",
-        "ilkay",
-        "ilkay gundogan",
-        "i̇lkay gündoğan"
+        "abdukodir khusanov",
+        "khusanov"
       ]
     },
     {
-      "display": "Samir Nasri",
-      "detail": "2012-2016",
+      "display": "Marc Guéhi",
+      "detail": "",
       "accept": [
-        "nasri",
-        "samir nasri"
+        "guehi",
+        "marc guehi"
       ]
     },
     {
-      "display": "David Pizarro",
-      "detail": "2012",
+      "display": "Joško Gvardiol",
+      "detail": "",
       "accept": [
-        "david pizarro",
-        "pizarro"
+        "gvardiol",
+        "josko gvardiol"
       ]
     },
     {
-      "display": "Shaun Wright-Phillips",
-      "detail": "2008-2011",
+      "display": "Elliot Anderson",
+      "detail": "",
       "accept": [
-        "shaun wright phillips",
-        "shaun wright-phillips",
-        "swp",
-        "wright phillips",
-        "wright-phillips"
+        "anderson",
+        "elliot anderson"
       ]
     },
     {
-      "display": "Geovanni",
-      "detail": "2007-2008",
+      "display": "Ayyoub Bouaddi",
+      "detail": "",
       "accept": [
-        "geovanni"
+        "ayyoub bouaddi",
+        "bouaddi"
       ]
     },
     {
-      "display": "Joey Barton",
-      "detail": "2005-2007",
+      "display": "Iliman Ndiaye",
+      "detail": "",
       "accept": [
-        "barton",
-        "joey barton"
+        "iliman ndiaye",
+        "ndiaye"
       ]
     },
     {
-      "display": "Robbie Fowler",
-      "detail": "2003-2005",
+      "display": "Enzo Fernández",
+      "detail": "",
       "accept": [
-        "fowler",
-        "robbie fowler"
+        "enzo",
+        "enzo fernandez",
+        "fernandez"
       ]
     },
     {
-      "display": "Ali Benarbia",
-      "detail": "2002-2003",
+      "display": "Jérémy Doku",
+      "detail": "",
       "accept": [
-        "ali benarbia",
-        "benarbia"
+        "doku",
+        "jeremy doku"
       ]
     },
     {
-      "display": "Ian Bishop",
-      "detail": "2000-2001",
+      "display": "Erling Haaland",
+      "detail": "",
       "accept": [
-        "bishop",
-        "ian bishop"
+        "erling",
+        "erling haaland",
+        "haaland"
       ]
     }
   ],
   "editorial": {
     "sources": [
-      "Historical squad-number records",
-      "Transfermarkt",
-      "MyFootballFacts",
-      "Official club squad announcements",
-      "https://archives.casualfootballshirts.co.uk/squad-number-history/premier-league/ (season-by-season squad-number tables, used to cross-check holders)"
+      "https://www.skysports.com/football/arsenal-vs-manchester-city/teams/559554"
     ],
-    "cutoff": "2026-11-28",
-    "shirtNumber": 8,
-    "eleventhPlaceCheck": "Gerry Creaney (1995-1996; Paul Walsh also listed that season)",
-    "format": "Permanent squad-number era from 1993/94, Premier League seasons only. Official first-team squad-number assignments, including loans; a player counts once, ranked from most recent holder to oldest. Vacant seasons skipped. Years show the calendar years of the assignment.",
-    "checks": [
-      "City squad numbers from seasons outside the Premier League (1996-2000 and 2001/02) are excluded, so Macken and Colosimo (2001/02) do not count.",
-      "Shaun Wright-Phillips: a season table also lists him for 2011/12 with no appearances; he left in the 2011 summer window, so 2008-2011 is used (unresolved)."
-    ]
+    "researchConfidencePct": 98,
+    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies."
   }
 }
