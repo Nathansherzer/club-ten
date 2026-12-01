@@ -866,3 +866,6 @@ a.clubbtn { text-decoration: none; }
 .share-row .b-wa    { background:#25D366; color:#08260f; }
 .share-row .b-wa svg { fill:#08260f; }
 .share-row .b-share { background:#39506e; }
+
+/* Highlighted bonus line under a question (puzzle field "bonus") */
+.question .question-bonus { display:block; margin-top:10px; font-size:0.92rem; font-weight:700; line-height:1.4; color:var(--gold); }

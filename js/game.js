@@ -334,6 +334,20 @@ function buildGameBoard() {
   document.getElementById("clubName").textContent     = puzzle.clubLabel;
   document.getElementById("questionText").textContent = puzzle.question;
   document.getElementById("questionNote").textContent = puzzle.note;
+
+  // Optional highlighted line between the question and its note.
+  let bonusEl = document.getElementById("questionBonus");
+  if (puzzle.bonus) {
+    if (!bonusEl) {
+      bonusEl = document.createElement("span");
+      bonusEl.id = "questionBonus";
+      bonusEl.className = "question-bonus";
+      document.getElementById("questionNote").before(bonusEl);
+    }
+    bonusEl.textContent = puzzle.bonus;
+  } else if (bonusEl) {
+    bonusEl.remove();
+  }
   input.placeholder = puzzle.placeholder;
 
   // Optional one-off credit line (e.g. thanking a fan who caught an error),

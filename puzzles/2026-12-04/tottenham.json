@@ -4,7 +4,8 @@
   "clubLabel": "Spurs:",
   "clubShort": "Tottenham",
   "question": "who were Spurs' 10 outfield starters against Sunderland in Gameweek 12",
-  "note": "Sunderland 0-2 Tottenham, 29 Nov 2026 · outfield players only · any order. For an extra bonus, try to rank them from highest to lowest combined expected goals and expected assists (xG + xA) in that match. Ties are broken by higher expected goals (xG).",
+  "note": "Sunderland 0-2 Tottenham, 29 Nov 2026 · outfield players only · any order. Ties are broken by higher expected goals (xG).",
+  "bonus": "For an extra bonus, try to rank them from highest to lowest combined expected goals and expected assists (xG + xA) in that match.",
   "placeholder": "Type a player's name…",
   "answers": [
     {
