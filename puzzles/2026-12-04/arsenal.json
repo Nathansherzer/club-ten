@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-04",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 outfield players who started for Arsenal against Manchester City in Gameweek 12",
+  "note": "Arsenal 2-2 Manchester City, 29 Nov 2026 · outfield players only · unordered",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jurriën Timber",
+      "detail": "",
+      "accept": [
+        "jurrien timber",
+        "timber"
+      ]
+    },
+    {
+      "display": "Ezri Konsa",
+      "detail": "",
+      "accept": [
+        "ezri konsa",
+        "konsa"
+      ]
+    },
+    {
+      "display": "Gabriel Magalhães",
+      "detail": "",
+      "accept": [
+        "gabriel",
+        "gabriel magalhaes",
+        "magalhaes"
+      ]
+    },
+    {
+      "display": "Riccardo Calafiori",
+      "detail": "",
+      "accept": [
+        "calafiori",
+        "riccardo calafiori"
+      ]
+    },
+    {
+      "display": "Bruno Guimarães",
+      "detail": "",
+      "accept": [
+        "bruno",
+        "bruno guimaraes",
+        "guimaraes"
+      ]
+    },
+    {
+      "display": "Mikel Merino",
+      "detail": "",
+      "accept": [
+        "merino",
+        "mikel merino"
+      ]
+    },
+    {
+      "display": "Noni Madueke",
+      "detail": "",
+      "accept": [
+        "madueke",
+        "noni",
+        "noni madueke"
+      ]
+    },
+    {
+      "display": "Martin Ødegaard",
+      "detail": "",
+      "accept": [
+        "martin odegaard",
+        "odegaard"
+      ]
+    },
+    {
+      "display": "Christos Tzolis",
+      "detail": "",
+      "accept": [
+        "christos tzolis",
+        "tzolis"
+      ]
+    },
+    {
+      "display": "Kai Havertz",
+      "detail": "",
+      "accept": [
+        "havertz",
+        "kai havertz"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.skysports.com/football/arsenal-vs-manchester-city/teams/559554"
+    ],
+    "researchConfidencePct": 98,
+    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies."
+  }
+}

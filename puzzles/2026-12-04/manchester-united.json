@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-04",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 outfield players who started for Man United against Brentford in Gameweek 12",
+  "note": "Manchester United 0-4 Brentford, 28 Nov 2026 · outfield players only · unordered",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Diogo Dalot",
+      "detail": "",
+      "accept": [
+        "dalot",
+        "diogo dalot"
+      ]
+    },
+    {
+      "display": "Harry Maguire",
+      "detail": "",
+      "accept": [
+        "harry maguire",
+        "maguire"
+      ]
+    },
+    {
+      "display": "Lisandro Martínez",
+      "detail": "",
+      "accept": [
+        "licha",
+        "lisandro martinez",
+        "martinez"
+      ]
+    },
+    {
+      "display": "Leny Yoro",
+      "detail": "",
+      "accept": [
+        "leny yoro",
+        "yoro"
+      ]
+    },
+    {
+      "display": "Patrick Dorgu",
+      "detail": "",
+      "accept": [
+        "dorgu",
+        "patrick dorgu"
+      ]
+    },
+    {
+      "display": "Kobbie Mainoo",
+      "detail": "",
+      "accept": [
+        "kobbie mainoo",
+        "mainoo"
+      ]
+    },
+    {
+      "display": "Youri Tielemans",
+      "detail": "",
+      "accept": [
+        "tielemans",
+        "youri tielemans"
+      ]
+    },
+    {
+      "display": "Bruno Fernandes",
+      "detail": "",
+      "accept": [
+        "bruno",
+        "bruno fernandes",
+        "fernandes"
+      ]
+    },
+    {
+      "display": "Amad Diallo",
+      "detail": "",
+      "accept": [
+        "amad",
+        "amad diallo",
+        "diallo"
+      ]
+    },
+    {
+      "display": "Joshua Zirkzee",
+      "detail": "",
+      "accept": [
+        "josh zirkzee",
+        "joshua zirkzee",
+        "zirkzee"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.skysports.com/football/manchester-united-vs-brentford/teams/5218352793467534232"
+    ],
+    "researchConfidencePct": 98,
+    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies."
+  }
+}

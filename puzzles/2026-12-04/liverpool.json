@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-04",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 outfield players who started for Liverpool against Everton in Gameweek 12",
+  "note": "Everton 1-1 Liverpool, 29 Nov 2026 · outfield players only · unordered",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jeremie Frimpong",
+      "detail": "",
+      "accept": [
+        "frimpong",
+        "jeremie frimpong"
+      ]
+    },
+    {
+      "display": "Jérémy Jacquet",
+      "detail": "",
+      "accept": [
+        "jacquet",
+        "jeremy jacquet"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "",
+      "accept": [
+        "van dijk",
+        "virgil van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Milos Kerkez",
+      "detail": "",
+      "accept": [
+        "kerkez",
+        "milos kerkez"
+      ]
+    },
+    {
+      "display": "Alexis Mac Allister",
+      "detail": "",
+      "accept": [
+        "alexis mac allister",
+        "mac allister",
+        "macallister"
+      ]
+    },
+    {
+      "display": "Dominik Szoboszlai",
+      "detail": "",
+      "accept": [
+        "dominik",
+        "dominik szoboszlai",
+        "szoboszlai"
+      ]
+    },
+    {
+      "display": "Florian Wirtz",
+      "detail": "",
+      "accept": [
+        "florian wirtz",
+        "wirtz"
+      ]
+    },
+    {
+      "display": "Rio Ngumoha",
+      "detail": "",
+      "accept": [
+        "ngumoha",
+        "rio ngumoha"
+      ]
+    },
+    {
+      "display": "Bradley Barcola",
+      "detail": "",
+      "accept": [
+        "barcola",
+        "bradley barcola"
+      ]
+    },
+    {
+      "display": "Alexander Isak",
+      "detail": "",
+      "accept": [
+        "alex isak",
+        "alexander isak",
+        "isak"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.skysports.com/football/everton-vs-liverpool/teams/559557"
+    ],
+    "researchConfidencePct": 98,
+    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies."
+  }
+}

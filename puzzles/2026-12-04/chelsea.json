@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-04",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 outfield players who started for Chelsea against Nottingham Forest in Gameweek 12",
+  "note": "Nottingham Forest 3-2 Chelsea, 27 Nov 2026 · outfield players only · unordered",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Josh Acheampong",
+      "detail": "",
+      "accept": [
+        "acheampong",
+        "josh acheampong"
+      ]
+    },
+    {
+      "display": "Wesley Fofana",
+      "detail": "",
+      "accept": [
+        "fofana",
+        "wesley fofana"
+      ]
+    },
+    {
+      "display": "Moisés Caicedo",
+      "detail": "",
+      "accept": [
+        "caicedo",
+        "moises caicedo"
+      ]
+    },
+    {
+      "display": "Pep Chavarría",
+      "detail": "",
+      "accept": [
+        "chavarria",
+        "pep chavarria"
+      ]
+    },
+    {
+      "display": "Roméo Lavia",
+      "detail": "",
+      "accept": [
+        "lavia",
+        "romeo lavia"
+      ]
+    },
+    {
+      "display": "Jordan Henderson",
+      "detail": "",
+      "accept": [
+        "henderson",
+        "jordan henderson"
+      ]
+    },
+    {
+      "display": "Pedro Neto",
+      "detail": "",
+      "accept": [
+        "neto",
+        "pedro neto"
+      ]
+    },
+    {
+      "display": "Cole Palmer",
+      "detail": "",
+      "accept": [
+        "cole palmer",
+        "palmer"
+      ]
+    },
+    {
+      "display": "Morgan Rogers",
+      "detail": "",
+      "accept": [
+        "morgan rogers",
+        "rogers"
+      ]
+    },
+    {
+      "display": "Danny Welbeck",
+      "detail": "",
+      "accept": [
+        "danny welbeck",
+        "welbeck"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.skysports.com/football/nottingham-forest-vs-chelsea/teams/559562"
+    ],
+    "researchConfidencePct": 98,
+    "format": "Premier League 2026/27, Gameweek 12. The ten outfield players who started the match; goalkeeper and substitutes excluded. Accepted in any order. Exactly ten qualify, so no 11th-place cutoff applies.",
+    "checks": [
+      "Fofana was sent off but still qualifies because he started. Emegha came on as a substitute and does not qualify."
+    ]
+  }
+}

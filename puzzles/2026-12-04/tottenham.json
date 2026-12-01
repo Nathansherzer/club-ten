@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-04",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Tottenham",
+  "question": "who were Spurs' 10 outfield starters against Sunderland in Gameweek 12",
+  "note": "Sunderland 0-2 Tottenham, 29 Nov 2026 · outfield players only · any order. For an extra bonus, try to rank them from highest to lowest combined expected goals and expected assists (xG + xA) in that match. Ties are broken by higher expected goals (xG).",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Sandro Tonali",
+      "detail": "xG 0.59 · xA 0.16 · xG+xA 0.75",
+      "accept": [
+        "sandro tonali",
+        "tonali"
+      ]
+    },
+    {
+      "display": "James Maddison",
+      "detail": "xG 0.55 · xA 0.04 · xG+xA 0.59",
+      "accept": [
+        "james maddison",
+        "maddison"
+      ]
+    },
+    {
+      "display": "Archie Gray",
+      "detail": "xG 0.00 · xA 0.55 · xG+xA 0.55",
+      "accept": [
+        "archie gray",
+        "gray"
+      ]
+    },
+    {
+      "display": "Andrew Robertson",
+      "detail": "xG 0.00 · xA 0.52 · xG+xA 0.52",
+      "accept": [
+        "andrew robertson",
+        "andy robertson",
+        "robertson"
+      ]
+    },
+    {
+      "display": "Rodrigo Bentancur",
+      "detail": "xG 0.10 · xA 0.03 · xG+xA 0.13",
+      "accept": [
+        "bentancur",
+        "rodrigo bentancur"
+      ]
+    },
+    {
+      "display": "Jan Paul van Hecke",
+      "detail": "xG 0.02 · xA 0.11 · xG+xA 0.13",
+      "accept": [
+        "hecke",
+        "jan paul van hecke",
+        "jpvh",
+        "van hecke"
+      ]
+    },
+    {
+      "display": "Mohammed Kudus",
+      "detail": "xG 0.02 · xA 0.09 · xG+xA 0.11",
+      "accept": [
+        "kudus",
+        "mohammed kudus"
+      ]
+    },
+    {
+      "display": "Omar Marmoush",
+      "detail": "xG 0.02 · xA 0.08 · xG+xA 0.10",
+      "accept": [
+        "marmoush",
+        "omar marmoush"
+      ]
+    },
+    {
+      "display": "Micky van de Ven",
+      "detail": "xG 0.03 · xA 0.06 · xG+xA 0.09",
+      "accept": [
+        "micky van de ven",
+        "van de ven",
+        "vandeven"
+      ]
+    },
+    {
+      "display": "Dominic Solanke",
+      "detail": "xG 0.06 · xA 0.00 · xG+xA 0.06",
+      "accept": [
+        "dominic solanke",
+        "solanke"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/teams/559563",
+      "https://fantasy.premierleague.com/api/event/12/live/",
+      "https://fantasy.premierleague.com/api/bootstrap-static/"
+    ],
+    "researchConfidencePct": 98,
+    "cutoff": "2026-11-29",
+    "format": "Premier League 2026/27, Gameweek 12, Sunderland 0-2 Tottenham. The ten outfield players who started; goalkeeper and substitutes excluded. Names accepted in any order; answer order (slots 1-10) is the xG + xA ranking (match figures only, official FPL values at published two-decimal precision). Bonus scoring not yet decided.",
+    "ties": "Higher xG ranks first when xG + xA is equal. Bentancur (0.10) ranks above Van Hecke (0.02): both total 0.13.",
+    "checks": [
+      "No 11th-place cutoff: eligibility is exactly ten outfield starters."
+    ]
+  }
+}
