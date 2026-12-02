@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-07",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 players who scored the most league goals for Man United before the Premier League era began",
+  "note": "Football League goals in all divisions, through the end of 1991/92 · league only, no cups or play-offs · Ties are broken by who scored their first league goal for the club earlier.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Bobby Charlton",
+      "detail": "199 league goals",
+      "accept": [
+        "bobby charlton",
+        "charlton",
+        "robert charlton",
+        "sir bobby charlton"
+      ]
+    },
+    {
+      "display": "Jack Rowley",
+      "detail": "182 league goals",
+      "accept": [
+        "jack rowley",
+        "john rowley",
+        "rowley"
+      ]
+    },
+    {
+      "display": "Denis Law",
+      "detail": "171 league goals",
+      "accept": [
+        "denis law",
+        "law"
+      ]
+    },
+    {
+      "display": "Dennis Viollet",
+      "detail": "159 league goals",
+      "accept": [
+        "dennis viollet",
+        "viollet"
+      ]
+    },
+    {
+      "display": "Joe Spence",
+      "detail": "158 league goals",
+      "accept": [
+        "joe spence",
+        "joseph spence",
+        "spence"
+      ]
+    },
+    {
+      "display": "George Best",
+      "detail": "137 league goals",
+      "accept": [
+        "best",
+        "george best"
+      ]
+    },
+    {
+      "display": "Stan Pearson",
+      "detail": "127 league goals",
+      "accept": [
+        "pearson",
+        "stan pearson",
+        "stanley pearson"
+      ]
+    },
+    {
+      "display": "David Herd",
+      "detail": "114 league goals",
+      "accept": [
+        "david herd",
+        "herd"
+      ]
+    },
+    {
+      "display": "Tommy Taylor",
+      "detail": "112 league goals",
+      "accept": [
+        "taylor",
+        "thomas taylor",
+        "tommy taylor"
+      ]
+    },
+    {
+      "display": "Joe Cassidy",
+      "detail": "90 league goals",
+      "accept": [
+        "cassidy",
+        "joe cassidy",
+        "joseph cassidy"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.mufcinfo.com/manupag/complete_all_time_goalscoring_records/domestic_competition/all_league_goals_only.html",
+      "https://www.mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/cassidy_joseph.html"
+    ],
+    "researchConfidencePct": 97,
+    "cutoff": "End of 1991/92 season",
+    "eleventhPlaceCheck": "Sandy Turnbull | 90 (editorial verification only, not an accepted answer)",
+    "ties": "CUTOFF TIE: Cassidy and Turnbull both 90 regular league goals. Cassidy takes 10th: first league goal earlier (strict league: 23 Mar 1895 v Grimsby Town; Turnbull joined 1906). MUFCInfo lists 91 for Cassidy, which includes his goal in the 27 Apr 1893 relegation test match v Birmingham City; excluded under these rules, leaving 90. Checked against the MUFCInfo player page.",
+    "format": "Football League goals across all divisions through the end of 1991/92, for the selected club only, including records under former names (e.g. Newton Heath). Excludes cups, European competitions, shields, play-offs/test matches, friendlies, wartime competitions and voided matches, and all goals from 1992/93 onward. Each player once; ranked by league goals, highest first; tiebreak: earlier first league goal for the club."
+  }
+}

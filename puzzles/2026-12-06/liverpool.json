@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-06",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players who earned the most England caps while playing for Liverpool during the Premier League era",
+  "note": "England men's appearances from 15 August 1992 to 2 December 2026, friendlies included · only caps won while at the club · ties broken by England minutes at the club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Steven Gerrard",
+      "detail": "114 England caps",
+      "accept": [
+        "steven gerrard",
+        "steve gerrard",
+        "gerrard"
+      ]
+    },
+    {
+      "display": "Jordan Henderson",
+      "detail": "76 England caps",
+      "accept": [
+        "jordan henderson",
+        "henderson"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "60 England caps",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Glen Johnson",
+      "detail": "39 England caps",
+      "accept": [
+        "glen johnson"
+      ]
+    },
+    {
+      "display": "Jamie Carragher",
+      "detail": "38 England caps",
+      "accept": [
+        "jamie carragher",
+        "carragher"
+      ]
+    },
+    {
+      "display": "Emile Heskey",
+      "detail": "35 England caps",
+      "accept": [
+        "emile heskey",
+        "heskey"
+      ]
+    },
+    {
+      "display": "Trent Alexander-Arnold",
+      "detail": "34 England caps",
+      "accept": [
+        "trent alexander arnold",
+        "trent alexander-arnold",
+        "alexander arnold",
+        "trent"
+      ]
+    },
+    {
+      "display": "Peter Crouch",
+      "detail": "27 England caps",
+      "accept": [
+        "peter crouch",
+        "crouch"
+      ]
+    },
+    {
+      "display": "Adam Lallana",
+      "detail": "25 England caps",
+      "accept": [
+        "adam lallana",
+        "lallana"
+      ]
+    },
+    {
+      "display": "Steve McManaman",
+      "detail": "24 England caps",
+      "accept": [
+        "steve mcmanaman",
+        "mcmanaman"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2 December 2026, inclusive",
+    "notes": [
+      "Next outside the top 10: Daniel Sturridge and Robbie Fowler, both with 22 caps.",
+      "Neither is tied with 10th place."
+    ],
+    "researchConfidencePct": 98,
+    "sources": [
+      "https://www.englandstats.com/club.php?cid=57"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-07",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players who scored the most league goals for Man City before the Premier League era began",
+  "note": "Football League goals in all divisions, through the end of 1991/92 · league only, no cups or play-offs · Ties are broken by who scored their first league goal for the club earlier.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Tommy Johnson",
+      "detail": "158 league goals",
+      "accept": [
+        "johnson",
+        "thomas johnson",
+        "tommy johnson"
+      ]
+    },
+    {
+      "display": "Eric Brook",
+      "detail": "158 league goals",
+      "accept": [
+        "brook",
+        "eric brook"
+      ]
+    },
+    {
+      "display": "Billy Meredith",
+      "detail": "146 league goals",
+      "accept": [
+        "billy meredith",
+        "meredith",
+        "william meredith"
+      ]
+    },
+    {
+      "display": "Joe Hayes",
+      "detail": "142 league goals",
+      "accept": [
+        "hayes",
+        "joe hayes",
+        "joseph hayes"
+      ]
+    },
+    {
+      "display": "Billy Gillespie",
+      "detail": "126 league goals",
+      "accept": [
+        "billie gillespie",
+        "billy gillespie",
+        "gillespie",
+        "william gillespie"
+      ]
+    },
+    {
+      "display": "Tommy Browell",
+      "detail": "122 league goals",
+      "accept": [
+        "browell",
+        "thomas browell",
+        "tommy browell"
+      ]
+    },
+    {
+      "display": "Horace Barnes",
+      "detail": "120 league goals",
+      "accept": [
+        "barnes",
+        "horace barnes"
+      ]
+    },
+    {
+      "display": "Colin Bell",
+      "detail": "117 league goals",
+      "accept": [
+        "bell",
+        "colin bell"
+      ]
+    },
+    {
+      "display": "Frank Roberts",
+      "detail": "116 league goals",
+      "accept": [
+        "francis roberts",
+        "frank roberts",
+        "roberts"
+      ]
+    },
+    {
+      "display": "Francis Lee",
+      "detail": "112 league goals",
+      "accept": [
+        "francis lee",
+        "franny lee",
+        "lee"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://gjfootballarchive.com/2025/12/05/manchester-citys-100-league-goalscorers-comparison/"
+    ],
+    "researchConfidencePct": 99,
+    "cutoff": "End of 1991/92 season",
+    "eleventhPlaceCheck": "Fred Tilson | 110 (editorial verification only, not an accepted answer)",
+    "ties": "Johnson ranks above Brook: both 158, Johnson's first league goal for the club was earlier. No tie between 10th and 11th.",
+    "format": "Football League goals across all divisions through the end of 1991/92, for the selected club only, including records under former names (e.g. Newton Heath). Excludes cups, European competitions, shields, play-offs/test matches, friendlies, wartime competitions and voided matches, and all goals from 1992/93 onward. Each player once; ranked by league goals, highest first; tiebreak: earlier first league goal for the club."
+  }
+}

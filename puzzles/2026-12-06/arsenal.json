@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-06",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players who earned the most England caps while playing for Arsenal during the Premier League era",
+  "note": "England men's appearances from 15 August 1992 to 2 December 2026, friendlies included · only caps won while at the club · ties broken by England minutes at the club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "David Seaman",
+      "detail": "66 England caps",
+      "accept": [
+        "david seaman",
+        "seaman"
+      ]
+    },
+    {
+      "display": "Bukayo Saka",
+      "detail": "59 England caps",
+      "accept": [
+        "bukayo saka",
+        "saka"
+      ]
+    },
+    {
+      "display": "Ashley Cole",
+      "detail": "52 England caps",
+      "accept": [
+        "ashley cole"
+      ]
+    },
+    {
+      "display": "Tony Adams",
+      "detail": "47 England caps",
+      "accept": [
+        "tony adams",
+        "adams"
+      ]
+    },
+    {
+      "display": "Theo Walcott",
+      "detail": "47 England caps",
+      "accept": [
+        "theo walcott",
+        "walcott"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "39 England caps",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Martin Keown",
+      "detail": "34 England caps",
+      "accept": [
+        "martin keown",
+        "keown"
+      ]
+    },
+    {
+      "display": "Jack Wilshere",
+      "detail": "34 England caps",
+      "accept": [
+        "jack wilshere",
+        "wilshere"
+      ]
+    },
+    {
+      "display": "Sol Campbell",
+      "detail": "29 England caps",
+      "accept": [
+        "sol campbell",
+        "campbell"
+      ]
+    },
+    {
+      "display": "Alex Oxlade-Chamberlain",
+      "detail": "27 England caps",
+      "accept": [
+        "alex oxlade chamberlain",
+        "alex oxlade-chamberlain",
+        "oxlade chamberlain",
+        "oxlade",
+        "chamberlain"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2 December 2026, inclusive",
+    "notes": [
+      "Adams ranks above Walcott on qualifying England minutes.",
+      "Keown ranks above Wilshere on qualifying England minutes.",
+      "Exclude pre-15 August 1992 appearances for Seaman, Adams and Ian Wright.",
+      "First excluded player: Ian Wright, 26 caps.",
+      "No tie at the 10th-place cutoff."
+    ],
+    "researchConfidencePct": 97,
+    "sources": [
+      "https://www.englandstats.com/club.php?cid=4"
+    ]
+  }
+}

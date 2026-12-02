@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-07",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players who scored the most league goals for Liverpool before the Premier League era began",
+  "note": "Football League goals in all divisions, through the end of 1991/92 · league only, no cups or play-offs · Ties are broken by who scored their first league goal for the club earlier.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Roger Hunt",
+      "detail": "244 league goals",
+      "accept": [
+        "hunt",
+        "roger hunt"
+      ]
+    },
+    {
+      "display": "Gordon Hodgson",
+      "detail": "233 league goals",
+      "accept": [
+        "gordon hodgson",
+        "hodgson"
+      ]
+    },
+    {
+      "display": "Billy Liddell",
+      "detail": "215 league goals",
+      "accept": [
+        "billy liddell",
+        "liddell",
+        "william liddell"
+      ]
+    },
+    {
+      "display": "Ian Rush",
+      "detail": "184 league goals",
+      "accept": [
+        "ian rush",
+        "rush"
+      ]
+    },
+    {
+      "display": "Harry Chambers",
+      "detail": "135 league goals",
+      "accept": [
+        "chambers",
+        "harry chambers",
+        "henry chambers"
+      ]
+    },
+    {
+      "display": "Jack Parkinson",
+      "detail": "123 league goals",
+      "accept": [
+        "jack parkinson",
+        "john parkinson",
+        "parkinson"
+      ]
+    },
+    {
+      "display": "Sam Raybould",
+      "detail": "120 league goals",
+      "accept": [
+        "raybould",
+        "sam raybould",
+        "samuel raybould"
+      ]
+    },
+    {
+      "display": "Kenny Dalglish",
+      "detail": "118 league goals",
+      "accept": [
+        "dalglish",
+        "kenneth dalglish",
+        "kenny dalglish"
+      ]
+    },
+    {
+      "display": "Dick Forshaw",
+      "detail": "117 league goals",
+      "accept": [
+        "dick forshaw",
+        "forshaw",
+        "richard forshaw"
+      ]
+    },
+    {
+      "display": "Jack Balmer",
+      "detail": "98 league goals",
+      "accept": [
+        "balmer",
+        "jack balmer",
+        "john balmer"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.lfchistory.net/stats/player-goalscorers/1",
+      "https://www.lfchistory.net/players/404"
+    ],
+    "researchConfidencePct": 98,
+    "cutoff": "End of 1991/92 season",
+    "eleventhPlaceCheck": "Ian St John | 95 (editorial verification only, not an accepted answer)",
+    "ties": "No ties. Rush's 184 excludes his 45 Premier League goals.",
+    "format": "Football League goals across all divisions through the end of 1991/92, for the selected club only, including records under former names (e.g. Newton Heath). Excludes cups, European competitions, shields, play-offs/test matches, friendlies, wartime competitions and voided matches, and all goals from 1992/93 onward. Each player once; ranked by league goals, highest first; tiebreak: earlier first league goal for the club."
+  }
+}

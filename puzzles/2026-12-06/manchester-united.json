@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-06",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 players who earned the most England caps while playing for Manchester United during the Premier League era",
+  "note": "England men's appearances from 15 August 1992 to 2 December 2026, friendlies included · only caps won while at the club · ties broken by England minutes at the club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Wayne Rooney",
+      "detail": "102 England caps",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Gary Neville",
+      "detail": "85 England caps",
+      "accept": [
+        "gary neville"
+      ]
+    },
+    {
+      "display": "Paul Scholes",
+      "detail": "66 England caps",
+      "accept": [
+        "paul scholes",
+        "scholes"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "63 England caps",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "David Beckham",
+      "detail": "60 England caps",
+      "accept": [
+        "david beckham",
+        "beckham"
+      ]
+    },
+    {
+      "display": "Rio Ferdinand",
+      "detail": "54 England caps",
+      "accept": [
+        "rio ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Phil Neville",
+      "detail": "52 England caps",
+      "accept": [
+        "phil neville",
+        "philip neville"
+      ]
+    },
+    {
+      "display": "Harry Maguire",
+      "detail": "46 England caps",
+      "accept": [
+        "harry maguire",
+        "maguire"
+      ]
+    },
+    {
+      "display": "Nicky Butt",
+      "detail": "35 England caps",
+      "accept": [
+        "nicky butt",
+        "butt"
+      ]
+    },
+    {
+      "display": "Chris Smalling",
+      "detail": "31 England caps",
+      "accept": [
+        "chris smalling",
+        "smalling"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2 December 2026, inclusive",
+    "notes": [
+      "IMPORTANT: There is a tie at the cutoff.",
+      "Chris Smalling: 31 qualifying caps, 2,454 minutes.",
+      "Luke Shaw: 31 qualifying caps, 2,348 minutes.",
+      "Smalling takes 10th place on minutes. Shaw is 11th.",
+      "Shaw's qualifying minutes exclude 209 minutes from his three Southampton appearances.",
+      "Rashford's appearances while on loan elsewhere are excluded. Club attribution follows the club represented on the match date."
+    ],
+    "researchConfidencePct": 97,
+    "sources": [
+      "https://www.englandstats.com/club.php?cid=61"
+    ]
+  }
+}

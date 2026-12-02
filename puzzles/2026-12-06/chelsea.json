@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-06",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 players who earned the most England caps while playing for Chelsea during the Premier League era",
+  "note": "England men's appearances from 15 August 1992 to 2 December 2026, friendlies included · only caps won while at the club · ties broken by England minutes at the club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Frank Lampard",
+      "detail": "104 England caps",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "John Terry",
+      "detail": "78 England caps",
+      "accept": [
+        "john terry",
+        "terry"
+      ]
+    },
+    {
+      "display": "Ashley Cole",
+      "detail": "55 England caps",
+      "accept": [
+        "ashley cole"
+      ]
+    },
+    {
+      "display": "Gary Cahill",
+      "detail": "54 England caps",
+      "accept": [
+        "gary cahill",
+        "cahill"
+      ]
+    },
+    {
+      "display": "Joe Cole",
+      "detail": "46 England caps",
+      "accept": [
+        "joe cole"
+      ]
+    },
+    {
+      "display": "Mason Mount",
+      "detail": "36 England caps",
+      "accept": [
+        "mason mount",
+        "mount"
+      ]
+    },
+    {
+      "display": "Reece James",
+      "detail": "29 England caps",
+      "accept": [
+        "reece james"
+      ]
+    },
+    {
+      "display": "Wayne Bridge",
+      "detail": "19 England caps",
+      "accept": [
+        "wayne bridge",
+        "bridge"
+      ]
+    },
+    {
+      "display": "Graeme Le Saux",
+      "detail": "16 England caps",
+      "accept": [
+        "graeme le saux",
+        "le saux",
+        "lesaux"
+      ]
+    },
+    {
+      "display": "Dennis Wise",
+      "detail": "16 England caps",
+      "accept": [
+        "dennis wise",
+        "wise"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2 December 2026, inclusive",
+    "notes": [
+      "Le Saux ranks above Wise on qualifying England minutes, approximately 1,284 versus 1,100.",
+      "Wise's five England appearances before the Premier League began are excluded.",
+      "First excluded player: Shaun Wright-Phillips, 15 caps.",
+      "No tie at the 10th-place cutoff.",
+      "EnglandStats incorrectly attributes two October 2008 Wright-Phillips appearances to Chelsea. He returned to Manchester City on 28 August 2008. Those two appearances belong to City."
+    ],
+    "researchConfidencePct": 96,
+    "sources": [
+      "https://www.englandstats.com/club.php?cid=27"
+    ]
+  }
+}

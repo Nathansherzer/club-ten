@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-06",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players who earned the most England caps while playing for Tottenham Hotspur during the Premier League era",
+  "note": "England men's appearances from 15 August 1992 to 2 December 2026, friendlies included · only caps won while at the club · ties broken by England minutes at the club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Harry Kane",
+      "detail": "84 England caps",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Eric Dier",
+      "detail": "49 England caps",
+      "accept": [
+        "eric dier",
+        "dier"
+      ]
+    },
+    {
+      "display": "Jermain Defoe",
+      "detail": "49 England caps",
+      "accept": [
+        "jermain defoe",
+        "defoe"
+      ]
+    },
+    {
+      "display": "Sol Campbell",
+      "detail": "40 England caps",
+      "accept": [
+        "sol campbell",
+        "campbell"
+      ]
+    },
+    {
+      "display": "Teddy Sheringham",
+      "detail": "38 England caps",
+      "accept": [
+        "teddy sheringham",
+        "edward sheringham",
+        "sheringham"
+      ]
+    },
+    {
+      "display": "Paul Robinson",
+      "detail": "37 England caps",
+      "accept": [
+        "paul robinson"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "37 England caps",
+      "accept": [
+        "dele alli",
+        "dele",
+        "alli"
+      ]
+    },
+    {
+      "display": "Darren Anderton",
+      "detail": "30 England caps",
+      "accept": [
+        "darren anderton",
+        "anderton"
+      ]
+    },
+    {
+      "display": "Danny Rose",
+      "detail": "29 England caps",
+      "accept": [
+        "danny rose"
+      ]
+    },
+    {
+      "display": "Kyle Walker",
+      "detail": "27 England caps",
+      "accept": [
+        "kyle walker",
+        "walker"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2 December 2026, inclusive",
+    "notes": [
+      "Dier ranks above Defoe on qualifying minutes: 4,181 versus 2,069.",
+      "Robinson ranks above Alli on qualifying minutes: 3,170 versus 2,442.",
+      "Next outside the top 10: Ledley King and Aaron Lennon, both with 21 caps.",
+      "King ranks above Lennon on minutes, 1,250 versus 992, making King 11th.",
+      "No tie at the 10th-place cutoff.",
+      "Exclude players whose qualifying England appearances all preceded the Premier League, including Gary Lineker and Glenn Hoddle."
+    ],
+    "researchConfidencePct": 97,
+    "sources": [
+      "https://www.englandstats.com/club.php?cid=109"
+    ]
+  }
+}

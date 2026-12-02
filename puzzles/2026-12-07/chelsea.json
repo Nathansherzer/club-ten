@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 players who scored the most league goals for Chelsea before the Premier League era began",
+  "note": "Football League goals in all divisions, through the end of 1991/92 · league only, no cups or play-offs · Ties are broken by who scored their first league goal for the club earlier.",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Bobby Tambling",
+      "detail": "164 league goals",
+      "accept": [
+        "bobby tambling",
+        "robert tambling",
+        "tambling"
+      ]
+    },
+    {
+      "display": "Kerry Dixon",
+      "detail": "147 league goals",
+      "accept": [
+        "dixon",
+        "kerry dixon"
+      ]
+    },
+    {
+      "display": "Roy Bentley",
+      "detail": "128 league goals",
+      "accept": [
+        "bentley",
+        "roy bentley"
+      ]
+    },
+    {
+      "display": "Jimmy Greaves",
+      "detail": "124 league goals",
+      "accept": [
+        "greaves",
+        "james greaves",
+        "jimmy greaves"
+      ]
+    },
+    {
+      "display": "George Mills",
+      "detail": "118 league goals",
+      "accept": [
+        "george mills",
+        "mills"
+      ]
+    },
+    {
+      "display": "Peter Osgood",
+      "detail": "105 league goals",
+      "accept": [
+        "osgood",
+        "peter osgood"
+      ]
+    },
+    {
+      "display": "George Hilsdon",
+      "detail": "99 league goals",
+      "accept": [
+        "george hilsdon",
+        "hilsdon"
+      ]
+    },
+    {
+      "display": "Barry Bridges",
+      "detail": "80 league goals",
+      "accept": [
+        "barry bridges",
+        "bridges"
+      ]
+    },
+    {
+      "display": "Tommy Baldwin",
+      "detail": "74 league goals",
+      "accept": [
+        "baldwin",
+        "thomas baldwin",
+        "tommy baldwin"
+      ]
+    },
+    {
+      "display": "Hughie Gallacher",
+      "detail": "72 league goals",
+      "accept": [
+        "gallacher",
+        "hugh gallacher",
+        "hughie gallacher"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.chelseafc.com/en/news/article/sunderland-vs-chelsea-key-statistics-and-facts-26-27 (\"Chelsea's all-time top league scorers\" under Milestones)"
+    ],
+    "researchConfidencePct": 99,
+    "cutoff": "End of 1991/92 season",
+    "eleventhPlaceCheck": "Bob Whittingham | 71 (editorial verification only, not an accepted answer)",
+    "ties": "No ties.",
+    "format": "Football League goals across all divisions through the end of 1991/92, for the selected club only, including records under former names (e.g. Newton Heath). Excludes cups, European competitions, shields, play-offs/test matches, friendlies, wartime competitions and voided matches, and all goals from 1992/93 onward. Each player once; ranked by league goals, highest first; tiebreak: earlier first league goal for the club."
+  }
+}

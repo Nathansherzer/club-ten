@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-06",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players who earned the most England caps while playing for Manchester City during the Premier League era",
+  "note": "England men's appearances from 15 August 1992 to 2 December 2026, friendlies included · only caps won while at the club · ties broken by England minutes at the club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "John Stones",
+      "detail": "80 England caps",
+      "accept": [
+        "john stones",
+        "stones"
+      ]
+    },
+    {
+      "display": "Kyle Walker",
+      "detail": "66 England caps",
+      "accept": [
+        "kyle walker",
+        "walker"
+      ]
+    },
+    {
+      "display": "Joe Hart",
+      "detail": "63 England caps",
+      "accept": [
+        "joe hart",
+        "hart"
+      ]
+    },
+    {
+      "display": "Raheem Sterling",
+      "detail": "61 England caps",
+      "accept": [
+        "raheem sterling",
+        "sterling"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "49 England caps",
+      "accept": [
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "James Milner",
+      "detail": "42 England caps",
+      "accept": [
+        "james milner",
+        "milner"
+      ]
+    },
+    {
+      "display": "Jack Grealish",
+      "detail": "27 England caps",
+      "accept": [
+        "jack grealish",
+        "grealish"
+      ]
+    },
+    {
+      "display": "Gareth Barry",
+      "detail": "24 England caps",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Shaun Wright-Phillips",
+      "detail": "21 England caps",
+      "accept": [
+        "shaun wright phillips",
+        "shaun wright-phillips",
+        "wright phillips",
+        "swp"
+      ]
+    },
+    {
+      "display": "Joleon Lescott",
+      "detail": "19 England caps",
+      "accept": [
+        "joleon lescott",
+        "lescott"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2 December 2026, inclusive",
+    "notes": [
+      "Wright-Phillips has 21 qualifying City caps after correcting the two October 2008 appearances incorrectly assigned to Chelsea by EnglandStats.",
+      "First excluded player: Marc Guéhi, 15 caps.",
+      "No tie at the 10th-place cutoff."
+    ],
+    "researchConfidencePct": 96,
+    "sources": [
+      "https://www.englandstats.com/club.php?cid=60"
+    ]
+  }
+}

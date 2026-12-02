@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-07",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Tottenham",
+  "question": "name the 10 players who scored the most league goals for Tottenham before the Premier League era began",
+  "note": "Football League goals in all divisions, through the end of 1991/92 · league only, no cups or play-offs · Ties are broken by who scored their most recent league goal for the club (later ranks higher).",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jimmy Greaves",
+      "detail": "220 league goals",
+      "accept": [
+        "greaves",
+        "james greaves",
+        "jimmy greaves"
+      ]
+    },
+    {
+      "display": "Bobby Smith",
+      "detail": "176 league goals",
+      "accept": [
+        "bobby smith",
+        "robert smith",
+        "smith"
+      ]
+    },
+    {
+      "display": "Cliff Jones",
+      "detail": "135 league goals",
+      "accept": [
+        "cliff jones",
+        "clifford jones",
+        "jones"
+      ]
+    },
+    {
+      "display": "George Hunt",
+      "detail": "125 league goals",
+      "accept": [
+        "george hunt",
+        "hunt"
+      ]
+    },
+    {
+      "display": "Martin Chivers",
+      "detail": "118 league goals",
+      "accept": [
+        "chivers",
+        "martin chivers"
+      ]
+    },
+    {
+      "display": "Len Duquemin",
+      "detail": "114 league goals",
+      "accept": [
+        "duquemin",
+        "len duquemin",
+        "leslie duquemin"
+      ]
+    },
+    {
+      "display": "Les Bennett",
+      "detail": "103 league goals",
+      "accept": [
+        "bennett",
+        "les bennett",
+        "leslie bennett"
+      ]
+    },
+    {
+      "display": "Jimmy Dimmock",
+      "detail": "100 league goals",
+      "accept": [
+        "dimmock",
+        "james dimmock",
+        "jimmy dimmock"
+      ]
+    },
+    {
+      "display": "Billy Minter",
+      "detail": "95 league goals",
+      "accept": [
+        "billy minter",
+        "minter",
+        "william minter"
+      ]
+    },
+    {
+      "display": "Alan Gilzean",
+      "detail": "93 league goals",
+      "accept": [
+        "alan gilzean",
+        "gilzean"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.tottenhamhotspur.com/news/997205/20x8-241-176-harry-kanes-latest-key-numbers",
+      "https://www.topspurs.com/thfc-mostgoals.htm",
+      "https://thfcdb.com/people/taffy-ocallaghan/seasons",
+      "https://www.tottenhamhotspur.com/news/1023959/taffy-ocallaghan"
+    ],
+    "researchConfidencePct": 92,
+    "cutoff": "End of 1991/92 season",
+    "eleventhPlaceCheck": "Taffy O'Callaghan | 92 or 93 (disputed; loses any tie with Gilzean under the most-recent-goal tiebreak) (editorial verification only, not an accepted answer)",
+    "ties": "Spurs-only tiebreak (editorial decision): when league goals are equal, the player whose most recent league goal for the club is later ranks higher. Gilzean's last league goal was in 1974 and O'Callaghan's in 1935, so Gilzean is 10th whether O'Callaghan has 92 or 93. Other clubs in this set use 'earlier first league goal' instead.",
+    "format": "Football League goals across all divisions through the end of 1991/92, for the selected club only, including records under former names (e.g. Newton Heath). Excludes cups, European competitions, shields, play-offs/test matches, friendlies, wartime competitions and voided matches, and all goals from 1992/93 onward. Each player once; ranked by league goals, highest first; tiebreak (Spurs): later most recent league goal for the club ranks higher.",
+    "oCallaghanNote": "The O'Callaghan 92 vs 93 discrepancy is still unresolved at match level (THFCDB season rows sum to 92; official profile and Wikipedia text say 93). Under the Spurs-only most-recent-goal tiebreak the top ten is the same either way. Bliss: 91 league goals (FA Cup goals excluded). Do not describe the O'Callaghan figure as verified.",
+    "confidenceNote": "Confidence 92% was set before the tiebreak change; not re-assessed."
+  }
+}
