@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-05",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the first 10 different Liverpool players to score a Premier League goal at Anfield",
+  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's earliest goal at the ground, oldest first",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mark Walters",
+      "detail": "Sheffield United, August 19, 92",
+      "accept": [
+        "mark walters",
+        "walters"
+      ]
+    },
+    {
+      "display": "Paul Stewart",
+      "detail": "Sheffield United, August 19, 92",
+      "accept": [
+        "paul stewart",
+        "stewart"
+      ]
+    },
+    {
+      "display": "Mark Wright",
+      "detail": "Southampton, September 1, 92",
+      "accept": [
+        "mark wright",
+        "wright"
+      ]
+    },
+    {
+      "display": "Dean Saunders",
+      "detail": "Chelsea, September 5, 92",
+      "accept": [
+        "dean saunders",
+        "saunders"
+      ]
+    },
+    {
+      "display": "Jamie Redknapp",
+      "detail": "Chelsea, September 5, 92",
+      "accept": [
+        "jamie redknapp",
+        "redknapp"
+      ]
+    },
+    {
+      "display": "Jan Mølby",
+      "detail": "Wimbledon, September 26, 92",
+      "accept": [
+        "jan molby",
+        "molby"
+      ]
+    },
+    {
+      "display": "Steve McManaman",
+      "detail": "Wimbledon, September 26, 92",
+      "accept": [
+        "macca",
+        "mcmanaman",
+        "steve mcmanaman"
+      ]
+    },
+    {
+      "display": "Don Hutchison",
+      "detail": "Sheffield Wednesday, October 3, 92",
+      "accept": [
+        "don hutchison",
+        "hutchison"
+      ]
+    },
+    {
+      "display": "Michael Thomas",
+      "detail": "Norwich City, October 25, 92",
+      "accept": [
+        "michael thomas",
+        "mickey thomas",
+        "thomas"
+      ]
+    },
+    {
+      "display": "David Burrows",
+      "detail": "Norwich City, October 25, 92",
+      "accept": [
+        "burrows",
+        "david burrows"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.liverweb.org.uk/season_season-199293.html",
+      "https://www.lfchistory.net/games/1857",
+      "https://www.lfchistory.net/games/1873"
+    ],
+    "researchConfidencePct": 98,
+    "eleventhPlaceCheck": "Ronny Rosenthal, Middlesbrough, November 7, 92 (editorial verification only, not an accepted answer)",
+    "fullDates": [
+      {
+        "player": "Mark Walters",
+        "date": "1992-08-19"
+      },
+      {
+        "player": "Paul Stewart",
+        "date": "1992-08-19"
+      },
+      {
+        "player": "Mark Wright",
+        "date": "1992-09-01"
+      },
+      {
+        "player": "Dean Saunders",
+        "date": "1992-09-05"
+      },
+      {
+        "player": "Jamie Redknapp",
+        "date": "1992-09-05"
+      },
+      {
+        "player": "Jan Mølby",
+        "date": "1992-09-26"
+      },
+      {
+        "player": "Steve McManaman",
+        "date": "1992-09-26"
+      },
+      {
+        "player": "Don Hutchison",
+        "date": "1992-10-03"
+      },
+      {
+        "player": "Michael Thomas",
+        "date": "1992-10-25"
+      },
+      {
+        "player": "David Burrows",
+        "date": "1992-10-25"
+      }
+    ],
+    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (earlier goals first).",
+    "format": "Premier League goals only, 1992/93 onward, scored for the club at Anfield. Own goals excluded; each player counted once. Ranked by each player's earliest qualifying goal, oldest first. Goal minutes not shown."
+  }
+}

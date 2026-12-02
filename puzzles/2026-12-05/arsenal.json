@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-05",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the last 10 different Arsenal players to score a Premier League goal at Highbury",
+  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's latest goal at the ground, newest first",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Thierry Henry",
+      "detail": "Wigan Athletic, May 7, 06",
+      "accept": [
+        "henry",
+        "thierry henry"
+      ]
+    },
+    {
+      "display": "Robert Pirès",
+      "detail": "Wigan Athletic, May 7, 06",
+      "accept": [
+        "pires",
+        "robert pires"
+      ]
+    },
+    {
+      "display": "Dennis Bergkamp",
+      "detail": "West Bromwich Albion, April 15, 06",
+      "accept": [
+        "bergkamp",
+        "dennis bergkamp"
+      ]
+    },
+    {
+      "display": "Alexander Hleb",
+      "detail": "West Bromwich Albion, April 15, 06",
+      "accept": [
+        "aleksandr hleb",
+        "alexander hleb",
+        "aliaksandr hleb",
+        "hleb"
+      ]
+    },
+    {
+      "display": "Abou Diaby",
+      "detail": "Aston Villa, April 1, 06",
+      "accept": [
+        "abou diaby",
+        "diaby"
+      ]
+    },
+    {
+      "display": "Robin van Persie",
+      "detail": "Aston Villa, April 1, 06",
+      "accept": [
+        "persie",
+        "robin van persie",
+        "rvp",
+        "van persie"
+      ]
+    },
+    {
+      "display": "Emmanuel Adebayor",
+      "detail": "Aston Villa, April 1, 06",
+      "accept": [
+        "adebayor",
+        "emmanuel adebayor"
+      ]
+    },
+    {
+      "display": "Gilberto Silva",
+      "detail": "Bolton Wanderers, February 11, 06",
+      "accept": [
+        "gilberto",
+        "gilberto silva"
+      ]
+    },
+    {
+      "display": "Philippe Senderos",
+      "detail": "Middlesbrough, January 14, 06",
+      "accept": [
+        "philippe senderos",
+        "senderos"
+      ]
+    },
+    {
+      "display": "José Antonio Reyes",
+      "detail": "Portsmouth, December 28, 05",
+      "accept": [
+        "jose antonio reyes",
+        "jose reyes",
+        "reyes"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Arsenal_F.C._season",
+      "https://www.wiganathleticheritage.co.uk/match-report/2548/2005-2006-arsenal-4-wigan-athletic-2"
+    ],
+    "researchConfidencePct": 99,
+    "eleventhPlaceCheck": "Cesc Fàbregas, Blackburn Rovers, November 26, 05 (editorial verification only, not an accepted answer)",
+    "fullDates": [
+      {
+        "player": "Thierry Henry",
+        "date": "2006-05-07"
+      },
+      {
+        "player": "Robert Pirès",
+        "date": "2006-05-07"
+      },
+      {
+        "player": "Dennis Bergkamp",
+        "date": "2006-04-15"
+      },
+      {
+        "player": "Alexander Hleb",
+        "date": "2006-04-15"
+      },
+      {
+        "player": "Abou Diaby",
+        "date": "2006-04-01"
+      },
+      {
+        "player": "Robin van Persie",
+        "date": "2006-04-01"
+      },
+      {
+        "player": "Emmanuel Adebayor",
+        "date": "2006-04-01"
+      },
+      {
+        "player": "Gilberto Silva",
+        "date": "2006-02-11"
+      },
+      {
+        "player": "Philippe Senderos",
+        "date": "2006-01-14"
+      },
+      {
+        "player": "José Antonio Reyes",
+        "date": "2005-12-28"
+      }
+    ],
+    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (later goals first).",
+    "format": "Premier League goals only, 1992/93 onward, scored for the club at Highbury. Own goals excluded; each player counted once. Ranked by each player's latest qualifying goal, newest first. Goal minutes not shown."
+  }
+}

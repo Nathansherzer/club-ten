@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-05",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Tottenham",
+  "question": "name the last 10 different Tottenham players to score a Premier League goal at the original White Hart Lane",
+  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's latest goal at the ground, newest first",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Harry Kane",
+      "detail": "Manchester United, May 14, 17",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Victor Wanyama",
+      "detail": "Manchester United, May 14, 17",
+      "accept": [
+        "victor wanyama",
+        "wanyama"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "Arsenal, April 30, 17",
+      "accept": [
+        "alli",
+        "dele",
+        "dele alli"
+      ]
+    },
+    {
+      "display": "Vincent Janssen",
+      "detail": "Bournemouth, April 15, 17",
+      "accept": [
+        "janssen",
+        "vincent janssen"
+      ]
+    },
+    {
+      "display": "Son Heung-min",
+      "detail": "Bournemouth, April 15, 17",
+      "accept": [
+        "heung min son",
+        "heungmin son",
+        "son",
+        "son heungmin"
+      ]
+    },
+    {
+      "display": "Mousa Dembélé",
+      "detail": "Bournemouth, April 15, 17",
+      "accept": [
+        "dembele",
+        "mousa dembele"
+      ]
+    },
+    {
+      "display": "Eric Dier",
+      "detail": "Watford, April 8, 17",
+      "accept": [
+        "dier",
+        "eric dier"
+      ]
+    },
+    {
+      "display": "Christian Eriksen",
+      "detail": "Southampton, March 19, 17",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "Danny Rose",
+      "detail": "Burnley, December 18, 16",
+      "accept": [
+        "danny rose",
+        "rose"
+      ]
+    },
+    {
+      "display": "Harry Winks",
+      "detail": "West Ham United, November 19, 16",
+      "accept": [
+        "harry winks",
+        "winks"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Tottenham_Hotspur_F.C._season",
+      "https://www.tottenhamhotspur.com/news/1048363/spurs-4-0-bournemouth"
+    ],
+    "researchConfidencePct": 99,
+    "eleventhPlaceCheck": "Erik Lamela, Manchester United, April 10, 16 (editorial verification only, not an accepted answer)",
+    "fullDates": [
+      {
+        "player": "Harry Kane",
+        "date": "2017-05-14"
+      },
+      {
+        "player": "Victor Wanyama",
+        "date": "2017-05-14"
+      },
+      {
+        "player": "Dele Alli",
+        "date": "2017-04-30"
+      },
+      {
+        "player": "Vincent Janssen",
+        "date": "2017-04-15"
+      },
+      {
+        "player": "Son Heung-min",
+        "date": "2017-04-15"
+      },
+      {
+        "player": "Mousa Dembélé",
+        "date": "2017-04-15"
+      },
+      {
+        "player": "Eric Dier",
+        "date": "2017-04-08"
+      },
+      {
+        "player": "Christian Eriksen",
+        "date": "2017-03-19"
+      },
+      {
+        "player": "Danny Rose",
+        "date": "2016-12-18"
+      },
+      {
+        "player": "Harry Winks",
+        "date": "2016-11-19"
+      }
+    ],
+    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (later goals first).",
+    "format": "Premier League goals only, 1992/93 onward, scored for the club at the original White Hart Lane. Own goals excluded; each player counted once. Ranked by each player's latest qualifying goal, newest first. Goal minutes not shown."
+  }
+}

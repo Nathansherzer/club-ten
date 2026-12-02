@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-05",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the first 10 different Man United players to score a Premier League goal at Old Trafford",
+  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's earliest goal at the ground, oldest first",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Denis Irwin",
+      "detail": "Ipswich Town, August 22, 92",
+      "accept": [
+        "denis irwin",
+        "irwin"
+      ]
+    },
+    {
+      "display": "Mark Hughes",
+      "detail": "Crystal Palace, September 2, 92",
+      "accept": [
+        "hughes",
+        "mark hughes",
+        "sparky"
+      ]
+    },
+    {
+      "display": "Andrei Kanchelskis",
+      "detail": "Leeds United, September 6, 92",
+      "accept": [
+        "andrei kanchelskis",
+        "andrey kanchelskis",
+        "kanchelskis"
+      ]
+    },
+    {
+      "display": "Steve Bruce",
+      "detail": "Leeds United, September 6, 92",
+      "accept": [
+        "bruce",
+        "steve bruce"
+      ]
+    },
+    {
+      "display": "Brian McClair",
+      "detail": "Oldham Athletic, November 21, 92",
+      "accept": [
+        "brian mcclair",
+        "mcclair"
+      ]
+    },
+    {
+      "display": "Paul Ince",
+      "detail": "Manchester City, December 6, 92",
+      "accept": [
+        "ince",
+        "paul ince"
+      ]
+    },
+    {
+      "display": "Ryan Giggs",
+      "detail": "Coventry City, December 28, 92",
+      "accept": [
+        "giggs",
+        "ryan giggs"
+      ]
+    },
+    {
+      "display": "Eric Cantona",
+      "detail": "Coventry City, December 28, 92",
+      "accept": [
+        "cantona",
+        "eric cantona"
+      ]
+    },
+    {
+      "display": "Lee Sharpe",
+      "detail": "Coventry City, December 28, 92",
+      "accept": [
+        "lee sharpe",
+        "sharpe"
+      ]
+    },
+    {
+      "display": "Paul Parker",
+      "detail": "Tottenham Hotspur, January 9, 93",
+      "accept": [
+        "parker",
+        "paul parker"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://www.mufcinfo.com/manupag/season/1992-1993"
+    ],
+    "researchConfidencePct": 98,
+    "eleventhPlaceCheck": "Gary Pallister, Blackburn Rovers, May 3, 93 (editorial verification only, not an accepted answer)",
+    "fullDates": [
+      {
+        "player": "Denis Irwin",
+        "date": "1992-08-22"
+      },
+      {
+        "player": "Mark Hughes",
+        "date": "1992-09-02"
+      },
+      {
+        "player": "Andrei Kanchelskis",
+        "date": "1992-09-06"
+      },
+      {
+        "player": "Steve Bruce",
+        "date": "1992-09-06"
+      },
+      {
+        "player": "Brian McClair",
+        "date": "1992-11-21"
+      },
+      {
+        "player": "Paul Ince",
+        "date": "1992-12-06"
+      },
+      {
+        "player": "Ryan Giggs",
+        "date": "1992-12-28"
+      },
+      {
+        "player": "Eric Cantona",
+        "date": "1992-12-28"
+      },
+      {
+        "player": "Lee Sharpe",
+        "date": "1992-12-28"
+      },
+      {
+        "player": "Paul Parker",
+        "date": "1993-01-09"
+      }
+    ],
+    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (earlier goals first).",
+    "format": "Premier League goals only, 1992/93 onward, scored for the club at Old Trafford. Own goals excluded; each player counted once. Ranked by each player's earliest qualifying goal, oldest first. Goal minutes not shown."
+  }
+}

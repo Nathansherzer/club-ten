@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-05",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the last 10 different Man City players to score a Premier League goal at Maine Road",
+  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's latest goal at the ground, newest first",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Marc-Vivien Foé",
+      "detail": "Sunderland, April 21, 03",
+      "accept": [
+        "foe",
+        "marc vivien foe",
+        "marcvivien foe"
+      ]
+    },
+    {
+      "display": "Robbie Fowler",
+      "detail": "Sunderland, April 21, 03",
+      "accept": [
+        "fowler",
+        "robbie fowler"
+      ]
+    },
+    {
+      "display": "Nicolas Anelka",
+      "detail": "Arsenal, February 22, 03",
+      "accept": [
+        "anelka",
+        "nicolas anelka"
+      ]
+    },
+    {
+      "display": "Shaun Wright-Phillips",
+      "detail": "Fulham, January 29, 03",
+      "accept": [
+        "shaun wrightphillips",
+        "swp",
+        "wright phillips",
+        "wrightphillips"
+      ]
+    },
+    {
+      "display": "Ali Benarbia",
+      "detail": "Fulham, January 29, 03",
+      "accept": [
+        "ali benarbia",
+        "benarbia"
+      ]
+    },
+    {
+      "display": "Niclas Jensen",
+      "detail": "Leeds United, January 11, 03",
+      "accept": [
+        "jensen",
+        "niclas jensen"
+      ]
+    },
+    {
+      "display": "Shaun Goater",
+      "detail": "Leeds United, January 11, 03",
+      "accept": [
+        "goater",
+        "shaun goater"
+      ]
+    },
+    {
+      "display": "Steve Howey",
+      "detail": "Tottenham Hotspur, December 23, 02",
+      "accept": [
+        "howey",
+        "steve howey"
+      ]
+    },
+    {
+      "display": "Eyal Berkovic",
+      "detail": "Bolton Wanderers, November 30, 02",
+      "accept": [
+        "berkovic",
+        "berkovich",
+        "eyal berkovic",
+        "eyal berkovich"
+      ]
+    },
+    {
+      "display": "Danny Tiatto",
+      "detail": "Liverpool, January 31, 01",
+      "accept": [
+        "danny tiatto",
+        "tiatto"
+      ]
+    }
+  ],
+  "editorial": {
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Manchester_City_F.C._season",
+      "https://www.mancity.com/news/first-team/first-team-news/2016/january/on-this-day-in-manchester-city-history-31-january"
+    ],
+    "researchConfidencePct": 99,
+    "eleventhPlaceCheck": "Darren Huckerby, Charlton Athletic, December 30, 00 (editorial verification only, not an accepted answer)",
+    "fullDates": [
+      {
+        "player": "Marc-Vivien Foé",
+        "date": "2003-04-21"
+      },
+      {
+        "player": "Robbie Fowler",
+        "date": "2003-04-21"
+      },
+      {
+        "player": "Nicolas Anelka",
+        "date": "2003-02-22"
+      },
+      {
+        "player": "Shaun Wright-Phillips",
+        "date": "2003-01-29"
+      },
+      {
+        "player": "Ali Benarbia",
+        "date": "2003-01-29"
+      },
+      {
+        "player": "Niclas Jensen",
+        "date": "2003-01-11"
+      },
+      {
+        "player": "Shaun Goater",
+        "date": "2003-01-11"
+      },
+      {
+        "player": "Steve Howey",
+        "date": "2002-12-23"
+      },
+      {
+        "player": "Eyal Berkovic",
+        "date": "2002-11-30"
+      },
+      {
+        "player": "Danny Tiatto",
+        "date": "2001-01-31"
+      }
+    ],
+    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (later goals first).",
+    "format": "Premier League goals only, 1992/93 onward, scored for the club at Maine Road. Own goals excluded; each player counted once. Ranked by each player's latest qualifying goal, newest first. Goal minutes not shown."
+  }
+}
