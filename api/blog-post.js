@@ -52,7 +52,7 @@ export const UPDATED = {
   "dutch-players-premier-league":          "2026-11-10",
   "oldest-premier-league-goalscorers":     "2026-11-10",
   "academy-graduates-premier-league":      "2026-11-10",
-  "south-american-players-premier-league": "2026-11-10",
+  "south-american-players-premier-league": "2026-12-03",
   "club-captains-premier-league":          "2026-11-10",
   "tallest-outfield-players-premier-league": "2026-08-31",
   "player-of-the-month-premier-league":      "2026-09-01",
