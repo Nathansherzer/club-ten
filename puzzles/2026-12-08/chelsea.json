@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-08",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 most recent different players who left Chelsea and later returned for another playing spell",
+  "note": "All competitive first-team competitions count · players must have made a senior competitive appearance in both spells · returning from an outgoing loan does not count · ranked by most recent re-signing date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "João Félix",
+      "detail": "Returned 2024",
+      "accept": [
+        "joao felix",
+        "felix"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "Returned 2021",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "David Luiz",
+      "detail": "Returned 2016",
+      "accept": [
+        "david luiz",
+        "luiz"
+      ]
+    },
+    {
+      "display": "Didier Drogba",
+      "detail": "Returned 2014",
+      "accept": [
+        "didier drogba",
+        "drogba"
+      ]
+    },
+    {
+      "display": "Nemanja Matić",
+      "detail": "Returned 2014",
+      "accept": [
+        "nemanja matic",
+        "matic"
+      ]
+    },
+    {
+      "display": "Graeme Le Saux",
+      "detail": "Returned 1997",
+      "accept": [
+        "graeme le saux",
+        "le saux",
+        "lesaux"
+      ]
+    },
+    {
+      "display": "Nigel Spackman",
+      "detail": "Returned 1992",
+      "accept": [
+        "nigel spackman",
+        "spackman"
+      ]
+    },
+    {
+      "display": "Steve Wicks",
+      "detail": "Returned 1986",
+      "accept": [
+        "steve wicks",
+        "stephen wicks",
+        "wicks"
+      ]
+    },
+    {
+      "display": "John Hollins",
+      "detail": "Returned 1983",
+      "accept": [
+        "john hollins",
+        "hollins"
+      ]
+    },
+    {
+      "display": "Peter Osgood",
+      "detail": "Returned 1978",
+      "accept": [
+        "peter osgood",
+        "osgood"
+      ]
+    }
+  ]
+}

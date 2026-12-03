@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-08",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 most recent different players to score for Manchester United in a UEFA Champions League knockout-stage match",
+  "note": "Champions League era only (since 1992/93) · includes knockout-phase play-offs and extra-time goals · excludes qualifying rounds, own goals and penalty shootouts · ranked by the date and time of each player's most recent qualifying goal · data as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Anthony Elanga",
+      "detail": "Atlético Madrid, February 23, 2022",
+      "accept": [
+        "anthony elanga",
+        "elanga"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "PSG, March 6, 2019",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "PSG, March 6, 2019",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Patrice Evra",
+      "detail": "Bayern Munich, April 9, 2014",
+      "accept": [
+        "patrice evra",
+        "evra"
+      ]
+    },
+    {
+      "display": "Nemanja Vidić",
+      "detail": "Bayern Munich, April 1, 2014",
+      "accept": [
+        "nemanja vidic",
+        "vidic"
+      ]
+    },
+    {
+      "display": "Robin van Persie",
+      "detail": "Olympiacos, March 19, 2014",
+      "accept": [
+        "robin van persie",
+        "van persie",
+        "rvp"
+      ]
+    },
+    {
+      "display": "Danny Welbeck",
+      "detail": "Real Madrid, February 13, 2013",
+      "accept": [
+        "danny welbeck",
+        "welbeck"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "Barcelona, May 28, 2011",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Anderson",
+      "detail": "Schalke 04, May 4, 2011",
+      "accept": [
+        "anderson",
+        "anderson oliveira",
+        "anderson luis de abreu oliveira"
+      ]
+    },
+    {
+      "display": "Darron Gibson",
+      "detail": "Schalke 04, May 4, 2011",
+      "accept": [
+        "darron gibson",
+        "gibson"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "UEFA match records",
+    "dataAsOf": "2026-12-03"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-08",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 most recent different players to score for Manchester City in a UEFA Champions League knockout-stage match",
+  "note": "Champions League era only (since 1992/93) · includes knockout-phase play-offs and extra-time goals · excludes qualifying rounds, own goals and penalty shootouts · ranked by the date and time of each player's most recent qualifying goal · data as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Erling Haaland",
+      "detail": "Real Madrid, March 17, 2026",
+      "accept": [
+        "erling haaland",
+        "haaland",
+        "erling braut haaland"
+      ]
+    },
+    {
+      "display": "Nico González",
+      "detail": "Real Madrid, February 19, 2025",
+      "accept": [
+        "nico gonzalez",
+        "gonzalez"
+      ]
+    },
+    {
+      "display": "Kevin De Bruyne",
+      "detail": "Real Madrid, April 17, 2024",
+      "accept": [
+        "kevin de bruyne",
+        "de bruyne",
+        "debruyne",
+        "kdb"
+      ]
+    },
+    {
+      "display": "Joško Gvardiol",
+      "detail": "Real Madrid, April 9, 2024",
+      "accept": [
+        "josko gvardiol",
+        "gvardiol"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "Real Madrid, April 9, 2024",
+      "accept": [
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "Bernardo Silva",
+      "detail": "Real Madrid, April 9, 2024",
+      "accept": [
+        "bernardo silva"
+      ]
+    },
+    {
+      "display": "Julián Álvarez",
+      "detail": "Copenhagen, March 6, 2024",
+      "accept": [
+        "julian alvarez",
+        "alvarez"
+      ]
+    },
+    {
+      "display": "Manuel Akanji",
+      "detail": "Copenhagen, March 6, 2024",
+      "accept": [
+        "manuel akanji",
+        "akanji"
+      ]
+    },
+    {
+      "display": "Rodri",
+      "detail": "Inter Milan, June 10, 2023",
+      "accept": [
+        "rodri",
+        "rodrigo hernandez"
+      ]
+    },
+    {
+      "display": "İlkay Gündoğan",
+      "detail": "RB Leipzig, March 14, 2023",
+      "accept": [
+        "ilkay gundogan",
+        "gundogan"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "UEFA match records",
+    "dataAsOf": "2026-12-03"
+  }
+}

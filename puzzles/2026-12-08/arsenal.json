@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-08",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 most recent different players to score for Arsenal in a UEFA Champions League knockout-stage match",
+  "note": "Champions League era only (since 1992/93) · includes knockout-phase play-offs and extra-time goals · excludes qualifying rounds, own goals and penalty shootouts · ranked by the date and time of each player's most recent qualifying goal · data as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Kai Havertz",
+      "detail": "PSG, May 30, 2026",
+      "accept": [
+        "kai havertz",
+        "havertz"
+      ]
+    },
+    {
+      "display": "Bukayo Saka",
+      "detail": "Atlético Madrid, May 5, 2026",
+      "accept": [
+        "bukayo saka",
+        "saka"
+      ]
+    },
+    {
+      "display": "Viktor Gyökeres",
+      "detail": "Atlético Madrid, April 29, 2026",
+      "accept": [
+        "viktor gyokeres",
+        "gyokeres"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "Bayer Leverkusen, March 17, 2026",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Eberechi Eze",
+      "detail": "Bayer Leverkusen, March 17, 2026",
+      "accept": [
+        "eberechi eze",
+        "eze"
+      ]
+    },
+    {
+      "display": "Gabriel Martinelli",
+      "detail": "Real Madrid, April 16, 2025",
+      "accept": [
+        "gabriel martinelli",
+        "martinelli"
+      ]
+    },
+    {
+      "display": "Mikel Merino",
+      "detail": "Real Madrid, April 8, 2025",
+      "accept": [
+        "mikel merino",
+        "merino"
+      ]
+    },
+    {
+      "display": "Oleksandr Zinchenko",
+      "detail": "PSV Eindhoven, March 12, 2025",
+      "accept": [
+        "oleksandr zinchenko",
+        "alex zinchenko",
+        "zinchenko"
+      ]
+    },
+    {
+      "display": "Riccardo Calafiori",
+      "detail": "PSV Eindhoven, March 4, 2025",
+      "accept": [
+        "riccardo calafiori",
+        "calafiori"
+      ]
+    },
+    {
+      "display": "Martin Ødegaard",
+      "detail": "PSV Eindhoven, March 4, 2025",
+      "accept": [
+        "martin odegaard",
+        "odegaard",
+        "martin degaard"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "UEFA match records",
+    "dataAsOf": "2026-12-03"
+  }
+}

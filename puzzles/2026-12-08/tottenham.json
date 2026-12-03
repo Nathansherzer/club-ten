@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-08",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 most recent different players who left Tottenham Hotspur and later returned for another playing spell",
+  "note": "All competitive first-team competitions count · players must have made a senior competitive appearance in both spells · returning from an outgoing loan does not count · ranked by most recent re-signing date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Gareth Bale",
+      "detail": "Returned 2020",
+      "accept": [
+        "gareth bale",
+        "bale"
+      ]
+    },
+    {
+      "display": "Michel Vorm",
+      "detail": "Returned 2019",
+      "accept": [
+        "michel vorm",
+        "vorm"
+      ]
+    },
+    {
+      "display": "Younes Kaboul",
+      "detail": "Returned 2010",
+      "accept": [
+        "younes kaboul",
+        "kaboul"
+      ]
+    },
+    {
+      "display": "Robbie Keane",
+      "detail": "Returned 2009",
+      "accept": [
+        "robbie keane",
+        "keane"
+      ]
+    },
+    {
+      "display": "Pascal Chimbonda",
+      "detail": "Returned 2009",
+      "accept": [
+        "pascal chimbonda",
+        "chimbonda"
+      ]
+    },
+    {
+      "display": "Jermain Defoe",
+      "detail": "Returned 2009",
+      "accept": [
+        "jermain defoe",
+        "defoe"
+      ]
+    },
+    {
+      "display": "Mido",
+      "detail": "Returned 2006",
+      "accept": [
+        "mido",
+        "ahmed hossam",
+        "hossam mido"
+      ]
+    },
+    {
+      "display": "Teddy Sheringham",
+      "detail": "Returned 2001",
+      "accept": [
+        "teddy sheringham",
+        "edward sheringham",
+        "sheringham"
+      ]
+    },
+    {
+      "display": "Jürgen Klinsmann",
+      "detail": "Returned 1997",
+      "accept": [
+        "jurgen klinsmann",
+        "klinsmann"
+      ]
+    },
+    {
+      "display": "Micky Hazard",
+      "detail": "Returned 1993",
+      "accept": [
+        "micky hazard",
+        "mickey hazard",
+        "michael hazard",
+        "hazard"
+      ]
+    }
+  ]
+}

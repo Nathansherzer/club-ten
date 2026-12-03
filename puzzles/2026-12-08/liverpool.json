@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-08",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 most recent different players to score for Liverpool in a UEFA Champions League knockout-stage match",
+  "note": "Champions League era only (since 1992/93) · includes knockout-phase play-offs and extra-time goals · excludes qualifying rounds, own goals and penalty shootouts · ranked by the date and time of each player's most recent qualifying goal · data as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mohamed Salah",
+      "detail": "Galatasaray, March 18, 2026",
+      "accept": [
+        "mohamed salah",
+        "mo salah",
+        "salah"
+      ]
+    },
+    {
+      "display": "Ryan Gravenberch",
+      "detail": "Galatasaray, March 18, 2026",
+      "accept": [
+        "ryan gravenberch",
+        "gravenberch"
+      ]
+    },
+    {
+      "display": "Hugo Ekitiké",
+      "detail": "Galatasaray, March 18, 2026",
+      "accept": [
+        "hugo ekitike",
+        "ekitike"
+      ]
+    },
+    {
+      "display": "Dominik Szoboszlai",
+      "detail": "Galatasaray, March 18, 2026",
+      "accept": [
+        "dominik szoboszlai",
+        "szoboszlai"
+      ]
+    },
+    {
+      "display": "Harvey Elliott",
+      "detail": "PSG, March 5, 2025",
+      "accept": [
+        "harvey elliott",
+        "elliott"
+      ]
+    },
+    {
+      "display": "Darwin Núñez",
+      "detail": "Real Madrid, February 21, 2023",
+      "accept": [
+        "darwin nunez",
+        "nunez"
+      ]
+    },
+    {
+      "display": "Sadio Mané",
+      "detail": "Villarreal, May 3, 2022",
+      "accept": [
+        "sadio mane",
+        "mane"
+      ]
+    },
+    {
+      "display": "Luis Díaz",
+      "detail": "Villarreal, May 3, 2022",
+      "accept": [
+        "luis diaz",
+        "diaz"
+      ]
+    },
+    {
+      "display": "Fabinho",
+      "detail": "Villarreal, May 3, 2022",
+      "accept": [
+        "fabinho"
+      ]
+    },
+    {
+      "display": "Roberto Firmino",
+      "detail": "Benfica, April 13, 2022",
+      "accept": [
+        "roberto firmino",
+        "bobby firmino",
+        "firmino"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "UEFA match records",
+    "dataAsOf": "2026-12-03"
+  }
+}
