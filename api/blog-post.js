@@ -15,6 +15,7 @@ import { renderSnackPage } from "../lib/snack-page.js";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 export const POSTS = {
+  "spurs-oldest-players-segers-wilson":       "2026-12-03",
   "scott-parker-spurs-quiz":                  "2026-11-18",
   "arsenal-ten-managers-history":             "2026-11-12",
   "tottenham-manchester-city-penalty-misses": "2026-11-10",
@@ -42,6 +43,7 @@ export const POSTS = {
 // section gaining source links) without re-parsing every post's HTML.
 // Equal to the publish date for any post that's never been revised.
 export const UPDATED = {
+  "spurs-oldest-players-segers-wilson":       "2026-12-03",
   "scott-parker-spurs-quiz":                  "2026-11-18",
   "arsenal-ten-managers-history":             "2026-11-12",
   "tottenham-manchester-city-penalty-misses": "2026-11-10",
