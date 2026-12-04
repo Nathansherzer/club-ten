@@ -2,145 +2,109 @@
   "date": "2026-12-05",
   "club": "tottenham",
   "clubLabel": "Spurs:",
-  "clubShort": "Tottenham",
-  "question": "name the last 10 different Tottenham players to score a Premier League goal at the original White Hart Lane",
-  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's latest goal at the ground, newest first",
+  "clubShort": "Spurs",
+  "question": "name the last 10 different Tottenham players to score against Arsenal at home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
+      "display": "Randal Kolo Muani",
+      "detail": "February 22, 2026",
+      "accept": [
+        "randal kolo muani",
+        "kolo muani",
+        "randal"
+      ]
+    },
+    {
+      "display": "Son Heung-min",
+      "detail": "April 28, 2024",
+      "accept": [
+        "son heung min",
+        "son heung-min",
+        "heung min son",
+        "son"
+      ]
+    },
+    {
+      "display": "Cristian Romero",
+      "detail": "April 28, 2024",
+      "accept": [
+        "cristian romero",
+        "cuti romero",
+        "romero"
+      ]
+    },
+    {
       "display": "Harry Kane",
-      "detail": "Manchester United, May 14, 17",
+      "detail": "May 12, 2022",
       "accept": [
         "harry kane",
         "kane"
       ]
     },
     {
-      "display": "Victor Wanyama",
-      "detail": "Manchester United, May 14, 17",
+      "display": "Toby Alderweireld",
+      "detail": "July 12, 2020",
       "accept": [
-        "victor wanyama",
-        "wanyama"
+        "toby alderweireld",
+        "alderweireld"
       ]
     },
     {
       "display": "Dele Alli",
-      "detail": "Arsenal, April 30, 17",
+      "detail": "April 30, 2017",
       "accept": [
-        "alli",
+        "dele alli",
         "dele",
-        "dele alli"
+        "alli"
       ]
     },
     {
-      "display": "Vincent Janssen",
-      "detail": "Bournemouth, April 15, 17",
+      "display": "Aaron Lennon",
+      "detail": "March 3, 2013",
       "accept": [
-        "janssen",
-        "vincent janssen"
+        "aaron lennon",
+        "lennon"
       ]
     },
     {
-      "display": "Son Heung-min",
-      "detail": "Bournemouth, April 15, 17",
+      "display": "Gareth Bale",
+      "detail": "March 3, 2013",
       "accept": [
-        "heung min son",
-        "heungmin son",
-        "son",
-        "son heungmin"
+        "gareth bale",
+        "bale"
       ]
     },
     {
-      "display": "Mousa Dembélé",
-      "detail": "Bournemouth, April 15, 17",
+      "display": "Kyle Walker",
+      "detail": "October 2, 2011",
       "accept": [
-        "dembele",
-        "mousa dembele"
+        "kyle walker",
+        "walker"
       ]
     },
     {
-      "display": "Eric Dier",
-      "detail": "Watford, April 8, 17",
+      "display": "Rafael van der Vaart",
+      "detail": "October 2, 2011",
       "accept": [
-        "dier",
-        "eric dier"
-      ]
-    },
-    {
-      "display": "Christian Eriksen",
-      "detail": "Southampton, March 19, 17",
-      "accept": [
-        "christian eriksen",
-        "eriksen"
-      ]
-    },
-    {
-      "display": "Danny Rose",
-      "detail": "Burnley, December 18, 16",
-      "accept": [
-        "danny rose",
-        "rose"
-      ]
-    },
-    {
-      "display": "Harry Winks",
-      "detail": "West Ham United, November 19, 16",
-      "accept": [
-        "harry winks",
-        "winks"
+        "rafael van der vaart",
+        "van der vaart",
+        "rafa van der vaart"
       ]
     }
   ],
   "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Tom Huddlestone | 20/04/2011 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Tottenham_Hotspur_F.C._season",
-      "https://www.tottenhamhotspur.com/news/1048363/spurs-4-0-bournemouth"
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
     ],
-    "researchConfidencePct": 99,
-    "eleventhPlaceCheck": "Erik Lamela, Manchester United, April 10, 16 (editorial verification only, not an accepted answer)",
-    "fullDates": [
-      {
-        "player": "Harry Kane",
-        "date": "2017-05-14"
-      },
-      {
-        "player": "Victor Wanyama",
-        "date": "2017-05-14"
-      },
-      {
-        "player": "Dele Alli",
-        "date": "2017-04-30"
-      },
-      {
-        "player": "Vincent Janssen",
-        "date": "2017-04-15"
-      },
-      {
-        "player": "Son Heung-min",
-        "date": "2017-04-15"
-      },
-      {
-        "player": "Mousa Dembélé",
-        "date": "2017-04-15"
-      },
-      {
-        "player": "Eric Dier",
-        "date": "2017-04-08"
-      },
-      {
-        "player": "Christian Eriksen",
-        "date": "2017-03-19"
-      },
-      {
-        "player": "Danny Rose",
-        "date": "2016-12-18"
-      },
-      {
-        "player": "Harry Winks",
-        "date": "2016-11-19"
-      }
-    ],
-    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (later goals first).",
-    "format": "Premier League goals only, 1992/93 onward, scored for the club at the original White Hart Lane. Own goals excluded; each player counted once. Ranked by each player's latest qualifying goal, newest first. Goal minutes not shown."
+    "verified": true,
+    "verificationNote": "Checked 3 Dec 2026 against Wikipedia's North London derby results (every home Premier League derby 2010/11 to 2025/26, scorers and minutes) and Premier League/Sky Sports for the 10 Feb 2018 Wembley match (Kane only). Own goal in Jan 2023 excluded. Single-source for most minutes; same-day order confirmed by minute: Son 87' over Romero 64', Lennon 39' over Bale 37', Walker 73' over Van der Vaart 40'."
   }
 }

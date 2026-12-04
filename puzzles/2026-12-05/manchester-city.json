@@ -3,146 +3,104 @@
   "club": "manchester-city",
   "clubLabel": "Man City:",
   "clubShort": "Man City",
-  "question": "name the last 10 different Man City players to score a Premier League goal at Maine Road",
-  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's latest goal at the ground, newest first",
+  "question": "name the last 10 different Manchester City players to score against Manchester United away from home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Marc-Vivien Foé",
-      "detail": "Sunderland, April 21, 03",
+      "display": "Erling Haaland",
+      "detail": "September 13, 2026",
       "accept": [
-        "foe",
-        "marc vivien foe",
-        "marcvivien foe"
+        "erling haaland",
+        "haaland",
+        "erling braut haaland"
       ]
     },
     {
-      "display": "Robbie Fowler",
-      "detail": "Sunderland, April 21, 03",
+      "display": "Phil Foden",
+      "detail": "October 29, 2023",
       "accept": [
-        "fowler",
-        "robbie fowler"
+        "phil foden",
+        "foden"
       ]
     },
     {
-      "display": "Nicolas Anelka",
-      "detail": "Arsenal, February 22, 03",
+      "display": "Jack Grealish",
+      "detail": "January 14, 2023",
       "accept": [
-        "anelka",
-        "nicolas anelka"
+        "jack grealish",
+        "grealish"
       ]
     },
     {
-      "display": "Shaun Wright-Phillips",
-      "detail": "Fulham, January 29, 03",
+      "display": "Bernardo Silva",
+      "detail": "November 6, 2021",
       "accept": [
-        "shaun wrightphillips",
-        "swp",
-        "wright phillips",
-        "wrightphillips"
+        "bernardo silva",
+        "bernardo"
       ]
     },
     {
-      "display": "Ali Benarbia",
-      "detail": "Fulham, January 29, 03",
+      "display": "Leroy Sané",
+      "detail": "April 24, 2019",
       "accept": [
-        "ali benarbia",
-        "benarbia"
+        "leroy sane",
+        "sane"
       ]
     },
     {
-      "display": "Niclas Jensen",
-      "detail": "Leeds United, January 11, 03",
+      "display": "Nicolás Otamendi",
+      "detail": "December 10, 2017",
       "accept": [
-        "jensen",
-        "niclas jensen"
+        "nicolas otamendi",
+        "otamendi"
       ]
     },
     {
-      "display": "Shaun Goater",
-      "detail": "Leeds United, January 11, 03",
+      "display": "David Silva",
+      "detail": "December 10, 2017",
       "accept": [
-        "goater",
-        "shaun goater"
+        "david silva"
       ]
     },
     {
-      "display": "Steve Howey",
-      "detail": "Tottenham Hotspur, December 23, 02",
+      "display": "Kelechi Iheanacho",
+      "detail": "September 10, 2016",
       "accept": [
-        "howey",
-        "steve howey"
+        "kelechi iheanacho",
+        "iheanacho"
       ]
     },
     {
-      "display": "Eyal Berkovic",
-      "detail": "Bolton Wanderers, November 30, 02",
+      "display": "Kevin De Bruyne",
+      "detail": "September 10, 2016",
       "accept": [
-        "berkovic",
-        "berkovich",
-        "eyal berkovic",
-        "eyal berkovich"
+        "kevin de bruyne",
+        "de bruyne",
+        "debruyne",
+        "kdb"
       ]
     },
     {
-      "display": "Danny Tiatto",
-      "detail": "Liverpool, January 31, 01",
+      "display": "Sergio Agüero",
+      "detail": "April 12, 2015",
       "accept": [
-        "danny tiatto",
-        "tiatto"
+        "sergio aguero",
+        "aguero",
+        "kun aguero"
       ]
     }
   ],
   "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Yaya Touré | 25/03/2014 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Manchester_City_F.C._season",
-      "https://www.mancity.com/news/first-team/first-team-news/2016/january/on-this-day-in-manchester-city-history-31-january"
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
     ],
-    "researchConfidencePct": 99,
-    "eleventhPlaceCheck": "Darren Huckerby, Charlton Athletic, December 30, 00 (editorial verification only, not an accepted answer)",
-    "fullDates": [
-      {
-        "player": "Marc-Vivien Foé",
-        "date": "2003-04-21"
-      },
-      {
-        "player": "Robbie Fowler",
-        "date": "2003-04-21"
-      },
-      {
-        "player": "Nicolas Anelka",
-        "date": "2003-02-22"
-      },
-      {
-        "player": "Shaun Wright-Phillips",
-        "date": "2003-01-29"
-      },
-      {
-        "player": "Ali Benarbia",
-        "date": "2003-01-29"
-      },
-      {
-        "player": "Niclas Jensen",
-        "date": "2003-01-11"
-      },
-      {
-        "player": "Shaun Goater",
-        "date": "2003-01-11"
-      },
-      {
-        "player": "Steve Howey",
-        "date": "2002-12-23"
-      },
-      {
-        "player": "Eyal Berkovic",
-        "date": "2002-11-30"
-      },
-      {
-        "player": "Danny Tiatto",
-        "date": "2001-01-31"
-      }
-    ],
-    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (later goals first).",
-    "format": "Premier League goals only, 1992/93 onward, scored for the club at Maine Road. Own goals excluded; each player counted once. Ranked by each player's latest qualifying goal, newest first. Goal minutes not shown."
+    "verified": false
   }
 }

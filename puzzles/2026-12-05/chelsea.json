@@ -3,144 +3,103 @@
   "club": "chelsea",
   "clubLabel": "Chelsea:",
   "clubShort": "Chelsea",
-  "question": "name the first 10 different Chelsea players to score a Premier League goal at Stamford Bridge",
-  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's earliest goal at the ground, oldest first",
+  "question": "name the last 10 different Chelsea players to score against Liverpool at home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Mick Harford",
-      "detail": "Oldham Athletic, August 15, 92",
+      "display": "Estêvão",
+      "detail": "October 4, 2025",
       "accept": [
-        "harford",
-        "michael harford",
-        "mick harford"
+        "estevao",
+        "estevao willian",
+        "estêvão"
       ]
     },
     {
-      "display": "Andy Townsend",
-      "detail": "Norwich City, September 12, 92",
+      "display": "Moisés Caicedo",
+      "detail": "October 4, 2025",
       "accept": [
-        "andy townsend",
-        "townsend"
+        "moises caicedo",
+        "caicedo"
       ]
     },
     {
-      "display": "Gareth Hall",
-      "detail": "Ipswich Town, October 17, 92",
+      "display": "Cole Palmer",
+      "detail": "May 4, 2025",
       "accept": [
-        "gareth hall",
-        "hall"
+        "cole palmer",
+        "palmer"
       ]
     },
     {
-      "display": "Graham Stuart",
-      "detail": "Crystal Palace, November 7, 92",
+      "display": "Enzo Fernández",
+      "detail": "May 4, 2025",
       "accept": [
-        "graham stuart",
-        "stuart"
+        "enzo fernandez",
+        "enzo"
       ]
     },
     {
-      "display": "David Lee",
-      "detail": "Manchester United, December 19, 92",
+      "display": "Axel Disasi",
+      "detail": "August 13, 2023",
       "accept": [
-        "david lee",
-        "lee"
+        "axel disasi",
+        "disasi"
       ]
     },
     {
-      "display": "Eddie Newton",
-      "detail": "Southampton, December 26, 92",
+      "display": "Christian Pulisic",
+      "detail": "January 2, 2022",
       "accept": [
-        "eddie newton",
-        "newton"
+        "christian pulisic",
+        "pulisic"
       ]
     },
     {
-      "display": "John Spencer",
-      "detail": "Manchester City, January 9, 93",
+      "display": "Mateo Kovačić",
+      "detail": "January 2, 2022",
       "accept": [
-        "john spencer",
-        "spencer"
+        "mateo kovacic",
+        "kovacic"
       ]
     },
     {
-      "display": "Tony Cascarino",
-      "detail": "Tottenham Hotspur, March 20, 93",
+      "display": "N'Golo Kanté",
+      "detail": "September 22, 2019",
       "accept": [
-        "cascarino",
-        "tony cascarino"
+        "ngolo kante",
+        "n golo kante",
+        "kante"
       ]
     },
     {
-      "display": "Mal Donaghy",
-      "detail": "Middlesbrough, April 3, 93",
+      "display": "Eden Hazard",
+      "detail": "September 29, 2018",
       "accept": [
-        "donaghy",
-        "mal donaghy",
-        "malcolm donaghy"
+        "eden hazard",
+        "hazard"
       ]
     },
     {
-      "display": "Darren Barnard",
-      "detail": "Middlesbrough, April 3, 93",
+      "display": "Olivier Giroud",
+      "detail": "May 6, 2018",
       "accept": [
-        "barnard",
-        "darren barnard"
+        "olivier giroud",
+        "giroud"
       ]
     }
   ],
   "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Diego Costa | 16/09/2016 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Chelsea_F.C._season",
-      "https://www.11v11.com/matches/chelsea-v-middlesbrough-03-april-1993-21168/",
-      "https://www.11v11.com/matches/chelsea-v-wimbledon-12-april-1993-21193/"
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
     ],
-    "researchConfidencePct": 98,
-    "eleventhPlaceCheck": "Dennis Wise, Wimbledon, April 12, 93 (editorial verification only, not an accepted answer)",
-    "fullDates": [
-      {
-        "player": "Mick Harford",
-        "date": "1992-08-15"
-      },
-      {
-        "player": "Andy Townsend",
-        "date": "1992-09-12"
-      },
-      {
-        "player": "Gareth Hall",
-        "date": "1992-10-17"
-      },
-      {
-        "player": "Graham Stuart",
-        "date": "1992-11-07"
-      },
-      {
-        "player": "David Lee",
-        "date": "1992-12-19"
-      },
-      {
-        "player": "Eddie Newton",
-        "date": "1992-12-26"
-      },
-      {
-        "player": "John Spencer",
-        "date": "1993-01-09"
-      },
-      {
-        "player": "Tony Cascarino",
-        "date": "1993-03-20"
-      },
-      {
-        "player": "Mal Donaghy",
-        "date": "1993-04-03"
-      },
-      {
-        "player": "Darren Barnard",
-        "date": "1993-04-03"
-      }
-    ],
-    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (earlier goals first).",
-    "format": "Premier League goals only, 1992/93 onward, scored for the club at Stamford Bridge. Own goals excluded; each player counted once. Ranked by each player's earliest qualifying goal, oldest first. Goal minutes not shown."
+    "verified": false
   }
 }

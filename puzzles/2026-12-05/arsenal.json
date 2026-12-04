@@ -3,146 +3,108 @@
   "club": "arsenal",
   "clubLabel": "Arsenal:",
   "clubShort": "Arsenal",
-  "question": "name the last 10 different Arsenal players to score a Premier League goal at Highbury",
-  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's latest goal at the ground, newest first",
+  "question": "name the last 10 different Arsenal players to score against Tottenham away from home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Thierry Henry",
-      "detail": "Wigan Athletic, May 7, 06",
+      "display": "Viktor Gyökeres",
+      "detail": "February 22, 2026",
       "accept": [
-        "henry",
-        "thierry henry"
+        "viktor gyokeres",
+        "gyokeres",
+        "gyökeres"
       ]
     },
     {
-      "display": "Robert Pirès",
-      "detail": "Wigan Athletic, May 7, 06",
+      "display": "Eberechi Eze",
+      "detail": "February 22, 2026",
       "accept": [
-        "pires",
-        "robert pires"
+        "eberechi eze",
+        "eze"
       ]
     },
     {
-      "display": "Dennis Bergkamp",
-      "detail": "West Bromwich Albion, April 15, 06",
+      "display": "Gabriel Magalhães",
+      "detail": "September 15, 2024",
       "accept": [
-        "bergkamp",
-        "dennis bergkamp"
+        "gabriel magalhaes",
+        "magalhaes",
+        "gabriel"
       ]
     },
     {
-      "display": "Alexander Hleb",
-      "detail": "West Bromwich Albion, April 15, 06",
+      "display": "Kai Havertz",
+      "detail": "April 28, 2024",
       "accept": [
-        "aleksandr hleb",
-        "alexander hleb",
-        "aliaksandr hleb",
-        "hleb"
+        "kai havertz",
+        "havertz"
       ]
     },
     {
-      "display": "Abou Diaby",
-      "detail": "Aston Villa, April 1, 06",
+      "display": "Bukayo Saka",
+      "detail": "April 28, 2024",
       "accept": [
-        "abou diaby",
-        "diaby"
+        "bukayo saka",
+        "saka"
       ]
     },
     {
-      "display": "Robin van Persie",
-      "detail": "Aston Villa, April 1, 06",
+      "display": "Martin Ødegaard",
+      "detail": "January 15, 2023",
       "accept": [
-        "persie",
-        "robin van persie",
-        "rvp",
-        "van persie"
+        "martin odegaard",
+        "odegaard",
+        "martin degaard"
       ]
     },
     {
-      "display": "Emmanuel Adebayor",
-      "detail": "Aston Villa, April 1, 06",
+      "display": "Alexandre Lacazette",
+      "detail": "July 12, 2020",
       "accept": [
-        "adebayor",
-        "emmanuel adebayor"
+        "alexandre lacazette",
+        "alex lacazette",
+        "lacazette"
       ]
     },
     {
-      "display": "Gilberto Silva",
-      "detail": "Bolton Wanderers, February 11, 06",
+      "display": "Aaron Ramsey",
+      "detail": "March 2, 2019",
       "accept": [
-        "gilberto",
-        "gilberto silva"
+        "aaron ramsey",
+        "ramsey"
       ]
     },
     {
-      "display": "Philippe Senderos",
-      "detail": "Middlesbrough, January 14, 06",
+      "display": "Alexis Sánchez",
+      "detail": "March 5, 2016",
       "accept": [
-        "philippe senderos",
-        "senderos"
+        "alexis sanchez",
+        "sanchez",
+        "alexis"
       ]
     },
     {
-      "display": "José Antonio Reyes",
-      "detail": "Portsmouth, December 28, 05",
+      "display": "Mesut Özil",
+      "detail": "February 7, 2015",
       "accept": [
-        "jose antonio reyes",
-        "jose reyes",
-        "reyes"
+        "mesut ozil",
+        "ozil",
+        "mesut oezil"
       ]
     }
   ],
   "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Tomáš Rosický | 16/03/2014 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Arsenal_F.C._season",
-      "https://www.wiganathleticheritage.co.uk/match-report/2548/2005-2006-arsenal-4-wigan-athletic-2"
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
     ],
-    "researchConfidencePct": 99,
-    "eleventhPlaceCheck": "Cesc Fàbregas, Blackburn Rovers, November 26, 05 (editorial verification only, not an accepted answer)",
-    "fullDates": [
-      {
-        "player": "Thierry Henry",
-        "date": "2006-05-07"
-      },
-      {
-        "player": "Robert Pirès",
-        "date": "2006-05-07"
-      },
-      {
-        "player": "Dennis Bergkamp",
-        "date": "2006-04-15"
-      },
-      {
-        "player": "Alexander Hleb",
-        "date": "2006-04-15"
-      },
-      {
-        "player": "Abou Diaby",
-        "date": "2006-04-01"
-      },
-      {
-        "player": "Robin van Persie",
-        "date": "2006-04-01"
-      },
-      {
-        "player": "Emmanuel Adebayor",
-        "date": "2006-04-01"
-      },
-      {
-        "player": "Gilberto Silva",
-        "date": "2006-02-11"
-      },
-      {
-        "player": "Philippe Senderos",
-        "date": "2006-01-14"
-      },
-      {
-        "player": "José Antonio Reyes",
-        "date": "2005-12-28"
-      }
-    ],
-    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (later goals first).",
-    "format": "Premier League goals only, 1992/93 onward, scored for the club at Highbury. Own goals excluded; each player counted once. Ranked by each player's latest qualifying goal, newest first. Goal minutes not shown."
+    "verified": true,
+    "verificationNote": "Checked 3 Dec 2026 against Wikipedia's North London derby results (every Premier League derby at Tottenham's ground 2010/11 to 2025/26, with scorers and minutes). All ten answers, dates and same-day order match; 11th place Rosicky 16 Mar 2014 (2') confirmed."
   }
 }

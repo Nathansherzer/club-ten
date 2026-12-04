@@ -3,142 +3,102 @@
   "club": "manchester-united",
   "clubLabel": "Man United:",
   "clubShort": "Man United",
-  "question": "name the first 10 different Man United players to score a Premier League goal at Old Trafford",
-  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's earliest goal at the ground, oldest first",
+  "question": "name the last 10 different Manchester United players to score against Manchester City at home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Denis Irwin",
-      "detail": "Ipswich Town, August 22, 92",
+      "display": "Patrick Dorgu",
+      "detail": "January 17, 2026",
       "accept": [
-        "denis irwin",
-        "irwin"
+        "patrick dorgu",
+        "dorgu"
       ]
     },
     {
-      "display": "Mark Hughes",
-      "detail": "Crystal Palace, September 2, 92",
+      "display": "Bryan Mbeumo",
+      "detail": "January 17, 2026",
       "accept": [
-        "hughes",
-        "mark hughes",
-        "sparky"
+        "bryan mbeumo",
+        "mbeumo"
       ]
     },
     {
-      "display": "Andrei Kanchelskis",
-      "detail": "Leeds United, September 6, 92",
+      "display": "Marcus Rashford",
+      "detail": "January 14, 2023",
       "accept": [
-        "andrei kanchelskis",
-        "andrey kanchelskis",
-        "kanchelskis"
+        "marcus rashford",
+        "rashford"
       ]
     },
     {
-      "display": "Steve Bruce",
-      "detail": "Leeds United, September 6, 92",
+      "display": "Bruno Fernandes",
+      "detail": "January 14, 2023",
       "accept": [
-        "bruce",
-        "steve bruce"
+        "bruno fernandes",
+        "fernandes"
       ]
     },
     {
-      "display": "Brian McClair",
-      "detail": "Oldham Athletic, November 21, 92",
+      "display": "Scott McTominay",
+      "detail": "March 8, 2020",
       "accept": [
-        "brian mcclair",
-        "mcclair"
+        "scott mctominay",
+        "mctominay"
       ]
     },
     {
-      "display": "Paul Ince",
-      "detail": "Manchester City, December 6, 92",
+      "display": "Anthony Martial",
+      "detail": "March 8, 2020",
       "accept": [
-        "ince",
-        "paul ince"
+        "anthony martial",
+        "martial"
       ]
     },
     {
-      "display": "Ryan Giggs",
-      "detail": "Coventry City, December 28, 92",
+      "display": "Zlatan Ibrahimović",
+      "detail": "September 10, 2016",
       "accept": [
-        "giggs",
-        "ryan giggs"
+        "zlatan ibrahimovic",
+        "ibrahimovic",
+        "zlatan"
       ]
     },
     {
-      "display": "Eric Cantona",
-      "detail": "Coventry City, December 28, 92",
+      "display": "Chris Smalling",
+      "detail": "April 12, 2015",
       "accept": [
-        "cantona",
-        "eric cantona"
+        "chris smalling",
+        "smalling"
       ]
     },
     {
-      "display": "Lee Sharpe",
-      "detail": "Coventry City, December 28, 92",
+      "display": "Juan Mata",
+      "detail": "April 12, 2015",
       "accept": [
-        "lee sharpe",
-        "sharpe"
+        "juan mata",
+        "mata"
       ]
     },
     {
-      "display": "Paul Parker",
-      "detail": "Tottenham Hotspur, January 9, 93",
+      "display": "Marouane Fellaini",
+      "detail": "April 12, 2015",
       "accept": [
-        "parker",
-        "paul parker"
+        "marouane fellaini",
+        "fellaini"
       ]
     }
   ],
   "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Ashley Young | 12/04/2015 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
     "sources": [
-      "https://www.mufcinfo.com/manupag/season/1992-1993"
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
     ],
-    "researchConfidencePct": 98,
-    "eleventhPlaceCheck": "Gary Pallister, Blackburn Rovers, May 3, 93 (editorial verification only, not an accepted answer)",
-    "fullDates": [
-      {
-        "player": "Denis Irwin",
-        "date": "1992-08-22"
-      },
-      {
-        "player": "Mark Hughes",
-        "date": "1992-09-02"
-      },
-      {
-        "player": "Andrei Kanchelskis",
-        "date": "1992-09-06"
-      },
-      {
-        "player": "Steve Bruce",
-        "date": "1992-09-06"
-      },
-      {
-        "player": "Brian McClair",
-        "date": "1992-11-21"
-      },
-      {
-        "player": "Paul Ince",
-        "date": "1992-12-06"
-      },
-      {
-        "player": "Ryan Giggs",
-        "date": "1992-12-28"
-      },
-      {
-        "player": "Eric Cantona",
-        "date": "1992-12-28"
-      },
-      {
-        "player": "Lee Sharpe",
-        "date": "1992-12-28"
-      },
-      {
-        "player": "Paul Parker",
-        "date": "1993-01-09"
-      }
-    ],
-    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (earlier goals first).",
-    "format": "Premier League goals only, 1992/93 onward, scored for the club at Old Trafford. Own goals excluded; each player counted once. Ranked by each player's earliest qualifying goal, oldest first. Goal minutes not shown."
+    "verified": false
   }
 }

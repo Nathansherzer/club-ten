@@ -3,108 +3,144 @@
   "club": "liverpool",
   "clubLabel": "Liverpool:",
   "clubShort": "Liverpool",
-  "question": "name the last 10 different Liverpool players to score against Chelsea away from home in the Premier League",
-  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
+  "question": "name the first 10 different Liverpool players to score a Premier League goal at Anfield",
+  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's earliest goal at the ground, oldest first",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Cody Gakpo",
-      "detail": "October 4, 2025",
+      "display": "Mark Walters",
+      "detail": "Sheffield United, August 19, 92",
       "accept": [
-        "cody gakpo",
-        "gakpo"
+        "mark walters",
+        "walters"
       ]
     },
     {
-      "display": "Virgil van Dijk",
-      "detail": "May 4, 2025",
+      "display": "Paul Stewart",
+      "detail": "Sheffield United, August 19, 92",
       "accept": [
-        "virgil van dijk",
-        "van dijk",
-        "vvd"
+        "paul stewart",
+        "stewart"
       ]
     },
     {
-      "display": "Luis Díaz",
-      "detail": "August 13, 2023",
+      "display": "Mark Wright",
+      "detail": "Southampton, September 1, 92",
       "accept": [
-        "luis diaz",
-        "diaz"
+        "mark wright",
+        "wright"
       ]
     },
     {
-      "display": "Mohamed Salah",
-      "detail": "January 2, 2022",
+      "display": "Dean Saunders",
+      "detail": "Chelsea, September 5, 92",
       "accept": [
-        "mohamed salah",
-        "mo salah",
-        "salah"
+        "dean saunders",
+        "saunders"
       ]
     },
     {
-      "display": "Sadio Mané",
-      "detail": "January 2, 2022",
+      "display": "Jamie Redknapp",
+      "detail": "Chelsea, September 5, 92",
       "accept": [
-        "sadio mane",
-        "mane"
+        "jamie redknapp",
+        "redknapp"
       ]
     },
     {
-      "display": "Roberto Firmino",
-      "detail": "September 22, 2019",
+      "display": "Jan Mølby",
+      "detail": "Wimbledon, September 26, 92",
       "accept": [
-        "roberto firmino",
-        "bobby firmino",
-        "firmino"
+        "jan molby",
+        "molby"
       ]
     },
     {
-      "display": "Trent Alexander-Arnold",
-      "detail": "September 22, 2019",
+      "display": "Steve McManaman",
+      "detail": "Wimbledon, September 26, 92",
       "accept": [
-        "trent alexander arnold",
-        "trent alexander-arnold",
-        "alexander arnold",
-        "trent",
-        "taa"
+        "macca",
+        "mcmanaman",
+        "steve mcmanaman"
       ]
     },
     {
-      "display": "Daniel Sturridge",
-      "detail": "September 29, 2018",
+      "display": "Don Hutchison",
+      "detail": "Sheffield Wednesday, October 3, 92",
       "accept": [
-        "daniel sturridge",
-        "dan sturridge",
-        "sturridge"
+        "don hutchison",
+        "hutchison"
       ]
     },
     {
-      "display": "Jordan Henderson",
-      "detail": "September 16, 2016",
+      "display": "Michael Thomas",
+      "detail": "Norwich City, October 25, 92",
       "accept": [
-        "jordan henderson",
-        "henderson"
+        "michael thomas",
+        "mickey thomas",
+        "thomas"
       ]
     },
     {
-      "display": "Dejan Lovren",
-      "detail": "September 16, 2016",
+      "display": "David Burrows",
+      "detail": "Norwich City, October 25, 92",
       "accept": [
-        "dejan lovren",
-        "lovren"
+        "burrows",
+        "david burrows"
       ]
     }
   ],
   "editorial": {
-    "cutoff": "2026-12-03",
-    "eleventhPlaceCheck": "Christian Benteke | 31/10/2015 (editorial verification only, not an accepted answer)",
-    "minutesNotDisplayed": true,
     "sources": [
-      "Official Premier League match records",
-      "Official club match reports",
-      "https://lfchistory.net/opposition/teams/33",
-      "https://mufcinfo.com/manupag/opponents/manchester-city"
+      "https://www.liverweb.org.uk/season_season-199293.html",
+      "https://www.lfchistory.net/games/1857",
+      "https://www.lfchistory.net/games/1873"
     ],
-    "verified": false
+    "researchConfidencePct": 98,
+    "eleventhPlaceCheck": "Ronny Rosenthal, Middlesbrough, November 7, 92 (editorial verification only, not an accepted answer)",
+    "fullDates": [
+      {
+        "player": "Mark Walters",
+        "date": "1992-08-19"
+      },
+      {
+        "player": "Paul Stewart",
+        "date": "1992-08-19"
+      },
+      {
+        "player": "Mark Wright",
+        "date": "1992-09-01"
+      },
+      {
+        "player": "Dean Saunders",
+        "date": "1992-09-05"
+      },
+      {
+        "player": "Jamie Redknapp",
+        "date": "1992-09-05"
+      },
+      {
+        "player": "Jan Mølby",
+        "date": "1992-09-26"
+      },
+      {
+        "player": "Steve McManaman",
+        "date": "1992-09-26"
+      },
+      {
+        "player": "Don Hutchison",
+        "date": "1992-10-03"
+      },
+      {
+        "player": "Michael Thomas",
+        "date": "1992-10-25"
+      },
+      {
+        "player": "David Burrows",
+        "date": "1992-10-25"
+      }
+    ],
+    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (earlier goals first).",
+    "format": "Premier League goals only, 1992/93 onward, scored for the club at Anfield. Own goals excluded; each player counted once. Ranked by each player's earliest qualifying goal, oldest first. Goal minutes not shown."
   }
 }

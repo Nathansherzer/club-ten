@@ -2,109 +2,145 @@
   "date": "2026-12-09",
   "club": "tottenham",
   "clubLabel": "Spurs:",
-  "clubShort": "Spurs",
-  "question": "name the last 10 different Tottenham players to score against Arsenal at home in the Premier League",
-  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
+  "clubShort": "Tottenham",
+  "question": "name the last 10 different Tottenham players to score a Premier League goal at the original White Hart Lane",
+  "note": "Premier League only, 1992/93 onward · own goals excluded · ranked by each player's latest goal at the ground, newest first",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Randal Kolo Muani",
-      "detail": "February 22, 2026",
-      "accept": [
-        "randal kolo muani",
-        "kolo muani",
-        "randal"
-      ]
-    },
-    {
-      "display": "Son Heung-min",
-      "detail": "April 28, 2024",
-      "accept": [
-        "son heung min",
-        "son heung-min",
-        "heung min son",
-        "son"
-      ]
-    },
-    {
-      "display": "Cristian Romero",
-      "detail": "April 28, 2024",
-      "accept": [
-        "cristian romero",
-        "cuti romero",
-        "romero"
-      ]
-    },
-    {
       "display": "Harry Kane",
-      "detail": "May 12, 2022",
+      "detail": "Manchester United, May 14, 17",
       "accept": [
         "harry kane",
         "kane"
       ]
     },
     {
-      "display": "Toby Alderweireld",
-      "detail": "July 12, 2020",
+      "display": "Victor Wanyama",
+      "detail": "Manchester United, May 14, 17",
       "accept": [
-        "toby alderweireld",
-        "alderweireld"
+        "victor wanyama",
+        "wanyama"
       ]
     },
     {
       "display": "Dele Alli",
-      "detail": "April 30, 2017",
+      "detail": "Arsenal, April 30, 17",
       "accept": [
-        "dele alli",
+        "alli",
         "dele",
-        "alli"
+        "dele alli"
       ]
     },
     {
-      "display": "Aaron Lennon",
-      "detail": "March 3, 2013",
+      "display": "Vincent Janssen",
+      "detail": "Bournemouth, April 15, 17",
       "accept": [
-        "aaron lennon",
-        "lennon"
+        "janssen",
+        "vincent janssen"
       ]
     },
     {
-      "display": "Gareth Bale",
-      "detail": "March 3, 2013",
+      "display": "Son Heung-min",
+      "detail": "Bournemouth, April 15, 17",
       "accept": [
-        "gareth bale",
-        "bale"
+        "heung min son",
+        "heungmin son",
+        "son",
+        "son heungmin"
       ]
     },
     {
-      "display": "Kyle Walker",
-      "detail": "October 2, 2011",
+      "display": "Mousa Dembélé",
+      "detail": "Bournemouth, April 15, 17",
       "accept": [
-        "kyle walker",
-        "walker"
+        "dembele",
+        "mousa dembele"
       ]
     },
     {
-      "display": "Rafael van der Vaart",
-      "detail": "October 2, 2011",
+      "display": "Eric Dier",
+      "detail": "Watford, April 8, 17",
       "accept": [
-        "rafael van der vaart",
-        "van der vaart",
-        "rafa van der vaart"
+        "dier",
+        "eric dier"
+      ]
+    },
+    {
+      "display": "Christian Eriksen",
+      "detail": "Southampton, March 19, 17",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "Danny Rose",
+      "detail": "Burnley, December 18, 16",
+      "accept": [
+        "danny rose",
+        "rose"
+      ]
+    },
+    {
+      "display": "Harry Winks",
+      "detail": "West Ham United, November 19, 16",
+      "accept": [
+        "harry winks",
+        "winks"
       ]
     }
   ],
   "editorial": {
-    "cutoff": "2026-12-03",
-    "eleventhPlaceCheck": "Tom Huddlestone | 20/04/2011 (editorial verification only, not an accepted answer)",
-    "minutesNotDisplayed": true,
     "sources": [
-      "Official Premier League match records",
-      "Official club match reports",
-      "https://lfchistory.net/opposition/teams/33",
-      "https://mufcinfo.com/manupag/opponents/manchester-city"
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Tottenham_Hotspur_F.C._season",
+      "https://www.tottenhamhotspur.com/news/1048363/spurs-4-0-bournemouth"
     ],
-    "verified": true,
-    "verificationNote": "Checked 3 Dec 2026 against Wikipedia's North London derby results (every home Premier League derby 2010/11 to 2025/26, scorers and minutes) and Premier League/Sky Sports for the 10 Feb 2018 Wembley match (Kane only). Own goal in Jan 2023 excluded. Single-source for most minutes; same-day order confirmed by minute: Son 87' over Romero 64', Lennon 39' over Bale 37', Walker 73' over Van der Vaart 40'."
+    "researchConfidencePct": 99,
+    "eleventhPlaceCheck": "Erik Lamela, Manchester United, April 10, 16 (editorial verification only, not an accepted answer)",
+    "fullDates": [
+      {
+        "player": "Harry Kane",
+        "date": "2017-05-14"
+      },
+      {
+        "player": "Victor Wanyama",
+        "date": "2017-05-14"
+      },
+      {
+        "player": "Dele Alli",
+        "date": "2017-04-30"
+      },
+      {
+        "player": "Vincent Janssen",
+        "date": "2017-04-15"
+      },
+      {
+        "player": "Son Heung-min",
+        "date": "2017-04-15"
+      },
+      {
+        "player": "Mousa Dembélé",
+        "date": "2017-04-15"
+      },
+      {
+        "player": "Eric Dier",
+        "date": "2017-04-08"
+      },
+      {
+        "player": "Christian Eriksen",
+        "date": "2017-03-19"
+      },
+      {
+        "player": "Danny Rose",
+        "date": "2016-12-18"
+      },
+      {
+        "player": "Harry Winks",
+        "date": "2016-11-19"
+      }
+    ],
+    "ties": "No unresolved tie between 10th and 11th. Players sharing a match are ordered by goal chronology (later goals first).",
+    "format": "Premier League goals only, 1992/93 onward, scored for the club at the original White Hart Lane. Own goals excluded; each player counted once. Ranked by each player's latest qualifying goal, newest first. Goal minutes not shown."
   }
 }
