@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-09",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the last 10 different Arsenal players to score against Tottenham away from home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Viktor Gyökeres",
+      "detail": "February 22, 2026",
+      "accept": [
+        "viktor gyokeres",
+        "gyokeres",
+        "gyökeres"
+      ]
+    },
+    {
+      "display": "Eberechi Eze",
+      "detail": "February 22, 2026",
+      "accept": [
+        "eberechi eze",
+        "eze"
+      ]
+    },
+    {
+      "display": "Gabriel Magalhães",
+      "detail": "September 15, 2024",
+      "accept": [
+        "gabriel magalhaes",
+        "magalhaes",
+        "gabriel"
+      ]
+    },
+    {
+      "display": "Kai Havertz",
+      "detail": "April 28, 2024",
+      "accept": [
+        "kai havertz",
+        "havertz"
+      ]
+    },
+    {
+      "display": "Bukayo Saka",
+      "detail": "April 28, 2024",
+      "accept": [
+        "bukayo saka",
+        "saka"
+      ]
+    },
+    {
+      "display": "Martin Ødegaard",
+      "detail": "January 15, 2023",
+      "accept": [
+        "martin odegaard",
+        "odegaard",
+        "martin degaard"
+      ]
+    },
+    {
+      "display": "Alexandre Lacazette",
+      "detail": "July 12, 2020",
+      "accept": [
+        "alexandre lacazette",
+        "alex lacazette",
+        "lacazette"
+      ]
+    },
+    {
+      "display": "Aaron Ramsey",
+      "detail": "March 2, 2019",
+      "accept": [
+        "aaron ramsey",
+        "ramsey"
+      ]
+    },
+    {
+      "display": "Alexis Sánchez",
+      "detail": "March 5, 2016",
+      "accept": [
+        "alexis sanchez",
+        "sanchez",
+        "alexis"
+      ]
+    },
+    {
+      "display": "Mesut Özil",
+      "detail": "February 7, 2015",
+      "accept": [
+        "mesut ozil",
+        "ozil",
+        "mesut oezil"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Tomáš Rosický | 16/03/2014 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
+    "sources": [
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
+    ],
+    "verified": false
+  }
+}

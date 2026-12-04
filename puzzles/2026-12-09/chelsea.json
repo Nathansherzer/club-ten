@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-09",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the last 10 different Chelsea players to score against Liverpool at home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Estêvão",
+      "detail": "October 4, 2025",
+      "accept": [
+        "estevao",
+        "estevao willian",
+        "estêvão"
+      ]
+    },
+    {
+      "display": "Moisés Caicedo",
+      "detail": "October 4, 2025",
+      "accept": [
+        "moises caicedo",
+        "caicedo"
+      ]
+    },
+    {
+      "display": "Cole Palmer",
+      "detail": "May 4, 2025",
+      "accept": [
+        "cole palmer",
+        "palmer"
+      ]
+    },
+    {
+      "display": "Enzo Fernández",
+      "detail": "May 4, 2025",
+      "accept": [
+        "enzo fernandez",
+        "enzo"
+      ]
+    },
+    {
+      "display": "Axel Disasi",
+      "detail": "August 13, 2023",
+      "accept": [
+        "axel disasi",
+        "disasi"
+      ]
+    },
+    {
+      "display": "Christian Pulisic",
+      "detail": "January 2, 2022",
+      "accept": [
+        "christian pulisic",
+        "pulisic"
+      ]
+    },
+    {
+      "display": "Mateo Kovačić",
+      "detail": "January 2, 2022",
+      "accept": [
+        "mateo kovacic",
+        "kovacic"
+      ]
+    },
+    {
+      "display": "N'Golo Kanté",
+      "detail": "September 22, 2019",
+      "accept": [
+        "ngolo kante",
+        "n golo kante",
+        "kante"
+      ]
+    },
+    {
+      "display": "Eden Hazard",
+      "detail": "September 29, 2018",
+      "accept": [
+        "eden hazard",
+        "hazard"
+      ]
+    },
+    {
+      "display": "Olivier Giroud",
+      "detail": "May 6, 2018",
+      "accept": [
+        "olivier giroud",
+        "giroud"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Diego Costa | 16/09/2016 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
+    "sources": [
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
+    ],
+    "verified": false
+  }
+}

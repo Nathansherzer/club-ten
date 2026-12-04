@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-09",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the last 10 different Manchester United players to score against Manchester City at home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Patrick Dorgu",
+      "detail": "January 17, 2026",
+      "accept": [
+        "patrick dorgu",
+        "dorgu"
+      ]
+    },
+    {
+      "display": "Bryan Mbeumo",
+      "detail": "January 17, 2026",
+      "accept": [
+        "bryan mbeumo",
+        "mbeumo"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "January 14, 2023",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "Bruno Fernandes",
+      "detail": "January 14, 2023",
+      "accept": [
+        "bruno fernandes",
+        "fernandes"
+      ]
+    },
+    {
+      "display": "Scott McTominay",
+      "detail": "March 8, 2020",
+      "accept": [
+        "scott mctominay",
+        "mctominay"
+      ]
+    },
+    {
+      "display": "Anthony Martial",
+      "detail": "March 8, 2020",
+      "accept": [
+        "anthony martial",
+        "martial"
+      ]
+    },
+    {
+      "display": "Zlatan Ibrahimović",
+      "detail": "September 10, 2016",
+      "accept": [
+        "zlatan ibrahimovic",
+        "ibrahimovic",
+        "zlatan"
+      ]
+    },
+    {
+      "display": "Chris Smalling",
+      "detail": "April 12, 2015",
+      "accept": [
+        "chris smalling",
+        "smalling"
+      ]
+    },
+    {
+      "display": "Juan Mata",
+      "detail": "April 12, 2015",
+      "accept": [
+        "juan mata",
+        "mata"
+      ]
+    },
+    {
+      "display": "Marouane Fellaini",
+      "detail": "April 12, 2015",
+      "accept": [
+        "marouane fellaini",
+        "fellaini"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Ashley Young | 12/04/2015 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
+    "sources": [
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
+    ],
+    "verified": false
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-09",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the last 10 different Tottenham players to score against Arsenal at home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Randal Kolo Muani",
+      "detail": "February 22, 2026",
+      "accept": [
+        "randal kolo muani",
+        "kolo muani",
+        "randal"
+      ]
+    },
+    {
+      "display": "Son Heung-min",
+      "detail": "April 28, 2024",
+      "accept": [
+        "son heung min",
+        "son heung-min",
+        "heung min son",
+        "son"
+      ]
+    },
+    {
+      "display": "Cristian Romero",
+      "detail": "April 28, 2024",
+      "accept": [
+        "cristian romero",
+        "cuti romero",
+        "romero"
+      ]
+    },
+    {
+      "display": "Harry Kane",
+      "detail": "May 12, 2022",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Toby Alderweireld",
+      "detail": "July 12, 2020",
+      "accept": [
+        "toby alderweireld",
+        "alderweireld"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "April 30, 2017",
+      "accept": [
+        "dele alli",
+        "dele",
+        "alli"
+      ]
+    },
+    {
+      "display": "Aaron Lennon",
+      "detail": "March 3, 2013",
+      "accept": [
+        "aaron lennon",
+        "lennon"
+      ]
+    },
+    {
+      "display": "Gareth Bale",
+      "detail": "March 3, 2013",
+      "accept": [
+        "gareth bale",
+        "bale"
+      ]
+    },
+    {
+      "display": "Kyle Walker",
+      "detail": "October 2, 2011",
+      "accept": [
+        "kyle walker",
+        "walker"
+      ]
+    },
+    {
+      "display": "Rafael van der Vaart",
+      "detail": "October 2, 2011",
+      "accept": [
+        "rafael van der vaart",
+        "van der vaart",
+        "rafa van der vaart"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Tom Huddlestone | 20/04/2011 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
+    "sources": [
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
+    ],
+    "verified": true,
+    "verificationNote": "Checked 3 Dec 2026 against Wikipedia's North London derby results (every home Premier League derby 2010/11 to 2025/26, scorers and minutes) and Premier League/Sky Sports for the 10 Feb 2018 Wembley match (Kane only). Own goal in Jan 2023 excluded. Single-source for most minutes; same-day order confirmed by minute: Son 87' over Romero 64', Lennon 39' over Bale 37', Walker 73' over Van der Vaart 40'."
+  }
+}

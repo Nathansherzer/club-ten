@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-09",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the last 10 different Liverpool players to score against Chelsea away from home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Cody Gakpo",
+      "detail": "October 4, 2025",
+      "accept": [
+        "cody gakpo",
+        "gakpo"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "May 4, 2025",
+      "accept": [
+        "virgil van dijk",
+        "van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Luis Díaz",
+      "detail": "August 13, 2023",
+      "accept": [
+        "luis diaz",
+        "diaz"
+      ]
+    },
+    {
+      "display": "Mohamed Salah",
+      "detail": "January 2, 2022",
+      "accept": [
+        "mohamed salah",
+        "mo salah",
+        "salah"
+      ]
+    },
+    {
+      "display": "Sadio Mané",
+      "detail": "January 2, 2022",
+      "accept": [
+        "sadio mane",
+        "mane"
+      ]
+    },
+    {
+      "display": "Roberto Firmino",
+      "detail": "September 22, 2019",
+      "accept": [
+        "roberto firmino",
+        "bobby firmino",
+        "firmino"
+      ]
+    },
+    {
+      "display": "Trent Alexander-Arnold",
+      "detail": "September 22, 2019",
+      "accept": [
+        "trent alexander arnold",
+        "trent alexander-arnold",
+        "alexander arnold",
+        "trent",
+        "taa"
+      ]
+    },
+    {
+      "display": "Daniel Sturridge",
+      "detail": "September 29, 2018",
+      "accept": [
+        "daniel sturridge",
+        "dan sturridge",
+        "sturridge"
+      ]
+    },
+    {
+      "display": "Jordan Henderson",
+      "detail": "September 16, 2016",
+      "accept": [
+        "jordan henderson",
+        "henderson"
+      ]
+    },
+    {
+      "display": "Dejan Lovren",
+      "detail": "September 16, 2016",
+      "accept": [
+        "dejan lovren",
+        "lovren"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Christian Benteke | 31/10/2015 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
+    "sources": [
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
+    ],
+    "verified": false
+  }
+}

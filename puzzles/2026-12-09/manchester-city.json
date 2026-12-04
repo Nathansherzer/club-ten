@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-09",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the last 10 different Manchester City players to score against Manchester United away from home in the Premier League",
+  "note": "Premier League only · most recent goal per player · same-day ties go to the later goal · own goals excluded · as of December 3, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Erling Haaland",
+      "detail": "September 13, 2026",
+      "accept": [
+        "erling haaland",
+        "haaland",
+        "erling braut haaland"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "October 29, 2023",
+      "accept": [
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "Jack Grealish",
+      "detail": "January 14, 2023",
+      "accept": [
+        "jack grealish",
+        "grealish"
+      ]
+    },
+    {
+      "display": "Bernardo Silva",
+      "detail": "November 6, 2021",
+      "accept": [
+        "bernardo silva",
+        "bernardo"
+      ]
+    },
+    {
+      "display": "Leroy Sané",
+      "detail": "April 24, 2019",
+      "accept": [
+        "leroy sane",
+        "sane"
+      ]
+    },
+    {
+      "display": "Nicolás Otamendi",
+      "detail": "December 10, 2017",
+      "accept": [
+        "nicolas otamendi",
+        "otamendi"
+      ]
+    },
+    {
+      "display": "David Silva",
+      "detail": "December 10, 2017",
+      "accept": [
+        "david silva"
+      ]
+    },
+    {
+      "display": "Kelechi Iheanacho",
+      "detail": "September 10, 2016",
+      "accept": [
+        "kelechi iheanacho",
+        "iheanacho"
+      ]
+    },
+    {
+      "display": "Kevin De Bruyne",
+      "detail": "September 10, 2016",
+      "accept": [
+        "kevin de bruyne",
+        "de bruyne",
+        "debruyne",
+        "kdb"
+      ]
+    },
+    {
+      "display": "Sergio Agüero",
+      "detail": "April 12, 2015",
+      "accept": [
+        "sergio aguero",
+        "aguero",
+        "kun aguero"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "2026-12-03",
+    "eleventhPlaceCheck": "Yaya Touré | 25/03/2014 (editorial verification only, not an accepted answer)",
+    "minutesNotDisplayed": true,
+    "sources": [
+      "Official Premier League match records",
+      "Official club match reports",
+      "https://lfchistory.net/opposition/teams/33",
+      "https://mufcinfo.com/manupag/opponents/manchester-city"
+    ],
+    "verified": false
+  }
+}
