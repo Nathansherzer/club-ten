@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-10",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players who made the most Premier League appearances alongside Mesut Özil at Arsenal",
+  "note": "Premier League only · both players appeared in the same match · ties broken by total PL appearances for the club · Source: PL History Dashboard match-level appearance data, 1992/93 through 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Nacho Monreal",
+      "detail": "134 shared appearances",
+      "accept": [
+        "nacho monreal",
+        "monreal"
+      ]
+    },
+    {
+      "display": "Laurent Koscielny",
+      "detail": "133 shared appearances",
+      "accept": [
+        "laurent koscielny",
+        "koscielny"
+      ]
+    },
+    {
+      "display": "Héctor Bellerín",
+      "detail": "119 shared appearances",
+      "accept": [
+        "hector bellerin",
+        "bellerin"
+      ]
+    },
+    {
+      "display": "Aaron Ramsey",
+      "detail": "117 shared appearances",
+      "accept": [
+        "aaron ramsey",
+        "ramsey"
+      ]
+    },
+    {
+      "display": "Olivier Giroud",
+      "detail": "116 shared appearances",
+      "accept": [
+        "olivier giroud",
+        "giroud"
+      ]
+    },
+    {
+      "display": "Alexis Sánchez",
+      "detail": "95 shared appearances",
+      "accept": [
+        "alexis sanchez",
+        "sanchez",
+        "alexis"
+      ]
+    },
+    {
+      "display": "Petr Čech",
+      "detail": "92 shared appearances",
+      "accept": [
+        "petr cech",
+        "cech"
+      ]
+    },
+    {
+      "display": "Granit Xhaka",
+      "detail": "85 shared appearances",
+      "accept": [
+        "granit xhaka",
+        "xhaka"
+      ]
+    },
+    {
+      "display": "Theo Walcott",
+      "detail": "73 shared appearances",
+      "accept": [
+        "theo walcott",
+        "walcott"
+      ]
+    },
+    {
+      "display": "Per Mertesacker",
+      "detail": "72 shared appearances",
+      "accept": [
+        "per mertesacker",
+        "mertesacker"
+      ]
+    }
+  ],
+  "editorial": {
+    "featuredPlayer": "Mesut Özil",
+    "featuredPlayerClubPLApps": 184,
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "Francis Coquelin | 71 (editorial verification only, not an accepted answer)",
+    "source": "PL History Dashboard player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "verified": "As stated in brief (calculated from 355,716 appearances); not independently re-run by Claude"
+  }
+}

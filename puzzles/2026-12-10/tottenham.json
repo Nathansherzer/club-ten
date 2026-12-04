@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-10",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players who made the most Premier League appearances alongside Dele Alli at Tottenham",
+  "note": "Premier League only · both players appeared in the same match · ties broken by total PL appearances for the club · Source: PL History Dashboard match-level appearance data, 1992/93 through 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Hugo Lloris",
+      "detail": "156 shared appearances",
+      "accept": [
+        "hugo lloris",
+        "lloris"
+      ]
+    },
+    {
+      "display": "Harry Kane",
+      "detail": "156 shared appearances",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Son Heung-min",
+      "detail": "154 shared appearances",
+      "accept": [
+        "son heung min",
+        "son heung-min",
+        "heung min son",
+        "son"
+      ]
+    },
+    {
+      "display": "Eric Dier",
+      "detail": "151 shared appearances",
+      "accept": [
+        "eric dier",
+        "dier"
+      ]
+    },
+    {
+      "display": "Christian Eriksen",
+      "detail": "137 shared appearances",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "Toby Alderweireld",
+      "detail": "131 shared appearances",
+      "accept": [
+        "toby alderweireld",
+        "alderweireld"
+      ]
+    },
+    {
+      "display": "Jan Vertonghen",
+      "detail": "120 shared appearances",
+      "accept": [
+        "jan vertonghen",
+        "vertonghen"
+      ]
+    },
+    {
+      "display": "Ben Davies",
+      "detail": "105 shared appearances",
+      "accept": [
+        "ben davies"
+      ]
+    },
+    {
+      "display": "Moussa Sissoko",
+      "detail": "98 shared appearances",
+      "accept": [
+        "moussa sissoko",
+        "sissoko"
+      ]
+    },
+    {
+      "display": "Erik Lamela",
+      "detail": "93 shared appearances",
+      "accept": [
+        "erik lamela",
+        "erik lamela",
+        "lamela"
+      ]
+    }
+  ],
+  "editorial": {
+    "featuredPlayer": "Dele Alli",
+    "featuredPlayerClubPLApps": 181,
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "Mousa Dembélé | 87 (editorial verification only, not an accepted answer)",
+    "source": "PL History Dashboard player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "verified": "As stated in brief (calculated from 355,716 appearances); not independently re-run by Claude"
+  }
+}
