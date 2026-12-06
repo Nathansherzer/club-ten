@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-11",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 current Tottenham players with the longest uninterrupted tenure at the club",
+  "note": "Minimum one PL appearance for the club · outgoing loans reset tenure · ranked by seasons, ties by days, then most PL appearances · as of December 4, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ben Davies",
+      "detail": "13 seasons · 4,517 days",
+      "accept": [
+        "ben davies"
+      ]
+    },
+    {
+      "display": "Brandon Austin",
+      "detail": "6 seasons · 1,952 days",
+      "accept": [
+        "brandon austin",
+        "austin"
+      ]
+    },
+    {
+      "display": "Dejan Kulusevski",
+      "detail": "6 seasons · 1,768 days",
+      "accept": [
+        "dejan kulusevski",
+        "kulusevski"
+      ]
+    },
+    {
+      "display": "Rodrigo Bentancur",
+      "detail": "6 seasons · 1,768 days",
+      "accept": [
+        "rodrigo bentancur",
+        "bentancur"
+      ]
+    },
+    {
+      "display": "Pedro Porro",
+      "detail": "5 seasons · 1,403 days",
+      "accept": [
+        "pedro porro",
+        "porro"
+      ]
+    },
+    {
+      "display": "James Maddison",
+      "detail": "4 seasons · 1,255 days",
+      "accept": [
+        "james maddison",
+        "maddison"
+      ]
+    },
+    {
+      "display": "Destiny Udogie",
+      "detail": "4 seasons · 1,252 days",
+      "accept": [
+        "destiny udogie",
+        "udogie"
+      ]
+    },
+    {
+      "display": "Micky van de Ven",
+      "detail": "4 seasons · 1,214 days",
+      "accept": [
+        "micky van de ven",
+        "van de ven"
+      ]
+    },
+    {
+      "display": "Lucas Bergvall",
+      "detail": "3 seasons · 886 days",
+      "accept": [
+        "lucas bergvall",
+        "bergvall"
+      ]
+    },
+    {
+      "display": "Archie Gray",
+      "detail": "3 seasons · 885 days",
+      "accept": [
+        "archie gray"
+      ]
+    }
+  ],
+  "editorial": {
+    "asOf": "2026-12-04",
+    "tenureStartDates": [
+      {
+        "player": "Ben Davies",
+        "start": "2014-07-23",
+        "seasons": 13,
+        "days": 4517
+      },
+      {
+        "player": "Brandon Austin",
+        "start": "2021-07-31",
+        "seasons": 6,
+        "days": 1952
+      },
+      {
+        "player": "Dejan Kulusevski",
+        "start": "2022-01-31",
+        "seasons": 6,
+        "days": 1768
+      },
+      {
+        "player": "Rodrigo Bentancur",
+        "start": "2022-01-31",
+        "seasons": 6,
+        "days": 1768
+      },
+      {
+        "player": "Pedro Porro",
+        "start": "2023-01-31",
+        "seasons": 5,
+        "days": 1403
+      },
+      {
+        "player": "James Maddison",
+        "start": "2023-06-28",
+        "seasons": 4,
+        "days": 1255
+      },
+      {
+        "player": "Destiny Udogie",
+        "start": "2023-07-01",
+        "seasons": 4,
+        "days": 1252
+      },
+      {
+        "player": "Micky van de Ven",
+        "start": "2023-08-08",
+        "seasons": 4,
+        "days": 1214
+      },
+      {
+        "player": "Lucas Bergvall",
+        "start": "2024-07-01",
+        "seasons": 3,
+        "days": 886
+      },
+      {
+        "player": "Archie Gray",
+        "start": "2024-07-02",
+        "seasons": 3,
+        "days": 885
+      }
+    ],
+    "verified": "As supplied by Nathan; arithmetic (days to 4 Dec 2026, season counts, order) re-computed by Claude; eligibility and dates not independently checked",
+    "sources": [
+      "Official Premier League 2026/27 squad registrations",
+      "Premier League historical appearance records",
+      "Official club transfer announcements",
+      "Transfermarkt transfer histories"
+    ]
+  }
+}

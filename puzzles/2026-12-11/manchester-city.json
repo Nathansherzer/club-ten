@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-11",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 current Manchester City players with the longest uninterrupted tenure at the club",
+  "note": "Minimum one PL appearance for the club · outgoing loans reset tenure · ranked by seasons, ties by days, then most PL appearances · as of December 4, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Phil Foden",
+      "detail": "11 seasons · 3,650 days",
+      "accept": [
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "Rúben Dias",
+      "detail": "7 seasons · 2,257 days",
+      "accept": [
+        "ruben dias",
+        "dias"
+      ]
+    },
+    {
+      "display": "Erling Haaland",
+      "detail": "5 seasons · 1,617 days",
+      "accept": [
+        "erling haaland",
+        "haaland",
+        "erling braut haaland"
+      ]
+    },
+    {
+      "display": "Rico Lewis",
+      "detail": "5 seasons · 1,580 days",
+      "accept": [
+        "rico lewis"
+      ]
+    },
+    {
+      "display": "Nico O'Reilly",
+      "detail": "5 seasons · 1,290 days",
+      "accept": [
+        "nico oreilly",
+        "nico o reilly",
+        "oreilly",
+        "o reilly"
+      ]
+    },
+    {
+      "display": "Mateo Kovačić",
+      "detail": "4 seasons · 1,256 days",
+      "accept": [
+        "mateo kovacic",
+        "kovacic"
+      ]
+    },
+    {
+      "display": "Joško Gvardiol",
+      "detail": "4 seasons · 1,217 days",
+      "accept": [
+        "josko gvardiol",
+        "gvardiol"
+      ]
+    },
+    {
+      "display": "Jérémy Doku",
+      "detail": "4 seasons · 1,198 days",
+      "accept": [
+        "jeremy doku",
+        "doku"
+      ]
+    },
+    {
+      "display": "Matheus Nunes",
+      "detail": "4 seasons · 1,190 days",
+      "accept": [
+        "matheus nunes",
+        "nunes"
+      ]
+    },
+    {
+      "display": "Kaden Braithwaite",
+      "detail": "3 seasons · 801 days",
+      "accept": [
+        "kaden braithwaite",
+        "braithwaite"
+      ]
+    }
+  ],
+  "editorial": {
+    "asOf": "2026-12-04",
+    "tenureStartDates": [
+      {
+        "player": "Phil Foden",
+        "start": "2016-12-06",
+        "seasons": 11,
+        "days": 3650
+      },
+      {
+        "player": "Rúben Dias",
+        "start": "2020-09-29",
+        "seasons": 7,
+        "days": 2257
+      },
+      {
+        "player": "Erling Haaland",
+        "start": "2022-07-01",
+        "seasons": 5,
+        "days": 1617
+      },
+      {
+        "player": "Rico Lewis",
+        "start": "2022-08-07",
+        "seasons": 5,
+        "days": 1580
+      },
+      {
+        "player": "Nico O'Reilly",
+        "start": "2023-05-24",
+        "seasons": 5,
+        "days": 1290
+      },
+      {
+        "player": "Mateo Kovačić",
+        "start": "2023-06-27",
+        "seasons": 4,
+        "days": 1256
+      },
+      {
+        "player": "Joško Gvardiol",
+        "start": "2023-08-05",
+        "seasons": 4,
+        "days": 1217
+      },
+      {
+        "player": "Jérémy Doku",
+        "start": "2023-08-24",
+        "seasons": 4,
+        "days": 1198
+      },
+      {
+        "player": "Matheus Nunes",
+        "start": "2023-09-01",
+        "seasons": 4,
+        "days": 1190
+      },
+      {
+        "player": "Kaden Braithwaite",
+        "start": "2024-09-24",
+        "seasons": 3,
+        "days": 801
+      }
+    ],
+    "verified": "As supplied by Nathan; arithmetic (days to 4 Dec 2026, season counts, order) re-computed by Claude; eligibility and dates not independently checked",
+    "sources": [
+      "Official Premier League 2026/27 squad registrations",
+      "Premier League historical appearance records",
+      "Official club transfer announcements",
+      "Transfermarkt transfer histories"
+    ]
+  }
+}

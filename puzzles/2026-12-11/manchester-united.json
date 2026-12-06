@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-11",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 current Manchester United players with the longest uninterrupted tenure at the club",
+  "note": "Minimum one PL appearance for the club · outgoing loans reset tenure · ranked by seasons, ties by days, then most PL appearances · as of December 4, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Luke Shaw",
+      "detail": "13 seasons · 4,543 days",
+      "accept": [
+        "luke shaw",
+        "shaw"
+      ]
+    },
+    {
+      "display": "Harry Maguire",
+      "detail": "8 seasons · 2,678 days",
+      "accept": [
+        "harry maguire",
+        "maguire"
+      ]
+    },
+    {
+      "display": "Bruno Fernandes",
+      "detail": "8 seasons · 2,500 days",
+      "accept": [
+        "bruno fernandes",
+        "fernandes"
+      ]
+    },
+    {
+      "display": "Diogo Dalot",
+      "detail": "6 seasons · 1,982 days",
+      "accept": [
+        "diogo dalot",
+        "dalot"
+      ]
+    },
+    {
+      "display": "Lisandro Martínez",
+      "detail": "5 seasons · 1,591 days",
+      "accept": [
+        "lisandro martinez",
+        "martinez"
+      ]
+    },
+    {
+      "display": "Kobbie Mainoo",
+      "detail": "5 seasons · 1,510 days",
+      "accept": [
+        "kobbie mainoo",
+        "mainoo"
+      ]
+    },
+    {
+      "display": "Amad Diallo",
+      "detail": "4 seasons · 1,252 days",
+      "accept": [
+        "amad diallo",
+        "amad"
+      ]
+    },
+    {
+      "display": "Mason Mount",
+      "detail": "4 seasons · 1,248 days",
+      "accept": [
+        "mason mount",
+        "mount"
+      ]
+    },
+    {
+      "display": "Joshua Zirkzee",
+      "detail": "3 seasons · 873 days",
+      "accept": [
+        "joshua zirkzee",
+        "zirkzee"
+      ]
+    },
+    {
+      "display": "Leny Yoro",
+      "detail": "3 seasons · 869 days",
+      "accept": [
+        "leny yoro",
+        "yoro"
+      ]
+    }
+  ],
+  "editorial": {
+    "asOf": "2026-12-04",
+    "tenureStartDates": [
+      {
+        "player": "Luke Shaw",
+        "start": "2014-06-27",
+        "seasons": 13,
+        "days": 4543
+      },
+      {
+        "player": "Harry Maguire",
+        "start": "2019-08-05",
+        "seasons": 8,
+        "days": 2678
+      },
+      {
+        "player": "Bruno Fernandes",
+        "start": "2020-01-30",
+        "seasons": 8,
+        "days": 2500
+      },
+      {
+        "player": "Diogo Dalot",
+        "start": "2021-07-01",
+        "seasons": 6,
+        "days": 1982
+      },
+      {
+        "player": "Lisandro Martínez",
+        "start": "2022-07-27",
+        "seasons": 5,
+        "days": 1591
+      },
+      {
+        "player": "Kobbie Mainoo",
+        "start": "2022-10-16",
+        "seasons": 5,
+        "days": 1510
+      },
+      {
+        "player": "Amad Diallo",
+        "start": "2023-07-01",
+        "seasons": 4,
+        "days": 1252
+      },
+      {
+        "player": "Mason Mount",
+        "start": "2023-07-05",
+        "seasons": 4,
+        "days": 1248
+      },
+      {
+        "player": "Joshua Zirkzee",
+        "start": "2024-07-14",
+        "seasons": 3,
+        "days": 873
+      },
+      {
+        "player": "Leny Yoro",
+        "start": "2024-07-18",
+        "seasons": 3,
+        "days": 869
+      }
+    ],
+    "verified": "As supplied by Nathan; arithmetic (days to 4 Dec 2026, season counts, order) re-computed by Claude; eligibility and dates not independently checked",
+    "sources": [
+      "Official Premier League 2026/27 squad registrations",
+      "Premier League historical appearance records",
+      "Official club transfer announcements",
+      "Transfermarkt transfer histories"
+    ]
+  }
+}

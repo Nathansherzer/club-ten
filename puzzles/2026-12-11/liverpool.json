@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-11",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 current Liverpool players with the longest uninterrupted tenure at the club",
+  "note": "Minimum one PL appearance for the club · outgoing loans reset tenure · ranked by seasons, ties by days, then most PL appearances · as of December 4, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Joe Gomez",
+      "detail": "12 seasons · 4,185 days",
+      "accept": [
+        "joe gomez",
+        "gomez"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "10 seasons · 3,259 days",
+      "accept": [
+        "virgil van dijk",
+        "van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Alisson Becker",
+      "detail": "9 seasons · 3,060 days",
+      "accept": [
+        "alisson becker",
+        "alisson"
+      ]
+    },
+    {
+      "display": "Cody Gakpo",
+      "detail": "5 seasons · 1,433 days",
+      "accept": [
+        "cody gakpo",
+        "gakpo"
+      ]
+    },
+    {
+      "display": "Alexis Mac Allister",
+      "detail": "4 seasons · 1,275 days",
+      "accept": [
+        "alexis mac allister",
+        "mac allister",
+        "macallister"
+      ]
+    },
+    {
+      "display": "Conor Bradley",
+      "detail": "4 seasons · 1,252 days",
+      "accept": [
+        "conor bradley",
+        "bradley"
+      ]
+    },
+    {
+      "display": "Dominik Szoboszlai",
+      "detail": "4 seasons · 1,251 days",
+      "accept": [
+        "dominik szoboszlai",
+        "szoboszlai"
+      ]
+    },
+    {
+      "display": "Wataru Endo",
+      "detail": "4 seasons · 1,204 days",
+      "accept": [
+        "wataru endo",
+        "endo"
+      ]
+    },
+    {
+      "display": "Ryan Gravenberch",
+      "detail": "4 seasons · 1,190 days",
+      "accept": [
+        "ryan gravenberch",
+        "gravenberch"
+      ]
+    },
+    {
+      "display": "Trey Nyoni",
+      "detail": "4 seasons · 1,118 days",
+      "accept": [
+        "trey nyoni",
+        "nyoni"
+      ]
+    }
+  ],
+  "editorial": {
+    "asOf": "2026-12-04",
+    "tenureStartDates": [
+      {
+        "player": "Joe Gomez",
+        "start": "2015-06-20",
+        "seasons": 12,
+        "days": 4185
+      },
+      {
+        "player": "Virgil van Dijk",
+        "start": "2018-01-01",
+        "seasons": 10,
+        "days": 3259
+      },
+      {
+        "player": "Alisson Becker",
+        "start": "2018-07-19",
+        "seasons": 9,
+        "days": 3060
+      },
+      {
+        "player": "Cody Gakpo",
+        "start": "2023-01-01",
+        "seasons": 5,
+        "days": 1433
+      },
+      {
+        "player": "Alexis Mac Allister",
+        "start": "2023-06-08",
+        "seasons": 4,
+        "days": 1275
+      },
+      {
+        "player": "Conor Bradley",
+        "start": "2023-07-01",
+        "seasons": 4,
+        "days": 1252
+      },
+      {
+        "player": "Dominik Szoboszlai",
+        "start": "2023-07-02",
+        "seasons": 4,
+        "days": 1251
+      },
+      {
+        "player": "Wataru Endo",
+        "start": "2023-08-18",
+        "seasons": 4,
+        "days": 1204
+      },
+      {
+        "player": "Ryan Gravenberch",
+        "start": "2023-09-01",
+        "seasons": 4,
+        "days": 1190
+      },
+      {
+        "player": "Trey Nyoni",
+        "start": "2023-11-12",
+        "seasons": 4,
+        "days": 1118
+      }
+    ],
+    "verified": "As supplied by Nathan; arithmetic (days to 4 Dec 2026, season counts, order) re-computed by Claude; eligibility and dates not independently checked",
+    "sources": [
+      "Official Premier League 2026/27 squad registrations",
+      "Premier League historical appearance records",
+      "Official club transfer announcements",
+      "Transfermarkt transfer histories"
+    ]
+  }
+}

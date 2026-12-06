@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-11",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 current Arsenal players with the longest uninterrupted tenure at the club",
+  "note": "Minimum one PL appearance for the club · outgoing loans reset tenure · ranked by seasons, ties by days, then most PL appearances · as of December 4, 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Bukayo Saka",
+      "detail": "9 seasons · 2,927 days",
+      "accept": [
+        "bukayo saka",
+        "saka"
+      ]
+    },
+    {
+      "display": "Gabriel Magalhães",
+      "detail": "7 seasons · 2,285 days",
+      "accept": [
+        "gabriel magalhaes",
+        "magalhaes",
+        "gabriel"
+      ]
+    },
+    {
+      "display": "Ben White",
+      "detail": "6 seasons · 1,953 days",
+      "accept": [
+        "ben white",
+        "benjamin white",
+        "white"
+      ]
+    },
+    {
+      "display": "Martin Ødegaard",
+      "detail": "6 seasons · 1,932 days",
+      "accept": [
+        "martin odegaard",
+        "odegaard",
+        "martin degaard"
+      ]
+    },
+    {
+      "display": "William Saliba",
+      "detail": "5 seasons · 1,617 days",
+      "accept": [
+        "william saliba",
+        "saliba"
+      ]
+    },
+    {
+      "display": "Kai Havertz",
+      "detail": "4 seasons · 1,255 days",
+      "accept": [
+        "kai havertz",
+        "havertz"
+      ]
+    },
+    {
+      "display": "Jurriën Timber",
+      "detail": "4 seasons · 1,239 days",
+      "accept": [
+        "jurrien timber",
+        "timber"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "4 seasons · 1,238 days",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "David Raya",
+      "detail": "4 seasons · 1,207 days",
+      "accept": [
+        "david raya",
+        "raya"
+      ]
+    },
+    {
+      "display": "Myles Lewis-Skelly",
+      "detail": "4 seasons · 1,101 days",
+      "accept": [
+        "myles lewis skelly",
+        "myles lewis-skelly",
+        "lewis skelly",
+        "lewis-skelly"
+      ]
+    }
+  ],
+  "editorial": {
+    "asOf": "2026-12-04",
+    "tenureStartDates": [
+      {
+        "player": "Bukayo Saka",
+        "start": "2018-11-29",
+        "seasons": 9,
+        "days": 2927
+      },
+      {
+        "player": "Gabriel Magalhães",
+        "start": "2020-09-01",
+        "seasons": 7,
+        "days": 2285
+      },
+      {
+        "player": "Ben White",
+        "start": "2021-07-30",
+        "seasons": 6,
+        "days": 1953
+      },
+      {
+        "player": "Martin Ødegaard",
+        "start": "2021-08-20",
+        "seasons": 6,
+        "days": 1932
+      },
+      {
+        "player": "William Saliba",
+        "start": "2022-07-01",
+        "seasons": 5,
+        "days": 1617
+      },
+      {
+        "player": "Kai Havertz",
+        "start": "2023-06-28",
+        "seasons": 4,
+        "days": 1255
+      },
+      {
+        "player": "Jurriën Timber",
+        "start": "2023-07-14",
+        "seasons": 4,
+        "days": 1239
+      },
+      {
+        "player": "Declan Rice",
+        "start": "2023-07-15",
+        "seasons": 4,
+        "days": 1238
+      },
+      {
+        "player": "David Raya",
+        "start": "2023-08-15",
+        "seasons": 4,
+        "days": 1207
+      },
+      {
+        "player": "Myles Lewis-Skelly",
+        "start": "2023-11-29",
+        "seasons": 4,
+        "days": 1101
+      }
+    ],
+    "verified": "As supplied by Nathan; arithmetic (days to 4 Dec 2026, season counts, order) re-computed by Claude; eligibility and dates not independently checked",
+    "sources": [
+      "Official Premier League 2026/27 squad registrations",
+      "Premier League historical appearance records",
+      "Official club transfer announcements",
+      "Transfermarkt transfer histories"
+    ]
+  }
+}
