@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-08",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players with the most Premier League goals for Everton",
+  "note": "Premier League only · through the end of 2025/26 · ties broken by fewer PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Romelu Lukaku",
+      "detail": "68 goals",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Duncan Ferguson",
+      "detail": "60 goals",
+      "accept": [
+        "duncan ferguson",
+        "ferguson"
+      ]
+    },
+    {
+      "display": "Dominic Calvert-Lewin",
+      "detail": "57 goals",
+      "accept": [
+        "dominic calvert lewin",
+        "dominic calvert-lewin",
+        "calvert lewin",
+        "calvert-lewin",
+        "dcl"
+      ]
+    },
+    {
+      "display": "Tim Cahill",
+      "detail": "56 goals",
+      "accept": [
+        "tim cahill",
+        "timothy cahill",
+        "cahill"
+      ]
+    },
+    {
+      "display": "Kevin Campbell",
+      "detail": "45 goals",
+      "accept": [
+        "kevin campbell",
+        "campbell"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "44 goals",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "43 goals",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
+      "display": "David Unsworth",
+      "detail": "33 goals",
+      "accept": [
+        "david unsworth",
+        "unsworth"
+      ]
+    },
+    {
+      "display": "Paul Rideout",
+      "detail": "29 goals",
+      "accept": [
+        "paul rideout",
+        "rideout"
+      ]
+    },
+    {
+      "display": "Kevin Mirallas",
+      "detail": "29 goals",
+      "accept": [
+        "kevin mirallas",
+        "mirallas"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Not supplied"
+  }
+}

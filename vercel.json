@@ -35,6 +35,9 @@
     { "source": "/manchester-city-football-quiz",   "destination": "/manchester-city",   "permanent": true },
     { "source": "/manchester-united-football-quiz", "destination": "/manchester-united", "permanent": true },
     { "source": "/tottenham-football-quiz",         "destination": "/tottenham",         "permanent": true },
+    { "source": "/newcastle-football-quiz",         "destination": "/newcastle",         "permanent": true },
+    { "source": "/newcastle-united-football-quiz",  "destination": "/newcastle",         "permanent": true },
+    { "source": "/newcastle-united",                "destination": "/newcastle",         "permanent": true },
     { "source": "/football-top-10-quiz",            "destination": "/",                  "permanent": true },
     { "source": "/:blogsrc((?:b|%62)(?:l|%6[cC])(?:o|%6[fF])(?:g|%67)(?:-|%2[dD])(?:s|%73)(?:r|%72)(?:c|%63)(?:(?:/|%2[fF]).*)?)", "destination": "/blog", "statusCode": 307 },
     { "source": "/:puzzles((?:p|%70)(?:u|%75)(?:z|%7[aA])(?:z|%7[aA])(?:l|%6[cC])(?:e|%65)(?:s|%73)(?:(?:/|%2[fF]).*)?)", "destination": "/", "statusCode": 307 }
@@ -67,12 +70,20 @@
     { "source": "/manchester-city",         "destination": "/api/club-page?club=manchester-city" },
     { "source": "/manchester-united",       "destination": "/api/club-page?club=manchester-united" },
     { "source": "/tottenham",               "destination": "/api/club-page?club=tottenham" },
+    { "source": "/newcastle",        "destination": "/api/club-page?club=newcastle" },
+    { "source": "/west-ham",          "destination": "/api/club-page?club=west-ham" },
+    { "source": "/everton",           "destination": "/api/club-page?club=everton" },
+    { "source": "/aston-villa",       "destination": "/api/club-page?club=aston-villa" },
 
     { "source": "/arsenal/:date",           "destination": "/api/puzzle-page?club=arsenal&date=:date" },
     { "source": "/chelsea/:date",           "destination": "/api/puzzle-page?club=chelsea&date=:date" },
     { "source": "/liverpool/:date",         "destination": "/api/puzzle-page?club=liverpool&date=:date" },
     { "source": "/manchester-city/:date",   "destination": "/api/puzzle-page?club=manchester-city&date=:date" },
     { "source": "/manchester-united/:date", "destination": "/api/puzzle-page?club=manchester-united&date=:date" },
-    { "source": "/tottenham/:date",         "destination": "/api/puzzle-page?club=tottenham&date=:date" }
+    { "source": "/tottenham/:date",         "destination": "/api/puzzle-page?club=tottenham&date=:date" },
+    { "source": "/newcastle/:date",  "destination": "/api/puzzle-page?club=newcastle&date=:date" },
+    { "source": "/west-ham/:date",  "destination": "/api/puzzle-page?club=west-ham&date=:date" },
+    { "source": "/everton/:date",   "destination": "/api/puzzle-page?club=everton&date=:date" },
+    { "source": "/aston-villa/:date","destination": "/api/puzzle-page?club=aston-villa&date=:date" }
   ]
 }

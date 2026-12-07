@@ -1,0 +1,94 @@
+{
+  "date": "2026-07-20",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 outfield starters in the 1995 FA Cup final",
+  "note": "vs Manchester United · goalkeeper excluded · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Matt Jackson",
+      "detail": "",
+      "accept": [
+        "matt jackson",
+        "matthew jackson",
+        "jackson"
+      ]
+    },
+    {
+      "display": "Andy Hinchcliffe",
+      "detail": "",
+      "accept": [
+        "andy hinchcliffe",
+        "andrew hinchcliffe",
+        "hinchcliffe"
+      ]
+    },
+    {
+      "display": "Dave Watson",
+      "detail": "",
+      "accept": [
+        "dave watson",
+        "david watson",
+        "watson"
+      ]
+    },
+    {
+      "display": "Gary Ablett",
+      "detail": "",
+      "accept": [
+        "gary ablett",
+        "ablett"
+      ]
+    },
+    {
+      "display": "Graham Stuart",
+      "detail": "",
+      "accept": [
+        "graham stuart",
+        "stuart"
+      ]
+    },
+    {
+      "display": "Barry Horne",
+      "detail": "",
+      "accept": [
+        "barry horne",
+        "horne"
+      ]
+    },
+    {
+      "display": "Paul Rideout",
+      "detail": "",
+      "accept": [
+        "paul rideout",
+        "rideout"
+      ]
+    },
+    {
+      "display": "Anders Limpar",
+      "detail": "",
+      "accept": [
+        "anders limpar",
+        "limpar"
+      ]
+    },
+    {
+      "display": "Joe Parkinson",
+      "detail": "",
+      "accept": [
+        "joe parkinson",
+        "parkinson"
+      ]
+    },
+    {
+      "display": "David Unsworth",
+      "detail": "",
+      "accept": [
+        "david unsworth",
+        "unsworth"
+      ]
+    }
+  ]
+}

@@ -263,6 +263,10 @@ header h1 a:hover { opacity: 0.85; }
 .clubbtn[data-club="manchester-city"]   { background: linear-gradient(135deg, #0f2733 0%, var(--card) 65%); border-color: #2d5f73; }
 .clubbtn[data-club="manchester-united"] { background: linear-gradient(135deg, #330d0a 0%, var(--card) 65%); border-color: #6b2318; }
 .clubbtn[data-club="tottenham"]         { background: linear-gradient(135deg, #2b2f38 0%, var(--card) 65%); border-color: #a9b1c0; }
+.clubbtn[data-club="west-ham"]          { background: linear-gradient(135deg, #2a1119 0%, var(--card) 65%); border-color: #6b2a3f; }
+.clubbtn[data-club="everton"]           { background: linear-gradient(135deg, #0a1a40 0%, var(--card) 65%); border-color: #1f3f8f; }
+.clubbtn[data-club="aston-villa"]       { background: linear-gradient(135deg, #2a0f1e 0%, var(--card) 65%); border-color: #6c3a8a; }
+.clubbtn[data-club="newcastle"]        { background: repeating-linear-gradient(90deg, rgba(255,255,255,0.13) 0 9px, rgba(0,0,0,0.30) 9px 18px), var(--card); border-color: #d9dce3; }
 
 /* ---- loading / error states -------------------------------- */
 
@@ -325,6 +329,14 @@ body[data-club="manchester-united"] .question { background: linear-gradient(135d
 body[data-club="manchester-united"] .question .club { color: #ff9289; }
 body[data-club="tottenham"]         .question { background: linear-gradient(135deg, #2b2f38 0%, var(--card) 70%); }
 body[data-club="tottenham"]         .question .club { color: #f2f4f8; }
+body[data-club="west-ham"]          .question { background: linear-gradient(135deg, #2a1119 0%, var(--card) 70%); }
+body[data-club="west-ham"]          .question .club { color: #d98aa3; }
+body[data-club="everton"]           .question { background: linear-gradient(135deg, #0a1a40 0%, var(--card) 70%); }
+body[data-club="everton"]           .question .club { color: #6f9cf5; }
+body[data-club="aston-villa"]       .question { background: linear-gradient(135deg, #2a0f1e 0%, var(--card) 70%); }
+body[data-club="aston-villa"]       .question .club { color: #95BFE5; }
+body[data-club="newcastle"]         .question { background: repeating-linear-gradient(90deg, rgba(255,255,255,0.08) 0 14px, rgba(0,0,0,0.28) 14px 28px), var(--card); }
+body[data-club="newcastle"]         .question .club { color: #ffffff; }
 
 .question .note {
   display: block;

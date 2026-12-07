@@ -14,7 +14,7 @@
 import { access } from "fs/promises";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
-import { VALID_CLUBS, londonToday, puzzleNumber, loadPuzzle, loadTodayPuzzle, isDateServable } from "../lib/puzzle-meta.js";
+import { VALID_CLUBS, CLUB_START, londonToday, puzzleNumber, loadPuzzle, loadTodayPuzzle, isDateServable } from "../lib/puzzle-meta.js";
 
 // __dirname doesn't exist in ES modules, so we derive it from import.meta.url.
 // This gives us the absolute path to the api/ folder, and we go up one level
@@ -35,7 +35,7 @@ function londonDateOffset(n) {
  */
 async function warnIfMissing(dateStr) {
   const missing = [];
-  await Promise.all([...VALID_CLUBS].map(async club => {
+  await Promise.all([...VALID_CLUBS].filter(club => !CLUB_START[club] || dateStr >= CLUB_START[club]).map(async club => {
     const p = join(ROOT, "puzzles", dateStr, `${club}.json`);
     try { await access(p); } catch { missing.push(club); }
   }));

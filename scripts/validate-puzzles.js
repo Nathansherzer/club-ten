@@ -56,7 +56,7 @@ import { readdir, readFile } from "fs/promises";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 import { matchGuess, norm, editDist } from "../lib/match.js";
-import { VALID_CLUBS } from "../lib/puzzle-meta.js";
+import { ALL_CLUBS, CLUB_START, BACKUP_DATE } from "../lib/puzzle-meta.js";
 
 // Mirror of getSuggestions() in js/utils.js — kept separate for the same
 // reason lib/match.js mirrors norm()/matchGuess() rather than importing
@@ -127,10 +127,13 @@ async function checkDayCompleteness() {
         .filter(f => f.endsWith(".json"))
         .map(f => f.slice(0, -".json".length))
     );
-    const missing = [...VALID_CLUBS].filter(c => !present.has(c));
-    const unexpected = [...present].filter(c => !VALID_CLUBS.has(c));
+    // A club added after launch only needs files from its start date onward,
+    // plus on BACKUP_DATE (every club needs its fallback puzzle).
+    const required = [...ALL_CLUBS].filter(c => !CLUB_START[c] || date >= CLUB_START[c] || date === BACKUP_DATE);
+    const missing = required.filter(c => !present.has(c));
+    const unexpected = [...present].filter(c => !ALL_CLUBS.has(c));
     if (missing.length) {
-      errors.push(`puzzles/${date}: missing ${missing.length} of ${VALID_CLUBS.size} clubs (${missing.join(", ")}) — they would fall back to the backup puzzle`);
+      errors.push(`puzzles/${date}: missing ${missing.length} of ${required.length} clubs (${missing.join(", ")}) — they would fall back to the backup puzzle`);
     }
     if (unexpected.length) {
       errors.push(`puzzles/${date}: unexpected file(s) not matching a club slug: ${unexpected.join(", ")}`);

@@ -29,9 +29,13 @@ import { fileURLToPath } from "url";
 const ROOT     = join(dirname(fileURLToPath(import.meta.url)), "..");
 const BASE_URL = process.env.BASE_URL || "https://topclubten.com";
 
+// Test every club the code knows about, including ones not yet launched.
+process.env.CLUB_TEST_ALL = "1";
+
 const VALID_CLUBS = [
   "arsenal", "chelsea", "liverpool",
-  "manchester-city", "manchester-united", "tottenham"
+  "manchester-city", "manchester-united", "tottenham",
+  "newcastle", "west-ham", "everton", "aston-villa"
 ];
 
 const CLUB_NAMES = {
@@ -40,7 +44,11 @@ const CLUB_NAMES = {
   "liverpool":         "Liverpool",
   "manchester-city":   "Man City",
   "manchester-united": "Man United",
-  "tottenham":         "Spurs"
+  "tottenham":         "Spurs",
+  "newcastle":         "Newcastle",
+  "west-ham":          "West Ham",
+  "everton":           "Everton",
+  "aston-villa":       "Aston Villa"
 };
 
 // SEO experiment (2026-11-11 to 2026-11-25): these four clubs have a stable

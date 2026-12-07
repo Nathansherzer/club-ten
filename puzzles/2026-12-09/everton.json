@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-09",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players with the most Premier League appearances for Everton",
+  "note": "Premier League only · through the end of 2025/26 · ties broken by most PL minutes played",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Séamus Coleman",
+      "detail": "374 appearances",
+      "accept": [
+        "seamus coleman",
+        "coleman"
+      ]
+    },
+    {
+      "display": "Tim Howard",
+      "detail": "354 appearances",
+      "accept": [
+        "tim howard",
+        "howard"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "352 appearances",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "Leighton Baines",
+      "detail": "348 appearances",
+      "accept": [
+        "leighton baines",
+        "baines"
+      ]
+    },
+    {
+      "display": "Jordan Pickford",
+      "detail": "331 appearances",
+      "accept": [
+        "jordan pickford",
+        "pickford"
+      ]
+    },
+    {
+      "display": "Phil Jagielka",
+      "detail": "322 appearances",
+      "accept": [
+        "phil jagielka",
+        "jagielka"
+      ]
+    },
+    {
+      "display": "David Unsworth",
+      "detail": "302 appearances",
+      "accept": [
+        "david unsworth",
+        "unsworth"
+      ]
+    },
+    {
+      "display": "Tony Hibbert",
+      "detail": "265 appearances",
+      "accept": [
+        "tony hibbert",
+        "hibbert"
+      ]
+    },
+    {
+      "display": "Phil Neville",
+      "detail": "242 appearances",
+      "accept": [
+        "phil neville",
+        "philip neville"
+      ]
+    },
+    {
+      "display": "Duncan Ferguson",
+      "detail": "239 appearances",
+      "accept": [
+        "duncan ferguson",
+        "ferguson"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Not supplied"
+  }
+}

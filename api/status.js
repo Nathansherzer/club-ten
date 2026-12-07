@@ -10,17 +10,10 @@
 import { access } from "fs/promises";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
+import { VALID_CLUBS } from "../lib/puzzle-meta.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
-const CLUBS = [
-  "arsenal",
-  "chelsea",
-  "liverpool",
-  "manchester-city",
-  "manchester-united",
-  "tottenham"
-];
 
 function londonDateOffset(n) {
   const d = new Date();
@@ -30,7 +23,7 @@ function londonDateOffset(n) {
 
 async function checkDate(dateStr) {
   const results = await Promise.all(
-    CLUBS.map(async club => {
+    [...VALID_CLUBS].map(async club => {
       const p = join(ROOT, "puzzles", dateStr, `${club}.json`);
       try { await access(p); return { club, ok: true }; }
       catch { return { club, ok: false }; }

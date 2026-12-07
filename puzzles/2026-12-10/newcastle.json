@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-10",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players with the most Premier League assists for Newcastle United",
+  "note": "Premier League only · through the end of 2025/26 · ties broken by most PL appearances · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Nolberto Solano",
+      "detail": "54 assists",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "36 assists",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Rob Lee",
+      "detail": "31 assists",
+      "accept": [
+        "rob lee",
+        "robert lee"
+      ]
+    },
+    {
+      "display": "Jacob Murphy",
+      "detail": "30 assists",
+      "accept": [
+        "jacob murphy",
+        "jake murphy",
+        "murphy"
+      ]
+    },
+    {
+      "display": "Laurent Robert",
+      "detail": "29 assists",
+      "accept": [
+        "laurent robert"
+      ]
+    },
+    {
+      "display": "Kieron Dyer",
+      "detail": "26 assists",
+      "accept": [
+        "kieron dyer",
+        "dyer"
+      ]
+    },
+    {
+      "display": "Peter Beardsley",
+      "detail": "26 assists",
+      "accept": [
+        "peter beardsley",
+        "beardsley"
+      ]
+    },
+    {
+      "display": "Bruno Guimarães",
+      "detail": "25 assists",
+      "accept": [
+        "bruno guimaraes",
+        "guimaraes",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Kieran Trippier",
+      "detail": "21 assists",
+      "accept": [
+        "kieran trippier",
+        "trippier"
+      ]
+    },
+    {
+      "display": "Shola Ameobi",
+      "detail": "20 assists",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "StatMuse",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Not supplied"
+  }
+}

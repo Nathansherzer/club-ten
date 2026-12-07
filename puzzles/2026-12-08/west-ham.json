@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-08",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players with the most Premier League goals for West Ham United",
+  "note": "Premier League only · through the end of 2025/26 · ties broken by fewer PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Michail Antonio",
+      "detail": "68 goals",
+      "accept": [
+        "michail antonio",
+        "antonio"
+      ]
+    },
+    {
+      "display": "Jarrod Bowen",
+      "detail": "65 goals",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Paolo Di Canio",
+      "detail": "47 goals",
+      "accept": [
+        "paolo di canio",
+        "di canio",
+        "dicanio"
+      ]
+    },
+    {
+      "display": "Mark Noble",
+      "detail": "47 goals",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    },
+    {
+      "display": "Carlton Cole",
+      "detail": "41 goals",
+      "accept": [
+        "carlton cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "41 goals",
+      "accept": [
+        "tomas soucek",
+        "soucek"
+      ]
+    },
+    {
+      "display": "Trevor Sinclair",
+      "detail": "37 goals",
+      "accept": [
+        "trevor sinclair",
+        "sinclair"
+      ]
+    },
+    {
+      "display": "Andy Carroll",
+      "detail": "33 goals",
+      "accept": [
+        "andy carroll",
+        "andrew carroll",
+        "carroll"
+      ]
+    },
+    {
+      "display": "Frédéric Kanouté",
+      "detail": "29 goals",
+      "accept": [
+        "frederic kanoute",
+        "kanoute",
+        "freddie kanoute"
+      ]
+    },
+    {
+      "display": "Manuel Lanzini",
+      "detail": "27 goals",
+      "accept": [
+        "manuel lanzini",
+        "lanzini"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Not supplied"
+  }
+}

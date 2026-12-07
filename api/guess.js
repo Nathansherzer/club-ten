@@ -15,18 +15,9 @@ import { readFile } from "fs/promises";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 import { matchGuess } from "../lib/match.js";
-import { isDateServable } from "../lib/puzzle-meta.js";
+import { isDateServable, VALID_CLUBS } from "../lib/puzzle-meta.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-
-const VALID_CLUBS = new Set([
-  "arsenal",
-  "chelsea",
-  "liverpool",
-  "manchester-city",
-  "manchester-united",
-  "tottenham"
-]);
 
 function londonToday() {
   return new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/London" });

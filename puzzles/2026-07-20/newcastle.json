@@ -1,0 +1,96 @@
+{
+  "date": "2026-07-20",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 outfield starters in the 2025 League Cup final",
+  "note": "vs Liverpool · goalkeeper excluded · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Kieran Trippier",
+      "detail": "",
+      "accept": [
+        "kieran trippier",
+        "trippier"
+      ]
+    },
+    {
+      "display": "Fabian Schär",
+      "detail": "",
+      "accept": [
+        "fabian schar",
+        "schar",
+        "fabian schaer"
+      ]
+    },
+    {
+      "display": "Dan Burn",
+      "detail": "",
+      "accept": [
+        "dan burn",
+        "daniel burn",
+        "burn"
+      ]
+    },
+    {
+      "display": "Tino Livramento",
+      "detail": "",
+      "accept": [
+        "tino livramento",
+        "valentino livramento",
+        "livramento"
+      ]
+    },
+    {
+      "display": "Bruno Guimarães",
+      "detail": "",
+      "accept": [
+        "bruno guimaraes",
+        "guimaraes",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Sandro Tonali",
+      "detail": "",
+      "accept": [
+        "sandro tonali",
+        "tonali"
+      ]
+    },
+    {
+      "display": "Joelinton",
+      "detail": "",
+      "accept": [
+        "joelinton"
+      ]
+    },
+    {
+      "display": "Jacob Murphy",
+      "detail": "",
+      "accept": [
+        "jacob murphy",
+        "jake murphy",
+        "murphy"
+      ]
+    },
+    {
+      "display": "Alexander Isak",
+      "detail": "",
+      "accept": [
+        "alexander isak",
+        "alex isak",
+        "isak"
+      ]
+    },
+    {
+      "display": "Harvey Barnes",
+      "detail": "",
+      "accept": [
+        "harvey barnes",
+        "barnes"
+      ]
+    }
+  ]
+}

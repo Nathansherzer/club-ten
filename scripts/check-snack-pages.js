@@ -15,7 +15,9 @@ import { fileURLToPath, pathToFileURL } from "url";
 import { SNACK_HEAD_BLOCK, NEW_COOKIE_LINK, OLD_COOKIE_LINK, SNACK_HTML_TAG, blockFor, renderSnackPage, snackPageProblems } from "../lib/snack-page.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const CLUBS = ["arsenal", "chelsea", "liverpool", "manchester-city", "manchester-united", "tottenham"];
+// Test every club the code knows about, including ones not yet launched.
+process.env.CLUB_TEST_ALL = "1";
+const CLUBS = ["arsenal", "chelsea", "liverpool", "manchester-city", "manchester-united", "tottenham", "newcastle", "west-ham", "everton", "aston-villa"];
 
 async function render(mod, query) {
   const h = (await import(pathToFileURL(join(ROOT, mod)).href)).default;
@@ -88,7 +90,7 @@ const jobs = [["home", "api/home-page.js", {}], ["archive", "api/archive-page.js
 for (const c of CLUBS) jobs.push([`club ${c}`, "api/club-page.js", { club: c }]);
 const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/London" });
 const dates = [...new Set(readdirSync(join(ROOT, "puzzles")).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= today))].sort().slice(-3);
-for (const c of CLUBS) for (const d of dates) jobs.push([`dated ${c} ${d}`, "api/puzzle-page.js", { club: c, date: d }]);
+for (const c of CLUBS) for (const d of dates) if (existsSync(join(ROOT, "puzzles", d, `${c}.json`))) jobs.push([`dated ${c} ${d}`, "api/puzzle-page.js", { club: c, date: d }]);
 const { POSTS } = await import(pathToFileURL(join(ROOT, "api/blog-post.js")).href);
 for (const s of Object.keys(POSTS)) if (POSTS[s] <= today) jobs.push([`blog ${s}`, "api/blog-post.js", { slug: s }]);
 

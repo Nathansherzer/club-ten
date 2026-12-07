@@ -9,14 +9,11 @@
    ========================================================== */
 
 import { POSTS } from "./blog-post.js";
+import { VALID_CLUBS } from "../lib/puzzle-meta.js";
 
 const BASE = "https://topclubten.com";
 const KEY  = "7c8455c5adef4f6c9397663a2eb6aa29";
 
-const CLUBS = [
-  "arsenal", "chelsea", "liverpool",
-  "manchester-city", "manchester-united", "tottenham"
-];
 
 function londonToday() {
   return new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/London" });
@@ -32,8 +29,8 @@ export default async function handler(req, res) {
 
   const urlList = [
     `${BASE}/`,
-    ...CLUBS.map(c => `${BASE}/${c}`),
-    ...CLUBS.map(c => `${BASE}/${c}/${today}`),
+    ...[...VALID_CLUBS].map(c => `${BASE}/${c}`),
+    ...[...VALID_CLUBS].map(c => `${BASE}/${c}/${today}`),
   ];
 
   const todaysSlug = Object.entries(POSTS).find(([, date]) => date === today)?.[0];

@@ -1,0 +1,91 @@
+{
+  "date": "2026-07-20",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 outfield starters in the 2023 Europa Conference League final",
+  "note": "vs Fiorentina · goalkeeper excluded · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Vladimír Coufal",
+      "detail": "",
+      "accept": [
+        "vladimir coufal",
+        "coufal"
+      ]
+    },
+    {
+      "display": "Kurt Zouma",
+      "detail": "",
+      "accept": [
+        "kurt zouma",
+        "zouma"
+      ]
+    },
+    {
+      "display": "Nayef Aguerd",
+      "detail": "",
+      "accept": [
+        "nayef aguerd",
+        "aguerd"
+      ]
+    },
+    {
+      "display": "Emerson Palmieri",
+      "detail": "",
+      "accept": [
+        "emerson palmieri",
+        "emerson"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "",
+      "accept": [
+        "tomas soucek",
+        "soucek"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Lucas Paquetá",
+      "detail": "",
+      "accept": [
+        "lucas paqueta",
+        "paqueta"
+      ]
+    },
+    {
+      "display": "Jarrod Bowen",
+      "detail": "",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Saïd Benrahma",
+      "detail": "",
+      "accept": [
+        "said benrahma",
+        "benrahma"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "",
+      "accept": [
+        "michail antonio",
+        "antonio"
+      ]
+    }
+  ]
+}

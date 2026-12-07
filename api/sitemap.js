@@ -13,6 +13,7 @@
    ========================================================== */
 
 import { POSTS, UPDATED } from "./blog-post.js";
+import { VALID_CLUBS } from "../lib/puzzle-meta.js";
 
 const BASE = "https://topclubten.com";
 
@@ -20,12 +21,6 @@ const BASE = "https://topclubten.com";
 // "today" rather than a fixed date.
 const DAILY = [
   { loc: "/",                              priority: "1.0" },
-  { loc: "/arsenal",                       priority: "0.9" },
-  { loc: "/chelsea",                       priority: "0.9" },
-  { loc: "/liverpool",                     priority: "0.9" },
-  { loc: "/manchester-city",               priority: "0.9" },
-  { loc: "/manchester-united",             priority: "0.9" },
-  { loc: "/tottenham",                     priority: "0.9" },
   { loc: "/archive",                       priority: "0.6" },
 ];
 
@@ -57,7 +52,9 @@ function urlTag({ loc, changefreq, priority, lastmod }) {
 export default async function handler(req, res) {
   const today = londonToday();
 
-  const dailyUrls = DAILY.map(p => urlTag({ ...p, changefreq: "daily", lastmod: today }));
+  // Club pages come from the live club list, so a new club enters the sitemap on its start date.
+  const clubEntries = [...VALID_CLUBS].map(c => ({ loc: `/${c}`, priority: "0.9" }));
+  const dailyUrls = [DAILY[0], ...clubEntries, ...DAILY.slice(1)].map(p => urlTag({ ...p, changefreq: "daily", lastmod: today }));
   const staticUrls = STATIC.map(p => urlTag(p));
 
   const blogUrls = Object.entries(POSTS)

@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-08",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players with the most Premier League goals for Newcastle United",
+  "note": "Premier League only · through the end of 2025/26 · ties broken by fewer PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alan Shearer",
+      "detail": "148 goals",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Alexander Isak",
+      "detail": "54 goals",
+      "accept": [
+        "alexander isak",
+        "alex isak",
+        "isak"
+      ]
+    },
+    {
+      "display": "Callum Wilson",
+      "detail": "47 goals",
+      "accept": [
+        "callum wilson",
+        "wilson"
+      ]
+    },
+    {
+      "display": "Peter Beardsley",
+      "detail": "46 goals",
+      "accept": [
+        "peter beardsley",
+        "beardsley"
+      ]
+    },
+    {
+      "display": "Andy Cole",
+      "detail": "43 goals",
+      "accept": [
+        "andy cole",
+        "andrew cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Shola Ameobi",
+      "detail": "43 goals",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "41 goals",
+      "accept": [
+        "les ferdinand",
+        "leslie ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Papiss Cissé",
+      "detail": "37 goals",
+      "accept": [
+        "papiss cisse",
+        "cisse"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "37 goals",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Rob Lee",
+      "detail": "34 goals",
+      "accept": [
+        "rob lee",
+        "robert lee"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Not supplied"
+  }
+}

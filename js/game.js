@@ -16,7 +16,11 @@ const CLUB_NAMES = {
   "liverpool":         "Liverpool",
   "manchester-city":   "Man City",
   "manchester-united": "Man United",
-  "tottenham":         "Spurs"
+  "tottenham":         "Spurs",
+  "newcastle":         "Newcastle",
+  "west-ham":          "West Ham",
+  "everton":           "Everton",
+  "aston-villa":       "Aston Villa"
 };
 
 /* ----------------------------------------------------------
@@ -737,7 +741,11 @@ const RIVALS = {
   'liverpool':         { club: 'manchester-united',   label: 'Man United' },
   'manchester-city':   { club: 'manchester-united',   label: 'Man United' },
   'manchester-united': { club: 'liverpool',           label: 'Liverpool' },
-  'tottenham':         { club: 'arsenal',             label: 'Arsenal' }
+  'tottenham':         { club: 'arsenal',             label: 'Arsenal' },
+  'newcastle':         { club: 'liverpool',           label: 'Liverpool' },
+  'west-ham':          { club: 'tottenham',           label: 'Spurs' },
+  'everton':           { club: 'liverpool',           label: 'Liverpool' },
+  'aston-villa':       { club: 'manchester-united',   label: 'Man United' }
 };
 
 const CLUB_COLOURS = {
@@ -746,7 +754,11 @@ const CLUB_COLOURS = {
   'liverpool':         '#C8102E',
   'manchester-city':   '#6CABDD',
   'manchester-united': '#DA291C',
-  'tottenham':         '#FFFFFF'
+  'tottenham':         '#FFFFFF',
+  'newcastle':         '#FFFFFF',
+  'west-ham':          '#7A263A',
+  'everton':           '#003399',
+  'aston-villa':       '#95BFE5'
 };
 
 // Short confetti burst for a 10/10, any lives remaining. Plain canvas,

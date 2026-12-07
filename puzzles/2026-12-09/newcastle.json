@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-09",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players with the most Premier League appearances for Newcastle United",
+  "note": "Premier League only · through the end of 2025/26 · ties broken by most PL minutes played",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Shay Given",
+      "detail": "354 appearances",
+      "accept": [
+        "shay given",
+        "seamus given",
+        "given"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "303 appearances",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Shola Ameobi",
+      "detail": "294 appearances",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    },
+    {
+      "display": "Rob Lee",
+      "detail": "267 appearances",
+      "accept": [
+        "rob lee",
+        "robert lee"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "230 appearances",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Jacob Murphy",
+      "detail": "218 appearances",
+      "accept": [
+        "jacob murphy",
+        "jake murphy",
+        "murphy"
+      ]
+    },
+    {
+      "display": "Gary Speed",
+      "detail": "213 appearances",
+      "accept": [
+        "gary speed",
+        "speed"
+      ]
+    },
+    {
+      "display": "Joelinton",
+      "detail": "212 appearances",
+      "accept": [
+        "joelinton"
+      ]
+    },
+    {
+      "display": "Fabricio Coloccini",
+      "detail": "211 appearances",
+      "accept": [
+        "fabricio coloccini",
+        "coloccini"
+      ]
+    },
+    {
+      "display": "Fabian Schär",
+      "detail": "211 appearances",
+      "accept": [
+        "fabian schar",
+        "schar",
+        "fabian schaer"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Not supplied"
+  }
+}

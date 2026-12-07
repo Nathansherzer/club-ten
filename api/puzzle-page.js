@@ -60,7 +60,8 @@ export default async function handler(req, res) {
       ${nextDate ? `<a href="/${club}/${nextDate}" class="puzzle-nav-btn">Next ›</a>` : ""}
     </div>` : "";
 
-  const otherClubs = [...VALID_CLUBS].filter(c => c !== club);
+  // Only clubs that actually have a puzzle on this date (a club added later has none before its start).
+  const otherClubs = (await Promise.all([...VALID_CLUBS].filter(c => c !== club).map(async c => (await loadPuzzle(ROOT, c, date)) ? c : null))).filter(Boolean);
   const otherHtml = `
     <div style="margin-top:28px">
       <p style="font-size:0.8rem;color:var(--muted);margin-bottom:8px">Same puzzle, different club:</p>

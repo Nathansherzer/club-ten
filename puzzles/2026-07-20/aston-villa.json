@@ -1,0 +1,95 @@
+{
+  "date": "2026-07-20",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 outfield starters in the 1982 European Cup final",
+  "note": "vs Bayern Munich · goalkeeper excluded · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Kenny Swain",
+      "detail": "",
+      "accept": [
+        "kenny swain",
+        "kenneth swain",
+        "swain"
+      ]
+    },
+    {
+      "display": "Ken McNaught",
+      "detail": "",
+      "accept": [
+        "ken mcnaught",
+        "kenneth mcnaught",
+        "mcnaught"
+      ]
+    },
+    {
+      "display": "Allan Evans",
+      "detail": "",
+      "accept": [
+        "allan evans",
+        "evans"
+      ]
+    },
+    {
+      "display": "Gary Williams",
+      "detail": "",
+      "accept": [
+        "gary williams",
+        "williams"
+      ]
+    },
+    {
+      "display": "Dennis Mortimer",
+      "detail": "",
+      "accept": [
+        "dennis mortimer",
+        "mortimer"
+      ]
+    },
+    {
+      "display": "Gordon Cowans",
+      "detail": "",
+      "accept": [
+        "gordon cowans",
+        "cowans"
+      ]
+    },
+    {
+      "display": "Des Bremner",
+      "detail": "",
+      "accept": [
+        "des bremner",
+        "desmond bremner",
+        "bremner"
+      ]
+    },
+    {
+      "display": "Gary Shaw",
+      "detail": "",
+      "accept": [
+        "gary shaw",
+        "shaw"
+      ]
+    },
+    {
+      "display": "Peter Withe",
+      "detail": "",
+      "accept": [
+        "peter withe",
+        "withe"
+      ]
+    },
+    {
+      "display": "Tony Morley",
+      "detail": "",
+      "accept": [
+        "tony morley",
+        "anthony morley",
+        "morley"
+      ]
+    }
+  ]
+}

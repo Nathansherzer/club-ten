@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-09",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players with the most Premier League appearances for West Ham United",
+  "note": "Premier League only · through the end of 2025/26 · ties broken by most PL minutes played",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mark Noble",
+      "detail": "414 appearances",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    },
+    {
+      "display": "Aaron Cresswell",
+      "detail": "312 appearances",
+      "accept": [
+        "aaron cresswell",
+        "cresswell"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "268 appearances",
+      "accept": [
+        "michail antonio",
+        "antonio"
+      ]
+    },
+    {
+      "display": "Jarrod Bowen",
+      "detail": "231 appearances",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "229 appearances",
+      "accept": [
+        "tomas soucek",
+        "soucek"
+      ]
+    },
+    {
+      "display": "Carlton Cole",
+      "detail": "216 appearances",
+      "accept": [
+        "carlton cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "204 appearances",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Steve Potts",
+      "detail": "204 appearances",
+      "accept": [
+        "steve potts",
+        "potts"
+      ]
+    },
+    {
+      "display": "Angelo Ogbonna",
+      "detail": "201 appearances",
+      "accept": [
+        "angelo ogbonna",
+        "ogbonna"
+      ]
+    },
+    {
+      "display": "Łukasz Fabiański",
+      "detail": "195 appearances",
+      "accept": [
+        "lukasz fabianski",
+        "fabianski"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Not supplied"
+  }
+}

@@ -163,3 +163,28 @@ Before publishing any puzzle, cross-check every answer against:
 
 If a player reports an error, the `contact.html` page asks them to include
 the puzzle date and their source.
+
+## Clubs added after launch (Newcastle, West Ham, Everton, Aston Villa)
+
+Four clubs were added after the original six. Each one is built ahead of time
+and stays invisible until its launch date, so the branch can be merged at any
+time without exposing an unfinished club.
+
+- **Launch date:** `CLUB_START` in `lib/puzzle-meta.js`. Before that date the
+  club's pages, APIs, home-page row, archive section and sitemap entry do not
+  exist (`VALID_CLUBS` is evaluated per request, London time). On the date it
+  appears at London midnight with no redeploy.
+- **Puzzle files:** from its start date a club needs a file in every date
+  folder, exactly like the original six (the validator enforces this). Before
+  the start date no files are required. Every club needs a file in
+  `puzzles/2026-07-20/`, the fallback folder.
+- **Launch-day steps:**
+  1. Put the real date in `CLUB_START` and make sure the puzzle files exist.
+  2. Add the club to the static pages (picker, "choose another club" links,
+     archive filter): `node scripts/add-club-links.mjs <slug> "<Label>" <Letter> <#colour> <#light>`.
+  3. Update the "six clubs" wording (home page FAQ data, `llms.txt`).
+  4. Run `node scripts/validate-puzzles.js` and `node scripts/check-snack-pages.js`.
+- **Previewing an unreleased club locally:** run the server with
+  `CLUB_TEST_ALL=1`. Never set this variable on Vercel.
+- **Ads:** per Snack, a new page only needs the CMP and loader scripts. The
+  club templates carry them (copied from an existing template).

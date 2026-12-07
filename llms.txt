@@ -1,6 +1,6 @@
 # Club Ten
 
-> Club Ten (topclubten.com) is a free daily football trivia game, sometimes called a "tenaball" or "ten-a-ball" quiz. Each day, for each of six Premier League "Big Six" clubs (Arsenal, Chelsea, Liverpool, Manchester City, Manchester United, Tottenham Hotspur), players try to name all 10 correct answers to a club-specific top-10 question (e.g. top goalscorers, longest-serving captains, most-capped players) with three wrong guesses allowed before the game ends.
+> Club Ten (topclubten.com) is a free daily football trivia game, sometimes called a "tenaball" or "ten-a-ball" quiz. Each day, for each of ten Premier League clubs, the "Big Six" (Arsenal, Chelsea, Liverpool, Manchester City, Manchester United, Tottenham Hotspur) plus Newcastle United, West Ham United, Everton and Aston Villa, players try to name all 10 correct answers to a club-specific top-10 question (e.g. top goalscorers, longest-serving captains, most-capped players) with three wrong guesses allowed before the game ends.
 
 A new puzzle is published for each club every day at midnight London time. Puzzle answers are not public — they are validated server-side and are not present in any page's HTML, JSON, or source. The game tracks each player's current streak, total games played, and perfect scores (all stored locally in the browser, no account required).
 
@@ -24,6 +24,10 @@ Club Ten is a club-specific take on the "tenaball" / "ten-a-ball" style of trivi
 - [Manchester City](https://topclubten.com/manchester-city)
 - [Manchester United](https://topclubten.com/manchester-united)
 - [Tottenham Hotspur](https://topclubten.com/tottenham)
+- [Newcastle United](https://topclubten.com/newcastle)
+- [West Ham United](https://topclubten.com/west-ham)
+- [Everton](https://topclubten.com/everton)
+- [Aston Villa](https://topclubten.com/aston-villa)
 
 ## Blog posts
 

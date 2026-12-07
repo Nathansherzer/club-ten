@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-10",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players with the most Premier League assists for West Ham United",
+  "note": "Premier League only · through the end of 2025/26 · ties broken by most PL appearances · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jarrod Bowen",
+      "detail": "49 assists",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Mark Noble",
+      "detail": "36 assists",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "34 assists",
+      "accept": [
+        "michail antonio",
+        "antonio"
+      ]
+    },
+    {
+      "display": "Paolo Di Canio",
+      "detail": "31 assists",
+      "accept": [
+        "paolo di canio",
+        "di canio",
+        "dicanio"
+      ]
+    },
+    {
+      "display": "Aaron Cresswell",
+      "detail": "29 assists",
+      "accept": [
+        "aaron cresswell",
+        "cresswell"
+      ]
+    },
+    {
+      "display": "Trevor Sinclair",
+      "detail": "24 assists",
+      "accept": [
+        "trevor sinclair",
+        "sinclair"
+      ]
+    },
+    {
+      "display": "Eyal Berkovic",
+      "detail": "21 assists",
+      "accept": [
+        "eyal berkovic",
+        "berkovic"
+      ]
+    },
+    {
+      "display": "Vladimír Coufal",
+      "detail": "19 assists",
+      "accept": [
+        "vladimir coufal",
+        "coufal"
+      ]
+    },
+    {
+      "display": "Carlton Cole",
+      "detail": "18 assists",
+      "accept": [
+        "carlton cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Dimitri Payet",
+      "detail": "18 assists",
+      "accept": [
+        "dimitri payet",
+        "payet"
+      ]
+    }
+  ],
+  "editorial": {
+    "source": "StatMuse",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Not supplied"
+  }
+}
