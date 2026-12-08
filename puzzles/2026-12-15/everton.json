@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-15",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 goalkeepers with the most Premier League clean sheets for Everton",
+  "note": "Premier League only · Through 2025/26 · Goalkeepers only · Ties broken by fewer PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Tim Howard",
+      "detail": "116 clean sheets",
+      "accept": [
+        "tim howard",
+        "howard"
+      ]
+    },
+    {
+      "display": "Jordan Pickford",
+      "detail": "94 clean sheets",
+      "accept": [
+        "jordan pickford",
+        "pickford"
+      ]
+    },
+    {
+      "display": "Neville Southall",
+      "detail": "62 clean sheets",
+      "accept": [
+        "neville southall",
+        "southall"
+      ]
+    },
+    {
+      "display": "Nigel Martyn",
+      "detail": "30 clean sheets",
+      "accept": [
+        "nigel martyn",
+        "martyn"
+      ]
+    },
+    {
+      "display": "Thomas Myhre",
+      "detail": "24 clean sheets",
+      "accept": [
+        "thomas myhre",
+        "myhre"
+      ]
+    },
+    {
+      "display": "Paul Gerrard",
+      "detail": "20 clean sheets",
+      "accept": [
+        "paul gerrard",
+        "gerrard"
+      ]
+    },
+    {
+      "display": "Joel Robles",
+      "detail": "16 clean sheets",
+      "accept": [
+        "joel robles",
+        "robles"
+      ]
+    },
+    {
+      "display": "Richard Wright",
+      "detail": "14 clean sheets",
+      "accept": [
+        "richard wright",
+        "wright"
+      ]
+    },
+    {
+      "display": "Steve Simonsen",
+      "detail": "7 clean sheets",
+      "accept": [
+        "steve simonsen",
+        "simonsen"
+      ]
+    },
+    {
+      "display": "Maarten Stekelenburg",
+      "detail": "3 clean sheets",
+      "accept": [
+        "maarten stekelenburg",
+        "stekelenburg"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 10,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

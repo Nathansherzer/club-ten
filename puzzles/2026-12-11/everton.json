@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-11",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 most recent different permanent managers of Everton",
+  "note": "As of 7 December 2026 · Excludes caretaker and interim managers · Returning managers count once, by their most recent permanent appointment · All competitions",
+  "placeholder": "Type a manager's name…",
+  "answers": [
+    {
+      "display": "David Moyes",
+      "detail": "Appointed 2025",
+      "accept": [
+        "david moyes",
+        "moyes"
+      ]
+    },
+    {
+      "display": "Sean Dyche",
+      "detail": "Appointed 2023",
+      "accept": [
+        "sean dyche",
+        "dyche"
+      ]
+    },
+    {
+      "display": "Frank Lampard",
+      "detail": "Appointed 2022",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "Rafael Benítez",
+      "detail": "Appointed 2021",
+      "accept": [
+        "rafael benitez",
+        "benitez",
+        "rafa benitez"
+      ]
+    },
+    {
+      "display": "Carlo Ancelotti",
+      "detail": "Appointed 2019",
+      "accept": [
+        "carlo ancelotti",
+        "ancelotti"
+      ]
+    },
+    {
+      "display": "Marco Silva",
+      "detail": "Appointed 2018",
+      "accept": [
+        "marco silva",
+        "silva"
+      ]
+    },
+    {
+      "display": "Sam Allardyce",
+      "detail": "Appointed 2017",
+      "accept": [
+        "sam allardyce",
+        "allardyce"
+      ]
+    },
+    {
+      "display": "Ronald Koeman",
+      "detail": "Appointed 2016",
+      "accept": [
+        "ronald koeman",
+        "koeman"
+      ]
+    },
+    {
+      "display": "Roberto Martínez",
+      "detail": "Appointed 2013",
+      "accept": [
+        "roberto martinez",
+        "martinez"
+      ]
+    },
+    {
+      "display": "Walter Smith",
+      "detail": "Appointed 1998",
+      "accept": [
+        "walter smith",
+        "smith"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 6,
+    "variant": null,
+    "status": "ready",
+    "source": "Soccerbase and club managerial histories",
+    "cutoff": "2026-12-07",
+    "verified": "Manager appointments re-checked by Claude 7 Dec 2026 (Jaissle, Parker, Moyes, Emery); other history as supplied"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-15",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 goalkeepers with the most Premier League clean sheets for Newcastle United",
+  "note": "Premier League only · Through 2025/26 · Goalkeepers only · Ties broken by fewer PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Shay Given",
+      "detail": "89 clean sheets",
+      "accept": [
+        "shay given",
+        "given",
+        "seamus given"
+      ]
+    },
+    {
+      "display": "Martin Dúbravka",
+      "detail": "46 clean sheets",
+      "accept": [
+        "martin dubravka",
+        "dubravka"
+      ]
+    },
+    {
+      "display": "Tim Krul",
+      "detail": "41 clean sheets",
+      "accept": [
+        "tim krul",
+        "krul"
+      ]
+    },
+    {
+      "display": "Pavel Srníček",
+      "detail": "35 clean sheets",
+      "accept": [
+        "pavel srnicek",
+        "srnicek"
+      ]
+    },
+    {
+      "display": "Nick Pope",
+      "detail": "34 clean sheets",
+      "accept": [
+        "nick pope",
+        "pope"
+      ]
+    },
+    {
+      "display": "Steve Harper",
+      "detail": "23 clean sheets",
+      "accept": [
+        "steve harper",
+        "harper"
+      ]
+    },
+    {
+      "display": "Shaka Hislop",
+      "detail": "13 clean sheets",
+      "accept": [
+        "shaka hislop",
+        "hislop"
+      ]
+    },
+    {
+      "display": "Karl Darlow",
+      "detail": "9 clean sheets",
+      "accept": [
+        "karl darlow",
+        "darlow"
+      ]
+    },
+    {
+      "display": "Mike Hooper",
+      "detail": "8 clean sheets",
+      "accept": [
+        "mike hooper",
+        "hooper",
+        "michael hooper"
+      ]
+    },
+    {
+      "display": "Rob Elliot",
+      "detail": "8 clean sheets",
+      "accept": [
+        "rob elliot",
+        "elliot",
+        "robert elliot"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 10,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

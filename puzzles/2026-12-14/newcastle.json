@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 oldest different Premier League goalscorers for Newcastle United",
+  "note": "Premier League only · Through 2025/26 · Ranked by exact age in days · Equal ages broken by most recent goal date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Peter Beardsley",
+      "detail": "36y 56d",
+      "accept": [
+        "peter beardsley",
+        "beardsley"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "35y 247d",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Rob Lee",
+      "detail": "35y 226d",
+      "accept": [
+        "rob lee",
+        "robert lee"
+      ]
+    },
+    {
+      "display": "Matt Ritchie",
+      "detail": "34y 160d",
+      "accept": [
+        "matt ritchie",
+        "ritchie",
+        "matthew ritchie"
+      ]
+    },
+    {
+      "display": "Kevin Gallacher",
+      "detail": "34y 159d",
+      "accept": [
+        "kevin gallacher",
+        "gallacher"
+      ]
+    },
+    {
+      "display": "Gary Speed",
+      "detail": "34y 145d",
+      "accept": [
+        "gary speed",
+        "speed"
+      ]
+    },
+    {
+      "display": "John Barnes",
+      "detail": "34y 71d",
+      "accept": [
+        "john barnes",
+        "barnes"
+      ]
+    },
+    {
+      "display": "Dan Burn",
+      "detail": "33y 358d",
+      "accept": [
+        "dan burn",
+        "burn",
+        "daniel burn"
+      ]
+    },
+    {
+      "display": "Fabricio Coloccini",
+      "detail": "33y 331d",
+      "accept": [
+        "fabricio coloccini",
+        "coloccini"
+      ]
+    },
+    {
+      "display": "Kieran Trippier",
+      "detail": "33y 137d",
+      "accept": [
+        "kieran trippier",
+        "trippier"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 9,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

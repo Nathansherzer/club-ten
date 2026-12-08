@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 oldest different Premier League goalscorers for Everton",
+  "note": "Premier League only · Through 2025/26 · Ranked by exact age in days · Equal ages broken by most recent goal date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ashley Young",
+      "detail": "39y 148d",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Richard Gough",
+      "detail": "37y 138d",
+      "accept": [
+        "richard gough",
+        "gough"
+      ]
+    },
+    {
+      "display": "Phil Jagielka",
+      "detail": "36y 233d",
+      "accept": [
+        "phil jagielka",
+        "jagielka"
+      ]
+    },
+    {
+      "display": "Mark Hughes",
+      "detail": "36y 152d",
+      "accept": [
+        "mark hughes",
+        "hughes"
+      ]
+    },
+    {
+      "display": "Idrissa Gueye",
+      "detail": "36y 43d",
+      "accept": [
+        "idrissa gueye",
+        "gueye",
+        "idrissa gana gueye",
+        "gana gueye"
+      ]
+    },
+    {
+      "display": "Alan Stubbs",
+      "detail": "35y 312d",
+      "accept": [
+        "alan stubbs",
+        "stubbs"
+      ]
+    },
+    {
+      "display": "David Weir",
+      "detail": "35y 270d",
+      "accept": [
+        "david weir",
+        "weir"
+      ]
+    },
+    {
+      "display": "Gareth Barry",
+      "detail": "35y 207d",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Dave Watson",
+      "detail": "35y 115d",
+      "accept": [
+        "dave watson",
+        "watson"
+      ]
+    },
+    {
+      "display": "Paul Gascoigne",
+      "detail": "34y 160d",
+      "accept": [
+        "paul gascoigne",
+        "gascoigne"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 9,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

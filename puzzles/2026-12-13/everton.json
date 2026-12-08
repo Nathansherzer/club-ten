@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-13",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 youngest different Premier League goalscorers for Everton",
+  "note": "Premier League only · Through 2025/26 · Ranked by exact age in days · Equal ages broken by most recent goal date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "James Vaughan",
+      "detail": "16y 270d",
+      "accept": [
+        "james vaughan",
+        "vaughan"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "16y 360d",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Danny Cadamarteri",
+      "detail": "17y 343d",
+      "accept": [
+        "danny cadamarteri",
+        "cadamarteri"
+      ]
+    },
+    {
+      "display": "Michael Ball",
+      "detail": "17y 360d",
+      "accept": [
+        "michael ball",
+        "ball"
+      ]
+    },
+    {
+      "display": "Victor Anichebe",
+      "detail": "18y 14d",
+      "accept": [
+        "victor anichebe",
+        "anichebe"
+      ]
+    },
+    {
+      "display": "Francis Jeffers",
+      "detail": "18y 33d",
+      "accept": [
+        "francis jeffers",
+        "jeffers"
+      ]
+    },
+    {
+      "display": "Michael Branch",
+      "detail": "18y 50d",
+      "accept": [
+        "michael branch",
+        "branch"
+      ]
+    },
+    {
+      "display": "Tom Davies",
+      "detail": "18y 199d",
+      "accept": [
+        "tom davies",
+        "davies"
+      ]
+    },
+    {
+      "display": "John Oster",
+      "detail": "18y 286d",
+      "accept": [
+        "john oster",
+        "oster"
+      ]
+    },
+    {
+      "display": "Dan Gosling",
+      "detail": "18y 331d",
+      "accept": [
+        "dan gosling",
+        "gosling"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 8,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

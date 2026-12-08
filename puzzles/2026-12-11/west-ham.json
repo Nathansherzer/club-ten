@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-11",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 most recent different permanent managers of West Ham United",
+  "note": "As of 7 December 2026 · Excludes caretaker and interim managers · Returning managers count once, by their most recent permanent appointment · All competitions",
+  "placeholder": "Type a manager's name…",
+  "answers": [
+    {
+      "display": "Scott Parker",
+      "detail": "Appointed 2026",
+      "accept": [
+        "scott parker",
+        "parker"
+      ]
+    },
+    {
+      "display": "Nuno Espírito Santo",
+      "detail": "Appointed 2025",
+      "accept": [
+        "nuno espirito santo",
+        "santo",
+        "nuno",
+        "espirito santo"
+      ]
+    },
+    {
+      "display": "Graham Potter",
+      "detail": "Appointed 2025",
+      "accept": [
+        "graham potter",
+        "potter"
+      ]
+    },
+    {
+      "display": "Julen Lopetegui",
+      "detail": "Appointed 2024",
+      "accept": [
+        "julen lopetegui",
+        "lopetegui"
+      ]
+    },
+    {
+      "display": "David Moyes",
+      "detail": "Appointed 2019",
+      "accept": [
+        "david moyes",
+        "moyes"
+      ]
+    },
+    {
+      "display": "Manuel Pellegrini",
+      "detail": "Appointed 2018",
+      "accept": [
+        "manuel pellegrini",
+        "pellegrini"
+      ]
+    },
+    {
+      "display": "Slaven Bilić",
+      "detail": "Appointed 2015",
+      "accept": [
+        "slaven bilic",
+        "bilic"
+      ]
+    },
+    {
+      "display": "Sam Allardyce",
+      "detail": "Appointed 2011",
+      "accept": [
+        "sam allardyce",
+        "allardyce"
+      ]
+    },
+    {
+      "display": "Avram Grant",
+      "detail": "Appointed 2010",
+      "accept": [
+        "avram grant",
+        "grant"
+      ]
+    },
+    {
+      "display": "Gianfranco Zola",
+      "detail": "Appointed 2008",
+      "accept": [
+        "gianfranco zola",
+        "zola"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 6,
+    "variant": null,
+    "status": "ready",
+    "source": "Soccerbase and club managerial histories",
+    "cutoff": "2026-12-07",
+    "verified": "Manager appointments re-checked by Claude 7 Dec 2026 (Jaissle, Parker, Moyes, Emery); other history as supplied",
+    "eleventhPlaceCheck": "Alan Curbishley (2006) (editorial only, not an accepted answer)"
+  }
+}

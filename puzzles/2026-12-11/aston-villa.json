@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-11",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 most recent different permanent managers of Aston Villa",
+  "note": "As of 7 December 2026 · Excludes caretaker and interim managers · Returning managers count once, by their most recent permanent appointment · All competitions",
+  "placeholder": "Type a manager's name…",
+  "answers": [
+    {
+      "display": "Unai Emery",
+      "detail": "Appointed 2022",
+      "accept": [
+        "unai emery",
+        "emery"
+      ]
+    },
+    {
+      "display": "Steven Gerrard",
+      "detail": "Appointed 2021",
+      "accept": [
+        "steven gerrard",
+        "gerrard"
+      ]
+    },
+    {
+      "display": "Dean Smith",
+      "detail": "Appointed 2018",
+      "accept": [
+        "dean smith",
+        "smith"
+      ]
+    },
+    {
+      "display": "Steve Bruce",
+      "detail": "Appointed 2016",
+      "accept": [
+        "steve bruce",
+        "bruce"
+      ]
+    },
+    {
+      "display": "Roberto Di Matteo",
+      "detail": "Appointed 2016",
+      "accept": [
+        "roberto di matteo",
+        "di matteo",
+        "dimatteo"
+      ]
+    },
+    {
+      "display": "Rémi Garde",
+      "detail": "Appointed 2015",
+      "accept": [
+        "remi garde",
+        "garde"
+      ]
+    },
+    {
+      "display": "Tim Sherwood",
+      "detail": "Appointed 2015",
+      "accept": [
+        "tim sherwood",
+        "sherwood"
+      ]
+    },
+    {
+      "display": "Paul Lambert",
+      "detail": "Appointed 2012",
+      "accept": [
+        "paul lambert",
+        "lambert"
+      ]
+    },
+    {
+      "display": "Alex McLeish",
+      "detail": "Appointed 2011",
+      "accept": [
+        "alex mcleish",
+        "mcleish"
+      ]
+    },
+    {
+      "display": "Gérard Houllier",
+      "detail": "Appointed 2010",
+      "accept": [
+        "gerard houllier",
+        "houllier"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 6,
+    "variant": null,
+    "status": "ready",
+    "source": "Soccerbase and club managerial histories",
+    "cutoff": "2026-12-07",
+    "verified": "Manager appointments re-checked by Claude 7 Dec 2026 (Jaissle, Parker, Moyes, Emery); other history as supplied"
+  }
+}

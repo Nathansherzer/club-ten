@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-15",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 goalkeepers with the most Premier League clean sheets for Aston Villa",
+  "note": "Premier League only · Through 2025/26 · Goalkeepers only · Ties broken by fewer PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mark Bosnich",
+      "detail": "64 clean sheets",
+      "accept": [
+        "mark bosnich",
+        "bosnich"
+      ]
+    },
+    {
+      "display": "Emiliano Martínez",
+      "detail": "60 clean sheets",
+      "accept": [
+        "emiliano martinez",
+        "martinez",
+        "emi martinez",
+        "dibu martinez"
+      ]
+    },
+    {
+      "display": "Thomas Sørensen",
+      "detail": "46 clean sheets",
+      "accept": [
+        "thomas sorensen",
+        "sorensen"
+      ]
+    },
+    {
+      "display": "Brad Friedel",
+      "detail": "35 clean sheets",
+      "accept": [
+        "brad friedel",
+        "friedel"
+      ]
+    },
+    {
+      "display": "Brad Guzan",
+      "detail": "26 clean sheets",
+      "accept": [
+        "brad guzan",
+        "guzan"
+      ]
+    },
+    {
+      "display": "David James",
+      "detail": "20 clean sheets",
+      "accept": [
+        "david james"
+      ]
+    },
+    {
+      "display": "Nigel Spink",
+      "detail": "16 clean sheets",
+      "accept": [
+        "nigel spink",
+        "spink"
+      ]
+    },
+    {
+      "display": "Michael Oakes",
+      "detail": "15 clean sheets",
+      "accept": [
+        "michael oakes",
+        "oakes"
+      ]
+    },
+    {
+      "display": "Peter Enckelman",
+      "detail": "13 clean sheets",
+      "accept": [
+        "peter enckelman",
+        "enckelman"
+      ]
+    },
+    {
+      "display": "Scott Carson",
+      "detail": "9 clean sheets",
+      "accept": [
+        "scott carson",
+        "carson"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 10,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Shay Given (9 clean sheets, 37 apps) (editorial only, not an accepted answer)"
+  }
+}

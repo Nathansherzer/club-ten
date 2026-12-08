@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-12",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players who played the most Premier League minutes for Aston Villa",
+  "note": "Premier League only · Through 2025/26 · Ties broken by most PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Gareth Barry",
+      "detail": "31,041 minutes",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Gabriel Agbonlahor",
+      "detail": "25,981 minutes",
+      "accept": [
+        "gabriel agbonlahor",
+        "agbonlahor"
+      ]
+    },
+    {
+      "display": "Alan Wright",
+      "detail": "22,652 minutes",
+      "accept": [
+        "alan wright",
+        "wright"
+      ]
+    },
+    {
+      "display": "Olof Mellberg",
+      "detail": "20,587 minutes",
+      "accept": [
+        "olof mellberg",
+        "mellberg"
+      ]
+    },
+    {
+      "display": "Steve Staunton",
+      "detail": "20,395 minutes",
+      "accept": [
+        "steve staunton",
+        "staunton"
+      ]
+    },
+    {
+      "display": "Ezri Konsa",
+      "detail": "20,087 minutes",
+      "accept": [
+        "ezri konsa",
+        "konsa"
+      ]
+    },
+    {
+      "display": "Ugo Ehiogu",
+      "detail": "19,704 minutes",
+      "accept": [
+        "ugo ehiogu",
+        "ehiogu"
+      ]
+    },
+    {
+      "display": "Emiliano Martínez",
+      "detail": "18,845 minutes",
+      "accept": [
+        "emiliano martinez",
+        "martinez",
+        "emi martinez",
+        "dibu martinez"
+      ]
+    },
+    {
+      "display": "John McGinn",
+      "detail": "18,829 minutes",
+      "accept": [
+        "john mcginn",
+        "mcginn"
+      ]
+    },
+    {
+      "display": "Ian Taylor",
+      "detail": "18,550 minutes",
+      "accept": [
+        "ian taylor",
+        "taylor"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 7,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

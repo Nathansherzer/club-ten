@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-13",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 youngest different Premier League goalscorers for Aston Villa",
+  "note": "Premier League only · Through 2025/26 · Ranked by exact age in days · Equal ages broken by most recent goal date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Gareth Barry",
+      "detail": "18y 60d",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Stefan Moore",
+      "detail": "18y 348d",
+      "accept": [
+        "stefan moore"
+      ]
+    },
+    {
+      "display": "Luke Moore",
+      "detail": "19y 20d",
+      "accept": [
+        "luke moore"
+      ]
+    },
+    {
+      "display": "Nathan Delfouneso",
+      "detail": "19y 75d",
+      "accept": [
+        "nathan delfouneso",
+        "delfouneso"
+      ]
+    },
+    {
+      "display": "Gabriel Agbonlahor",
+      "detail": "19y 156d",
+      "accept": [
+        "gabriel agbonlahor",
+        "agbonlahor"
+      ]
+    },
+    {
+      "display": "Stephen Froggatt",
+      "detail": "19y 180d",
+      "accept": [
+        "stephen froggatt",
+        "froggatt"
+      ]
+    },
+    {
+      "display": "Jhon Durán",
+      "detail": "19y 250d",
+      "accept": [
+        "jhon duran",
+        "duran",
+        "jon duran"
+      ]
+    },
+    {
+      "display": "James Milner",
+      "detail": "19y 256d",
+      "accept": [
+        "james milner",
+        "milner"
+      ]
+    },
+    {
+      "display": "Graham Fenton",
+      "detail": "19y 329d",
+      "accept": [
+        "graham fenton",
+        "fenton"
+      ]
+    },
+    {
+      "display": "Jack Grealish",
+      "detail": "20y 3d",
+      "accept": [
+        "jack grealish",
+        "grealish"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 8,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

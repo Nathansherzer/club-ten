@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-14",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 oldest different Premier League goalscorers for West Ham United",
+  "note": "Premier League only · Through 2025/26 · Ranked by exact age in days · Equal ages broken by most recent goal date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Teddy Sheringham",
+      "detail": "40y 268d",
+      "accept": [
+        "teddy sheringham",
+        "sheringham"
+      ]
+    },
+    {
+      "display": "Stuart Pearce",
+      "detail": "38y 215d",
+      "accept": [
+        "stuart pearce",
+        "pearce"
+      ]
+    },
+    {
+      "display": "Nigel Winterburn",
+      "detail": "36y 343d",
+      "accept": [
+        "nigel winterburn",
+        "winterburn"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "36y 154d",
+      "accept": [
+        "les ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Alvin Martin",
+      "detail": "35y 233d",
+      "accept": [
+        "alvin martin",
+        "martin"
+      ]
+    },
+    {
+      "display": "Ian Wright",
+      "detail": "35y 172d",
+      "accept": [
+        "ian wright",
+        "wright"
+      ]
+    },
+    {
+      "display": "Paolo Di Canio",
+      "detail": "34y 306d",
+      "accept": [
+        "paolo di canio",
+        "di canio"
+      ]
+    },
+    {
+      "display": "Mark Noble",
+      "detail": "34y 234d",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "34y 191d",
+      "accept": [
+        "michail antonio",
+        "antonio"
+      ]
+    },
+    {
+      "display": "James Collins",
+      "detail": "34y 125d",
+      "accept": [
+        "james collins",
+        "collins"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 9,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

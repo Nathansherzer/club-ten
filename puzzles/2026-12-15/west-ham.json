@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-15",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 goalkeepers with the most Premier League clean sheets for West Ham United",
+  "note": "Premier League only · Through 2025/26 · Goalkeepers only · Ties broken by fewer PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Luděk Mikloško",
+      "detail": "47 clean sheets",
+      "accept": [
+        "ludek miklosko",
+        "miklosko"
+      ]
+    },
+    {
+      "display": "Łukasz Fabiański",
+      "detail": "41 clean sheets",
+      "accept": [
+        "lukasz fabianski",
+        "fabianski"
+      ]
+    },
+    {
+      "display": "Robert Green",
+      "detail": "40 clean sheets",
+      "accept": [
+        "robert green"
+      ]
+    },
+    {
+      "display": "Shaka Hislop",
+      "detail": "36 clean sheets",
+      "accept": [
+        "shaka hislop",
+        "hislop"
+      ]
+    },
+    {
+      "display": "Adrián",
+      "detail": "35 clean sheets",
+      "accept": [
+        "adrian"
+      ]
+    },
+    {
+      "display": "Jussi Jääskeläinen",
+      "detail": "19 clean sheets",
+      "accept": [
+        "jussi jaaskelainen",
+        "jaaskelainen"
+      ]
+    },
+    {
+      "display": "David James",
+      "detail": "18 clean sheets",
+      "accept": [
+        "david james"
+      ]
+    },
+    {
+      "display": "Craig Forrest",
+      "detail": "9 clean sheets",
+      "accept": [
+        "craig forrest",
+        "forrest"
+      ]
+    },
+    {
+      "display": "Alphonse Areola",
+      "detail": "8 clean sheets",
+      "accept": [
+        "alphonse areola",
+        "areola"
+      ]
+    },
+    {
+      "display": "Mads Hermansen",
+      "detail": "7 clean sheets",
+      "accept": [
+        "mads hermansen",
+        "hermansen"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 10,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude",
+    "eleventhPlaceCheck": "Darren Randolph (7 clean sheets, 33 apps) (editorial only, not an accepted answer)"
+  }
+}

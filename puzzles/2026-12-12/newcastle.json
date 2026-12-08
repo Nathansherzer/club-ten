@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-12",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players who played the most Premier League minutes for Newcastle United",
+  "note": "Premier League only · Through 2025/26 · Ties broken by most PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Shay Given",
+      "detail": "31,597 minutes",
+      "accept": [
+        "shay given",
+        "given",
+        "seamus given"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "26,301 minutes",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Rob Lee",
+      "detail": "22,384 minutes",
+      "accept": [
+        "rob lee",
+        "robert lee"
+      ]
+    },
+    {
+      "display": "Fabricio Coloccini",
+      "detail": "18,638 minutes",
+      "accept": [
+        "fabricio coloccini",
+        "coloccini"
+      ]
+    },
+    {
+      "display": "Gary Speed",
+      "detail": "18,375 minutes",
+      "accept": [
+        "gary speed",
+        "speed"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "17,686 minutes",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Fabian Schär",
+      "detail": "17,333 minutes",
+      "accept": [
+        "fabian schar",
+        "schar"
+      ]
+    },
+    {
+      "display": "Aaron Hughes",
+      "detail": "17,256 minutes",
+      "accept": [
+        "aaron hughes",
+        "hughes"
+      ]
+    },
+    {
+      "display": "Steven Taylor",
+      "detail": "15,944 minutes",
+      "accept": [
+        "steven taylor",
+        "taylor",
+        "steve taylor"
+      ]
+    },
+    {
+      "display": "Joelinton",
+      "detail": "15,543 minutes",
+      "accept": [
+        "joelinton"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 7,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

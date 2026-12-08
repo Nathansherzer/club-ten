@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-12",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players who played the most Premier League minutes for Everton",
+  "note": "Premier League only · Through 2025/26 · Ties broken by most PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Tim Howard",
+      "detail": "31,748 minutes",
+      "accept": [
+        "tim howard",
+        "howard"
+      ]
+    },
+    {
+      "display": "Jordan Pickford",
+      "detail": "29,743 minutes",
+      "accept": [
+        "jordan pickford",
+        "pickford"
+      ]
+    },
+    {
+      "display": "Leighton Baines",
+      "detail": "29,200 minutes",
+      "accept": [
+        "leighton baines",
+        "baines"
+      ]
+    },
+    {
+      "display": "Séamus Coleman",
+      "detail": "28,919 minutes",
+      "accept": [
+        "seamus coleman",
+        "coleman"
+      ]
+    },
+    {
+      "display": "Phil Jagielka",
+      "detail": "27,246 minutes",
+      "accept": [
+        "phil jagielka",
+        "jagielka"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "26,021 minutes",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "David Unsworth",
+      "detail": "24,427 minutes",
+      "accept": [
+        "david unsworth",
+        "unsworth"
+      ]
+    },
+    {
+      "display": "Tony Hibbert",
+      "detail": "21,374 minutes",
+      "accept": [
+        "tony hibbert",
+        "hibbert"
+      ]
+    },
+    {
+      "display": "Phil Neville",
+      "detail": "20,861 minutes",
+      "accept": [
+        "phil neville",
+        "neville"
+      ]
+    },
+    {
+      "display": "David Weir",
+      "detail": "19,990 minutes",
+      "accept": [
+        "david weir",
+        "weir"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 7,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

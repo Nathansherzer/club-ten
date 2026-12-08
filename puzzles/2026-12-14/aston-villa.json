@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-14",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 oldest different Premier League goalscorers for Aston Villa",
+  "note": "Premier League only · Through 2025/26 · Ranked by exact age in days · Equal ages broken by most recent goal date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Peter Schmeichel",
+      "detail": "37y 336d",
+      "accept": [
+        "peter schmeichel",
+        "schmeichel"
+      ]
+    },
+    {
+      "display": "Ashley Young",
+      "detail": "37y 93d",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Paul McGrath",
+      "detail": "36y 135d",
+      "accept": [
+        "paul mcgrath",
+        "mcgrath"
+      ]
+    },
+    {
+      "display": "Cyrille Regis",
+      "detail": "34y 307d",
+      "accept": [
+        "cyrille regis",
+        "regis"
+      ]
+    },
+    {
+      "display": "Dion Dublin",
+      "detail": "34y 284d",
+      "accept": [
+        "dion dublin",
+        "dublin"
+      ]
+    },
+    {
+      "display": "Ronny Johnsen",
+      "detail": "34y 242d",
+      "accept": [
+        "ronny johnsen",
+        "johnsen"
+      ]
+    },
+    {
+      "display": "David Ginola",
+      "detail": "34y 82d",
+      "accept": [
+        "david ginola",
+        "ginola"
+      ]
+    },
+    {
+      "display": "Paul Merson",
+      "detail": "33y 326d",
+      "accept": [
+        "paul merson",
+        "merson"
+      ]
+    },
+    {
+      "display": "Ian Taylor",
+      "detail": "33y 299d",
+      "accept": [
+        "ian taylor",
+        "taylor"
+      ]
+    },
+    {
+      "display": "Chris Sutton",
+      "detail": "33y 246d",
+      "accept": [
+        "chris sutton",
+        "sutton"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 9,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

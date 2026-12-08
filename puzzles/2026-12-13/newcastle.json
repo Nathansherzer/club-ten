@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-13",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 youngest different Premier League goalscorers for Newcastle United",
+  "note": "Premier League only · Through 2025/26 · Ranked by exact age in days · Equal ages broken by most recent goal date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Lewis Miley",
+      "detail": "17y 229d",
+      "accept": [
+        "lewis miley",
+        "miley"
+      ]
+    },
+    {
+      "display": "James Milner",
+      "detail": "18y 265d",
+      "accept": [
+        "james milner",
+        "milner"
+      ]
+    },
+    {
+      "display": "Rolando Aarons",
+      "detail": "18y 287d",
+      "accept": [
+        "rolando aarons",
+        "aarons"
+      ]
+    },
+    {
+      "display": "Gaël Bigirimana",
+      "detail": "19y 42d",
+      "accept": [
+        "gael bigirimana",
+        "bigirimana"
+      ]
+    },
+    {
+      "display": "Shola Ameobi",
+      "detail": "19y 93d",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    },
+    {
+      "display": "Charles N'Zogbia",
+      "detail": "19y 105d",
+      "accept": [
+        "charles nzogbia",
+        "charles n zogbia",
+        "nzogbia",
+        "n zogbia"
+      ]
+    },
+    {
+      "display": "Paul Huntington",
+      "detail": "19y 119d",
+      "accept": [
+        "paul huntington",
+        "huntington"
+      ]
+    },
+    {
+      "display": "Matty Longstaff",
+      "detail": "19y 199d",
+      "accept": [
+        "matty longstaff",
+        "longstaff"
+      ]
+    },
+    {
+      "display": "David Edgar",
+      "detail": "19y 227d",
+      "accept": [
+        "david edgar",
+        "edgar"
+      ]
+    },
+    {
+      "display": "Lewis Hall",
+      "detail": "19y 250d",
+      "accept": [
+        "lewis hall",
+        "hall"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 8,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

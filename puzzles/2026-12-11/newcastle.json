@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-11",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 most recent different permanent managers of Newcastle United",
+  "note": "As of 7 December 2026 · Excludes caretaker and interim managers · Returning managers count once, by their most recent permanent appointment · All competitions",
+  "placeholder": "Type a manager's name…",
+  "answers": [
+    {
+      "display": "Matthias Jaissle",
+      "detail": "Appointed 2026",
+      "accept": [
+        "matthias jaissle",
+        "jaissle"
+      ]
+    },
+    {
+      "display": "Eddie Howe",
+      "detail": "Appointed 2021",
+      "accept": [
+        "eddie howe",
+        "howe"
+      ]
+    },
+    {
+      "display": "Steve Bruce",
+      "detail": "Appointed 2019",
+      "accept": [
+        "steve bruce",
+        "bruce"
+      ]
+    },
+    {
+      "display": "Rafael Benítez",
+      "detail": "Appointed 2016",
+      "accept": [
+        "rafael benitez",
+        "benitez",
+        "rafa benitez"
+      ]
+    },
+    {
+      "display": "Steve McClaren",
+      "detail": "Appointed 2015",
+      "accept": [
+        "steve mcclaren",
+        "mcclaren"
+      ]
+    },
+    {
+      "display": "Alan Pardew",
+      "detail": "Appointed 2010",
+      "accept": [
+        "alan pardew",
+        "pardew"
+      ]
+    },
+    {
+      "display": "Chris Hughton",
+      "detail": "Appointed 2009",
+      "accept": [
+        "chris hughton",
+        "hughton",
+        "christopher hughton"
+      ]
+    },
+    {
+      "display": "Joe Kinnear",
+      "detail": "Appointed 2008",
+      "accept": [
+        "joe kinnear",
+        "kinnear"
+      ]
+    },
+    {
+      "display": "Kevin Keegan",
+      "detail": "Appointed 2008",
+      "accept": [
+        "kevin keegan",
+        "keegan"
+      ]
+    },
+    {
+      "display": "Sam Allardyce",
+      "detail": "Appointed 2007",
+      "accept": [
+        "sam allardyce",
+        "allardyce"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 6,
+    "variant": null,
+    "status": "ready",
+    "source": "Soccerbase and club managerial histories",
+    "cutoff": "2026-12-07",
+    "verified": "Manager appointments re-checked by Claude 7 Dec 2026 (Jaissle, Parker, Moyes, Emery); other history as supplied",
+    "eleventhPlaceCheck": "Glenn Roeder (2006) (editorial only, not an accepted answer)"
+  }
+}

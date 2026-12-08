@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-13",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 youngest different Premier League goalscorers for West Ham United",
+  "note": "Premier League only · Through 2025/26 · Ranked by exact age in days · Equal ages broken by most recent goal date",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Rio Ferdinand",
+      "detail": "18y 86d",
+      "accept": [
+        "rio ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Joe Cole",
+      "detail": "18y 96d",
+      "accept": [
+        "joe cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Freddie Sears",
+      "detail": "18y 109d",
+      "accept": [
+        "freddie sears",
+        "sears"
+      ]
+    },
+    {
+      "display": "Michael Carrick",
+      "detail": "18y 269d",
+      "accept": [
+        "michael carrick",
+        "carrick"
+      ]
+    },
+    {
+      "display": "Jermain Defoe",
+      "detail": "19y 21d",
+      "accept": [
+        "jermain defoe",
+        "defoe"
+      ]
+    },
+    {
+      "display": "Frank Lampard",
+      "detail": "19y 50d",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "Dani",
+      "detail": "19y 102d",
+      "accept": [
+        "dani"
+      ]
+    },
+    {
+      "display": "Junior Stanislas",
+      "detail": "19y 129d",
+      "accept": [
+        "junior stanislas",
+        "stanislas"
+      ]
+    },
+    {
+      "display": "George Earthy",
+      "detail": "19y 249d",
+      "accept": [
+        "george earthy",
+        "earthy"
+      ]
+    },
+    {
+      "display": "Mark Noble",
+      "detail": "19y 300d",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 8,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}

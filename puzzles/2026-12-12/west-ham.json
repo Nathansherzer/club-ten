@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-12",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players who played the most Premier League minutes for West Ham United",
+  "note": "Premier League only · Through 2025/26 · Ties broken by most PL appearances",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mark Noble",
+      "detail": "32,042 minutes",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    },
+    {
+      "display": "Aaron Cresswell",
+      "detail": "25,633 minutes",
+      "accept": [
+        "aaron cresswell",
+        "cresswell"
+      ]
+    },
+    {
+      "display": "Jarrod Bowen",
+      "detail": "19,122 minutes",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "19,075 minutes",
+      "accept": [
+        "michail antonio",
+        "antonio"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "17,983 minutes",
+      "accept": [
+        "tomas soucek",
+        "soucek"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "17,177 minutes",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Łukasz Fabiański",
+      "detail": "17,014 minutes",
+      "accept": [
+        "lukasz fabianski",
+        "fabianski"
+      ]
+    },
+    {
+      "display": "Angelo Ogbonna",
+      "detail": "16,905 minutes",
+      "accept": [
+        "angelo ogbonna",
+        "ogbonna"
+      ]
+    },
+    {
+      "display": "Steve Potts",
+      "detail": "16,242 minutes",
+      "accept": [
+        "steve potts",
+        "potts"
+      ]
+    },
+    {
+      "display": "Robert Green",
+      "detail": "15,913 minutes",
+      "accept": [
+        "robert green"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 7,
+    "status": "ready",
+    "source": "Premier League historical database",
+    "cutoff": "End of 2025/26",
+    "verified": "As supplied by Nathan; not independently checked by Claude"
+  }
+}
