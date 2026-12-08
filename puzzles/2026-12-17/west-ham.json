@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-17",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 most expensive player departures in West Ham United's history, according to Transfermarkt",
+  "note": "As of 7 December 2026 · Transfer fees in euros · Ties broken by most recent departure date · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Declan Rice",
+      "detail": "€116.60m",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Mateus Fernandes",
+      "detail": "€99.00m",
+      "accept": [
+        "mateus fernandes",
+        "fernandes"
+      ]
+    },
+    {
+      "display": "Crysencio Summerville",
+      "detail": "€64.50m",
+      "accept": [
+        "crysencio summerville",
+        "summerville"
+      ]
+    },
+    {
+      "display": "Mohammed Kudus",
+      "detail": "€63.80m",
+      "accept": [
+        "mohammed kudus",
+        "kudus"
+      ]
+    },
+    {
+      "display": "Lucas Paquetá",
+      "detail": "€42.00m",
+      "accept": [
+        "lucas paqueta",
+        "paqueta"
+      ]
+    },
+    {
+      "display": "El Hadji Malick Diouf",
+      "detail": "€40.80m",
+      "accept": [
+        "el hadji malick diouf",
+        "diouf"
+      ]
+    },
+    {
+      "display": "Dimitri Payet",
+      "detail": "€29.30m",
+      "accept": [
+        "dimitri payet",
+        "payet"
+      ]
+    },
+    {
+      "display": "Carlos Tévez",
+      "detail": "€29.00m",
+      "accept": [
+        "carlos tevez",
+        "tevez"
+      ]
+    },
+    {
+      "display": "Gianluca Scamacca",
+      "detail": "€28.00m",
+      "accept": [
+        "gianluca scamacca",
+        "scamacca"
+      ]
+    },
+    {
+      "display": "Rio Ferdinand",
+      "detail": "€26.00m",
+      "accept": [
+        "rio ferdinand",
+        "ferdinand"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 5,
+    "variant": "5B",
+    "status": "verified_against_transfermarkt_as_of_2026-12-07",
+    "source": "Transfermarkt",
+    "cutoff": "2026-12-07",
+    "verified": "Checked by Claude 7 Dec 2026 against Transfermarkt record arrivals/departures pages; tie-breaks use Transfermarkt season labels, not exact dates"
+  }
+}

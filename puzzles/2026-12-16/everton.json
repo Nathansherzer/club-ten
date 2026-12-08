@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-16",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 most expensive signings in Everton's history, according to Transfermarkt",
+  "note": "As of 7 December 2026 · Transfer fees in euros · Ties broken by most recent signing date · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Gylfi Sigurðsson",
+      "detail": "€49.40m",
+      "accept": [
+        "gylfi sigurdsson",
+        "sigurdsson",
+        "gylfi"
+      ]
+    },
+    {
+      "display": "Tyler Dibling",
+      "detail": "€40.50m",
+      "accept": [
+        "tyler dibling",
+        "dibling"
+      ]
+    },
+    {
+      "display": "Amadou Onana",
+      "detail": "€39.87m",
+      "accept": [
+        "amadou onana",
+        "onana"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "€39.20m",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "€35.36m",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Alex Iwobi",
+      "detail": "€30.40m",
+      "accept": [
+        "alex iwobi",
+        "iwobi"
+      ]
+    },
+    {
+      "display": "Yerry Mina",
+      "detail": "€30.25m",
+      "accept": [
+        "yerry mina",
+        "mina"
+      ]
+    },
+    {
+      "display": "Thierno Barry",
+      "detail": "€30.00m",
+      "accept": [
+        "thierno barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Yannick Bolasie",
+      "detail": "€28.90m",
+      "accept": [
+        "yannick bolasie",
+        "bolasie"
+      ]
+    },
+    {
+      "display": "Kiernan Dewsbury-Hall",
+      "detail": "€28.65m",
+      "accept": [
+        "kiernan dewsbury hall",
+        "hall",
+        "dewsbury hall",
+        "dewsburyhall"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 4,
+    "variant": "4B",
+    "status": "verified_against_transfermarkt_as_of_2026-12-07",
+    "source": "Transfermarkt",
+    "cutoff": "2026-12-07",
+    "verified": "Checked by Claude 7 Dec 2026 against Transfermarkt record arrivals/departures pages; tie-breaks use Transfermarkt season labels, not exact dates"
+  }
+}

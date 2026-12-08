@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 most expensive signings in Aston Villa's history, according to Transfermarkt",
+  "note": "As of 7 December 2026 · Transfer fees in euros · Ties broken by most recent signing date · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Johan Manzambi",
+      "detail": "€60.00m",
+      "accept": [
+        "johan manzambi",
+        "manzambi"
+      ]
+    },
+    {
+      "display": "Amadou Onana",
+      "detail": "€59.35m",
+      "accept": [
+        "amadou onana",
+        "onana"
+      ]
+    },
+    {
+      "display": "Nicolas Jackson",
+      "detail": "€55.50m",
+      "accept": [
+        "nicolas jackson",
+        "jackson"
+      ]
+    },
+    {
+      "display": "Ibrahim Mbaye",
+      "detail": "€55.00m",
+      "accept": [
+        "ibrahim mbaye",
+        "mbaye"
+      ]
+    },
+    {
+      "display": "Moussa Diaby",
+      "detail": "€55.00m",
+      "accept": [
+        "moussa diaby",
+        "diaby"
+      ]
+    },
+    {
+      "display": "Ian Maatsen",
+      "detail": "€44.50m",
+      "accept": [
+        "ian maatsen",
+        "maatsen"
+      ]
+    },
+    {
+      "display": "João Gomes",
+      "detail": "€40.00m",
+      "accept": [
+        "joao gomes",
+        "gomes"
+      ]
+    },
+    {
+      "display": "Emiliano Buendía",
+      "detail": "€38.40m",
+      "accept": [
+        "emiliano buendia",
+        "buendia"
+      ]
+    },
+    {
+      "display": "Ollie Watkins",
+      "detail": "€34.00m",
+      "accept": [
+        "ollie watkins",
+        "watkins"
+      ]
+    },
+    {
+      "display": "Morgan Rogers",
+      "detail": "€33.00m",
+      "accept": [
+        "morgan rogers",
+        "rogers"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 4,
+    "variant": "4B",
+    "status": "verified_against_transfermarkt_as_of_2026-12-07",
+    "source": "Transfermarkt",
+    "cutoff": "2026-12-07",
+    "verified": "Checked by Claude 7 Dec 2026 against Transfermarkt record arrivals/departures pages; tie-breaks use Transfermarkt season labels, not exact dates"
+  }
+}

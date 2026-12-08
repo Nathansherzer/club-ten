@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-17",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 most expensive player departures in Everton's history, according to Transfermarkt",
+  "note": "As of 7 December 2026 · Transfer fees in euros · Ties broken by most recent departure date · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Romelu Lukaku",
+      "detail": "€84.70m",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Iliman Ndiaye",
+      "detail": "€70.00m",
+      "accept": [
+        "iliman ndiaye",
+        "ndiaye"
+      ]
+    },
+    {
+      "display": "Amadou Onana",
+      "detail": "€59.35m",
+      "accept": [
+        "amadou onana",
+        "onana"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "€58.00m",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
+      "display": "John Stones",
+      "detail": "€55.60m",
+      "accept": [
+        "john stones",
+        "stones"
+      ]
+    },
+    {
+      "display": "Anthony Gordon",
+      "detail": "€45.60m",
+      "accept": [
+        "anthony gordon",
+        "gordon"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "€37.00m",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Marouane Fellaini",
+      "detail": "€32.40m",
+      "accept": [
+        "marouane fellaini",
+        "fellaini"
+      ]
+    },
+    {
+      "display": "Moise Kean",
+      "detail": "€30.00m",
+      "accept": [
+        "moise kean",
+        "kean"
+      ]
+    },
+    {
+      "display": "Lucas Digne",
+      "detail": "€30.00m",
+      "accept": [
+        "lucas digne",
+        "digne"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 5,
+    "variant": "5B",
+    "status": "verified_against_transfermarkt_as_of_2026-12-07",
+    "source": "Transfermarkt",
+    "cutoff": "2026-12-07",
+    "verified": "Checked by Claude 7 Dec 2026 against Transfermarkt record arrivals/departures pages; tie-breaks use Transfermarkt season labels, not exact dates"
+  }
+}

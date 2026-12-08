@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 most expensive signings in West Ham United's history, according to Transfermarkt",
+  "note": "As of 7 December 2026 · Transfer fees in euros · Ties broken by most recent signing date · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mateus Fernandes",
+      "detail": "€52.25m",
+      "accept": [
+        "mateus fernandes",
+        "fernandes"
+      ]
+    },
+    {
+      "display": "Sébastien Haller",
+      "detail": "€50.00m",
+      "accept": [
+        "sebastien haller",
+        "haller"
+      ]
+    },
+    {
+      "display": "Max Kilman",
+      "detail": "€47.50m",
+      "accept": [
+        "max kilman",
+        "kilman"
+      ]
+    },
+    {
+      "display": "Mohammed Kudus",
+      "detail": "€43.00m",
+      "accept": [
+        "mohammed kudus",
+        "kudus"
+      ]
+    },
+    {
+      "display": "Lucas Paquetá",
+      "detail": "€42.95m",
+      "accept": [
+        "lucas paqueta",
+        "paqueta"
+      ]
+    },
+    {
+      "display": "Jean-Clair Todibo",
+      "detail": "€40.00m",
+      "accept": [
+        "jean clair todibo",
+        "todibo"
+      ]
+    },
+    {
+      "display": "Gianluca Scamacca",
+      "detail": "€38.60m",
+      "accept": [
+        "gianluca scamacca",
+        "scamacca"
+      ]
+    },
+    {
+      "display": "Edson Álvarez",
+      "detail": "€38.00m",
+      "accept": [
+        "edson alvarez",
+        "alvarez"
+      ]
+    },
+    {
+      "display": "Felipe Anderson",
+      "detail": "€38.00m",
+      "accept": [
+        "felipe anderson",
+        "anderson"
+      ]
+    },
+    {
+      "display": "Nayef Aguerd",
+      "detail": "€35.00m",
+      "accept": [
+        "nayef aguerd",
+        "aguerd"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 4,
+    "variant": "4B",
+    "status": "verified_against_transfermarkt_as_of_2026-12-07",
+    "source": "Transfermarkt",
+    "cutoff": "2026-12-07",
+    "verified": "Checked by Claude 7 Dec 2026 against Transfermarkt record arrivals/departures pages; tie-breaks use Transfermarkt season labels, not exact dates"
+  }
+}
