@@ -40,7 +40,7 @@ export default async function handler(req, res) {
       if (!data) return "";
       const num = puzzleNumber(date, club);
       return `
-        <li><a href="/${club}?date=${date}">Puzzle #${num} &mdash; ${esc(formatDate(date))}: ${esc(capitalize(data.question))}?</a></li>`;
+        <li><a href="/${club}?date=${date}">Puzzle #${num} &middot; ${esc(formatDate(date))}</a></li>`;
     }));
     const itemsHtml = items.filter(Boolean).join("");
     if (!itemsHtml) return "";
