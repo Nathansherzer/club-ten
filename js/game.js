@@ -736,13 +736,13 @@ async function revealUnfound() {
 }
 
 const RIVALS = {
-  'arsenal':           { club: 'tottenham',          label: 'Spurs' },
-  'chelsea':           { club: 'arsenal',             label: 'Arsenal' },
+  'arsenal':           { club: 'aston-villa',         label: 'Aston Villa' },
+  'chelsea':           { club: 'aston-villa',         label: 'Aston Villa' },
   'liverpool':         { club: 'manchester-united',   label: 'Man United' },
-  'manchester-city':   { club: 'manchester-united',   label: 'Man United' },
-  'manchester-united': { club: 'liverpool',           label: 'Liverpool' },
+  'manchester-city':   { club: 'aston-villa',         label: 'Aston Villa' },
+  'manchester-united': { club: 'aston-villa',         label: 'Aston Villa' },
   'tottenham':         { club: 'west-ham',            label: 'West Ham' },
-  'newcastle':         { club: 'liverpool',           label: 'Liverpool' },
+  'newcastle':         { club: 'manchester-united',   label: 'Man United' },
   'west-ham':          { club: 'tottenham',           label: 'Spurs' },
   'everton':           { club: 'liverpool',           label: 'Liverpool' },
   'aston-villa':       { club: 'manchester-united',   label: 'Man United' }
