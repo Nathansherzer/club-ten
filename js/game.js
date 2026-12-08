@@ -403,7 +403,7 @@ function buildGameBoard() {
 async function loadPuzzleNav() {
   let past;
   try {
-    const res  = await fetch('/api/archive');
+    const res  = await fetch('/api/archive?club=' + encodeURIComponent(club));
     const json = await res.json();
     past = (json.puzzles || []).slice(0, 10);
   } catch { return; }

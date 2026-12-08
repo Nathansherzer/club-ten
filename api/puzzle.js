@@ -121,7 +121,7 @@ export default async function handler(req, res) {
     placeholder: data.placeholder,
     type:        data.type || "players",
     isBackup,
-    puzzleNumber: puzzleNumber(servedDate),
+    puzzleNumber: puzzleNumber(servedDate, club),
     total:       data.answers.length
   });
 

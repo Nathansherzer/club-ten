@@ -122,7 +122,7 @@ export default async function handler(req, res) {
       )
       .replace(`<link rel="canonical"`, `<meta name="robots" content="noindex,follow">\n  <link rel="canonical"`);
   } else {
-    const num          = puzzleNumber(servedDate);
+    const num          = puzzleNumber(servedDate, club);
     const question     = data.question;
     const capQuestion  = capitalize(question);
     const clubShort    = data.clubShort || CLUB_NAMES[club];

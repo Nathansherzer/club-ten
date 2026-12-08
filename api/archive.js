@@ -11,7 +11,7 @@
 
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
-import { londonToday, puzzleNumber, recentArchiveDates } from "../lib/puzzle-meta.js";
+import { londonToday, puzzleNumber, recentArchiveDates, loadPuzzle, VALID_CLUBS } from "../lib/puzzle-meta.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -21,9 +21,19 @@ export default async function handler(req, res) {
   }
 
   const today = londonToday();
-  const dates = await recentArchiveDates(ROOT, today);
+  let dates = await recentArchiveDates(ROOT, today);
 
-  const puzzles = dates.map(date => ({ date, puzzleNumber: puzzleNumber(date) }));
+  // Optional ?club=: only list dates on which that club actually has a
+  // puzzle, so a club added later (e.g. Newcastle) shows no navigation to
+  // dates before it launched, and numbers its own puzzles from #1.
+  const club = req.query && req.query.club;
+  if (club) {
+    if (!VALID_CLUBS.has(club)) return res.status(400).json({ error: "Unknown club." });
+    const has = await Promise.all(dates.map(async d => !!(await loadPuzzle(ROOT, club, d))));
+    dates = dates.filter((_, i) => has[i]);
+  }
+
+  const puzzles = dates.map(date => ({ date, puzzleNumber: puzzleNumber(date, club) }));
 
   res.setHeader("Cache-Control", "public, max-age=3600");
   return res.status(200).json({ puzzles });

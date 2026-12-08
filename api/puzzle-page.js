@@ -40,7 +40,7 @@ export default async function handler(req, res) {
 
   const clubName  = CLUB_NAMES[club];
   const colour    = CLUB_COLOURS[club];
-  const num       = puzzleNumber(date);
+  const num       = puzzleNumber(date, club);
   const question  = capitalize(data.question);
   const note      = data.note || "";
 

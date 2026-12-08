@@ -115,9 +115,6 @@
     <a href="/about">About</a>
     <a href="/privacy">Privacy</a>
     <a href="/contact">Contact</a>
-    <a href="/west-ham">West Ham</a>
-    <a href="/everton">Everton</a>
-    <a href="/aston-villa">Aston Villa</a>
     <a href="#" onclick="if (typeof window.admiral === 'function') { try { window.admiral('show', 'cmp.main'); } catch (e) {} } return false;">Cookie settings</a>
   </nav>
 </div>
@@ -143,7 +140,7 @@ async function loadPuzzles() {
   listEl.innerHTML       = "";
 
   try {
-    const res  = await fetch("/api/archive");
+    const res  = await fetch("/api/archive?club=" + encodeURIComponent(select.value));
     const json = await res.json();
     puzzles = (json.puzzles || []).slice(0, 10);
   } catch {
@@ -187,8 +184,9 @@ function formatDate(iso) {
   });
 }
 
-// Re-render with new club links when the club changes (no re-fetch needed)
-select.addEventListener("change", renderList);
+// Reload the list when the club changes: a club added later has fewer past
+// puzzles (and its own numbering), so the list is per club.
+select.addEventListener("change", loadPuzzles);
 
 loadPuzzles();
 </script>

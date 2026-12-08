@@ -38,7 +38,7 @@ export default async function handler(req, res) {
     const items = await Promise.all(dates.map(async date => {
       const data = await loadPuzzle(ROOT, club, date);
       if (!data) return "";
-      const num = puzzleNumber(date);
+      const num = puzzleNumber(date, club);
       return `
         <li><a href="/${club}?date=${date}">Puzzle #${num} &mdash; ${esc(formatDate(date))}: ${esc(capitalize(data.question))}?</a></li>`;
     }));
