@@ -29,8 +29,9 @@ for (const f of readdirSync(dir).filter(n => n.endsWith(".html"))) {
     // picker button: after the LAST clubbtn anchor in the picker grid
     s = s.replace(/((?:^[ \t]*<a class="clubbtn" data-club="[^"]+" href="\/[^"]+">.*<\/a>\n)+)/m, (m) => m + btn((m.match(/^([ \t]*)/) || ["", "      "])[1]));
   }
+  // "Choose another club" links: only inside the club-switch-links block, never the footer nav.
   if (!s.includes(`<a href="/${slug}">`)) {
-    s = s.replace(/((?:^[ \t]*<a href="\/[a-z-]+">[^<]+<\/a>\n)+)/m, (m) => m + `${(m.match(/^([ \t]*)/) || ["", "        "])[1]}<a href="/${slug}">${label}</a>\n`);
+    s = s.replace(/(<div class="club-switch-links">\n)((?:[ \t]*<a href="\/[a-z-]+">[^<]+<\/a>\n)+)/, (m, open, links) => open + links + `${(links.match(/^([ \t]*)/) || ["", "        "])[1]}<a href="/${slug}">${label}</a>\n`);
   }
   if (f === "archive.html" && !s.includes(`<option value="${slug}">`)) {
     s = s.replace(/((?:^[ \t]*<option value="[a-z-]+">[^<]+<\/option>\n)+)/m, (m) => m + `${(m.match(/^([ \t]*)/) || ["", "      "])[1]}<option value="${slug}">${label}</option>\n`);
