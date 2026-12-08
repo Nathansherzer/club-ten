@@ -741,7 +741,7 @@ const RIVALS = {
   'liverpool':         { club: 'manchester-united',   label: 'Man United' },
   'manchester-city':   { club: 'manchester-united',   label: 'Man United' },
   'manchester-united': { club: 'liverpool',           label: 'Liverpool' },
-  'tottenham':         { club: 'arsenal',             label: 'Arsenal' },
+  'tottenham':         { club: 'west-ham',            label: 'West Ham' },
   'newcastle':         { club: 'liverpool',           label: 'Liverpool' },
   'west-ham':          { club: 'tottenham',           label: 'Spurs' },
   'everton':           { club: 'liverpool',           label: 'Liverpool' },
