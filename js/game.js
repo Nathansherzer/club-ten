@@ -738,7 +738,7 @@ async function revealUnfound() {
 const RIVALS = {
   'arsenal':           { club: 'aston-villa',         label: 'Aston Villa' },
   'chelsea':           { club: 'aston-villa',         label: 'Aston Villa' },
-  'liverpool':         { club: 'manchester-united',   label: 'Man United' },
+  'liverpool':         { club: 'everton',             label: 'Everton' },
   'manchester-city':   { club: 'aston-villa',         label: 'Aston Villa' },
   'manchester-united': { club: 'aston-villa',         label: 'Aston Villa' },
   'tottenham':         { club: 'west-ham',            label: 'West Ham' },
