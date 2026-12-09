@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-13",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 outfield players who were on the pitch for Arsenal at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Tottenham, 6 Dec 2026 · includes substitutes who finished the match · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jurriën Timber",
+      "detail": "",
+      "accept": [
+        "jurrien timber",
+        "timber"
+      ]
+    },
+    {
+      "display": "Ezri Konsa",
+      "detail": "",
+      "accept": [
+        "ezri konsa",
+        "konsa"
+      ]
+    },
+    {
+      "display": "Gabriel Magalhães",
+      "detail": "",
+      "accept": [
+        "gabriel magalhaes",
+        "gabriel",
+        "magalhaes"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Eberechi Eze",
+      "detail": "",
+      "accept": [
+        "eberechi eze",
+        "eze"
+      ]
+    },
+    {
+      "display": "Piero Hincapié",
+      "detail": "",
+      "accept": [
+        "piero hincapie",
+        "hincapie"
+      ]
+    },
+    {
+      "display": "Viktor Gyökeres",
+      "detail": "",
+      "accept": [
+        "viktor gyokeres",
+        "gyokeres"
+      ]
+    },
+    {
+      "display": "Mikel Merino",
+      "detail": "",
+      "accept": [
+        "mikel merino",
+        "merino"
+      ]
+    },
+    {
+      "display": "Max Dowman",
+      "detail": "",
+      "accept": [
+        "max dowman",
+        "dowman"
+      ]
+    },
+    {
+      "display": "Myles Lewis-Skelly",
+      "detail": "",
+      "accept": [
+        "myles lewisskelly",
+        "myles lewis skelly",
+        "lewis skelly",
+        "skelly",
+        "lewisskelly"
+      ]
+    }
+  ],
+  "editorial": {
+    "matchweek": 14,
+    "opponent": "Tottenham",
+    "matchDate": "6 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

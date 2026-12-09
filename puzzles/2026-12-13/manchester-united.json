@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-13",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 outfield players who were on the pitch for Man United at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Coventry City, 5 Dec 2026 · includes substitutes who finished the match · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Diogo Dalot",
+      "detail": "",
+      "accept": [
+        "diogo dalot",
+        "dalot"
+      ]
+    },
+    {
+      "display": "Andrey Santos",
+      "detail": "",
+      "accept": [
+        "andrey santos",
+        "santos"
+      ]
+    },
+    {
+      "display": "Youri Tielemans",
+      "detail": "",
+      "accept": [
+        "youri tielemans",
+        "tielemans"
+      ]
+    },
+    {
+      "display": "Bruno Fernandes",
+      "detail": "",
+      "accept": [
+        "bruno fernandes",
+        "fernandes"
+      ]
+    },
+    {
+      "display": "Mason Mount",
+      "detail": "",
+      "accept": [
+        "mason mount",
+        "mount"
+      ]
+    },
+    {
+      "display": "Matthijs de Ligt",
+      "detail": "",
+      "accept": [
+        "matthijs de ligt",
+        "de ligt",
+        "deligt",
+        "ligt"
+      ]
+    },
+    {
+      "display": "Ayden Heaven",
+      "detail": "",
+      "accept": [
+        "ayden heaven",
+        "heaven"
+      ]
+    },
+    {
+      "display": "Patrick Dorgu",
+      "detail": "",
+      "accept": [
+        "patrick dorgu",
+        "dorgu"
+      ]
+    },
+    {
+      "display": "Joshua Zirkzee",
+      "detail": "",
+      "accept": [
+        "joshua zirkzee",
+        "zirkzee"
+      ]
+    },
+    {
+      "display": "Noussair Mazraoui",
+      "detail": "",
+      "accept": [
+        "noussair mazraoui",
+        "mazraoui"
+      ]
+    }
+  ],
+  "editorial": {
+    "matchweek": 14,
+    "opponent": "Coventry City",
+    "matchDate": "5 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

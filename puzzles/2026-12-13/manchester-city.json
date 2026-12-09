@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-13",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 outfield players who were on the pitch for Man City at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Brentford, 5 Dec 2026 · includes substitutes who finished the match · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Matheus Nunes",
+      "detail": "",
+      "accept": [
+        "matheus nunes",
+        "nunes"
+      ]
+    },
+    {
+      "display": "Rúben Dias",
+      "detail": "",
+      "accept": [
+        "ruben dias",
+        "dias"
+      ]
+    },
+    {
+      "display": "Marc Guéhi",
+      "detail": "",
+      "accept": [
+        "marc guehi",
+        "guehi"
+      ]
+    },
+    {
+      "display": "Elliot Anderson",
+      "detail": "",
+      "accept": [
+        "elliot anderson",
+        "anderson"
+      ]
+    },
+    {
+      "display": "Erling Haaland",
+      "detail": "",
+      "accept": [
+        "erling haaland",
+        "haaland"
+      ]
+    },
+    {
+      "display": "Ayyoub Bouaddi",
+      "detail": "",
+      "accept": [
+        "ayyoub bouaddi",
+        "bouaddi"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "",
+      "accept": [
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "Jérémy Doku",
+      "detail": "",
+      "accept": [
+        "jeremy doku",
+        "doku"
+      ]
+    },
+    {
+      "display": "Joško Gvardiol",
+      "detail": "",
+      "accept": [
+        "josko gvardiol",
+        "gvardiol"
+      ]
+    },
+    {
+      "display": "Rayan Cherki",
+      "detail": "",
+      "accept": [
+        "rayan cherki",
+        "cherki"
+      ]
+    }
+  ],
+  "editorial": {
+    "matchweek": 14,
+    "opponent": "Brentford",
+    "matchDate": "5 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

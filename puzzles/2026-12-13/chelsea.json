@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-13",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 outfield players who were on the pitch for Chelsea at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Liverpool, 5 Dec 2026 · includes substitutes who finished the match · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Pep Chavarría",
+      "detail": "",
+      "accept": [
+        "pep chavarria",
+        "chavarria"
+      ]
+    },
+    {
+      "display": "Roméo Lavia",
+      "detail": "",
+      "accept": [
+        "romeo lavia",
+        "lavia"
+      ]
+    },
+    {
+      "display": "Josh Acheampong",
+      "detail": "",
+      "accept": [
+        "josh acheampong",
+        "acheampong"
+      ]
+    },
+    {
+      "display": "Levi Colwill",
+      "detail": "",
+      "accept": [
+        "levi colwill",
+        "colwill"
+      ]
+    },
+    {
+      "display": "Moisés Caicedo",
+      "detail": "",
+      "accept": [
+        "moises caicedo",
+        "caicedo"
+      ]
+    },
+    {
+      "display": "Morgan Rogers",
+      "detail": "",
+      "accept": [
+        "morgan rogers",
+        "rogers"
+      ]
+    },
+    {
+      "display": "Emmanuel Emegha",
+      "detail": "",
+      "accept": [
+        "emmanuel emegha",
+        "emegha"
+      ]
+    },
+    {
+      "display": "Malo Gusto",
+      "detail": "",
+      "accept": [
+        "malo gusto",
+        "gusto"
+      ]
+    },
+    {
+      "display": "Valentín Barco",
+      "detail": "",
+      "accept": [
+        "valentin barco",
+        "barco"
+      ]
+    },
+    {
+      "display": "Estêvão",
+      "detail": "",
+      "accept": [
+        "estevao",
+        "estevao willian"
+      ]
+    }
+  ],
+  "editorial": {
+    "matchweek": 14,
+    "opponent": "Liverpool",
+    "matchDate": "5 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

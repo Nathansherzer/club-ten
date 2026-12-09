@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-13",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 outfield players who were on the pitch for Spurs at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Arsenal, 6 Dec 2026 · includes substitutes who finished the match · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Pedro Porro",
+      "detail": "",
+      "accept": [
+        "pedro porro",
+        "porro"
+      ]
+    },
+    {
+      "display": "Andrew Robertson",
+      "detail": "",
+      "accept": [
+        "andrew robertson",
+        "robertson"
+      ]
+    },
+    {
+      "display": "Rodrigo Bentancur",
+      "detail": "",
+      "accept": [
+        "rodrigo bentancur",
+        "bentancur"
+      ]
+    },
+    {
+      "display": "Jan Paul van Hecke",
+      "detail": "",
+      "accept": [
+        "jan paul van hecke",
+        "van hecke",
+        "hecke",
+        "vanhecke"
+      ]
+    },
+    {
+      "display": "Micky van de Ven",
+      "detail": "",
+      "accept": [
+        "micky van de ven",
+        "van de ven",
+        "vandeven",
+        "de ven"
+      ]
+    },
+    {
+      "display": "Dominic Solanke",
+      "detail": "",
+      "accept": [
+        "dominic solanke",
+        "solanke"
+      ]
+    },
+    {
+      "display": "Lucas Bergvall",
+      "detail": "",
+      "accept": [
+        "lucas bergvall",
+        "bergvall"
+      ]
+    },
+    {
+      "display": "Dejan Kulusevski",
+      "detail": "",
+      "accept": [
+        "dejan kulusevski",
+        "kulusevski"
+      ]
+    },
+    {
+      "display": "Omar Marmoush",
+      "detail": "",
+      "accept": [
+        "omar marmoush",
+        "marmoush"
+      ]
+    },
+    {
+      "display": "Archie Gray",
+      "detail": "",
+      "accept": [
+        "archie gray",
+        "gray"
+      ]
+    }
+  ],
+  "editorial": {
+    "matchweek": 14,
+    "opponent": "Arsenal",
+    "matchDate": "6 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-13",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players who were on the pitch for Liverpool at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Chelsea, 5 Dec 2026 · includes substitutes who finished the match · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Milos Kerkez",
+      "detail": "",
+      "accept": [
+        "milos kerkez",
+        "kerkez"
+      ]
+    },
+    {
+      "display": "Jérémy Jacquet",
+      "detail": "",
+      "accept": [
+        "jeremy jacquet",
+        "jacquet"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "",
+      "accept": [
+        "virgil van dijk",
+        "van dijk",
+        "vandijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Víctor Muñoz",
+      "detail": "",
+      "accept": [
+        "victor munoz",
+        "munoz"
+      ]
+    },
+    {
+      "display": "Trey Nyoni",
+      "detail": "",
+      "accept": [
+        "trey nyoni",
+        "nyoni"
+      ]
+    },
+    {
+      "display": "Lewis Koumas",
+      "detail": "",
+      "accept": [
+        "lewis koumas",
+        "koumas"
+      ]
+    },
+    {
+      "display": "Joe Gomez",
+      "detail": "",
+      "accept": [
+        "joe gomez",
+        "gomez"
+      ]
+    },
+    {
+      "display": "Rio Ngumoha",
+      "detail": "",
+      "accept": [
+        "rio ngumoha",
+        "ngumoha"
+      ]
+    },
+    {
+      "display": "James McConnell",
+      "detail": "",
+      "accept": [
+        "james mcconnell",
+        "mcconnell"
+      ]
+    },
+    {
+      "display": "Alisson Becker",
+      "detail": "",
+      "accept": [
+        "alisson becker",
+        "alisson",
+        "becker"
+      ]
+    }
+  ],
+  "editorial": {
+    "matchweek": 14,
+    "opponent": "Chelsea",
+    "matchDate": "5 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}
