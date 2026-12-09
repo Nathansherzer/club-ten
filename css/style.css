@@ -881,3 +881,13 @@ a.clubbtn { text-decoration: none; }
 
 /* Highlighted bonus line under a question (puzzle field "bonus") */
 .question .question-bonus { display:block; margin-top:10px; font-size:0.92rem; font-weight:700; line-height:1.4; color:var(--gold); }
+
+/* Featured podcast block (club pages) */
+.podcast-block { text-align: center; }
+.podcast-sub { font-size: 0.9rem; margin: 6px 0; }
+.podcast-title { font-weight: 600; font-size: 0.95rem; margin: 8px 0 4px; }
+.podcast-play { position: relative; display: block; width: 100%; max-width: 560px; aspect-ratio: 16 / 9; margin: 10px auto 0; padding: 0; border: 0; border-radius: 12px; overflow: hidden; cursor: pointer; background: #000; }
+.podcast-play img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.podcast-icon { position: absolute; top: 50%; left: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(0,0,0,0.65); }
+.podcast-icon::after { content: ""; position: absolute; top: 20px; left: 26px; border-left: 20px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+.podcast-frame { display: block; width: 100%; max-width: 560px; aspect-ratio: 16 / 9; margin: 10px auto 0; border: 0; border-radius: 12px; }

@@ -52,7 +52,7 @@
     "api/blog-post.js":    { "includeFiles": "blog-src/**" },
     "api/home-page.js":    { "includeFiles": "{puzzles/**,templates/index.html}" },
     "api/archive-page.js": { "includeFiles": "{puzzles/**,templates/archive.html}" },
-    "api/club-page.js":    { "includeFiles": "{puzzles/**,templates/*.html}" }
+    "api/club-page.js":    { "includeFiles": "{puzzles/**,templates/*.html,data/podcasts.json}" }
   },
   "crons": [
     { "path": "/api/indexnow", "schedule": "5 0 * * *" }

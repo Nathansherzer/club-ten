@@ -24,6 +24,7 @@
 import { readFile } from "fs/promises";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
+import { podcastBlock } from "../lib/podcast.js";
 import {
   VALID_CLUBS, CLUB_NAMES,
   londonToday, puzzleNumber, capitalize, esc, loadPuzzle, loadTodayPuzzle,
@@ -173,6 +174,12 @@ export default async function handler(req, res) {
     if (isArchive || isBackup) {
       html = html.replace(`<link rel="canonical"`, `<meta name="robots" content="noindex,follow">\n  <link rel="canonical"`);
     }
+  }
+
+  // Featured podcast episode (data/podcasts.json), live page only.
+  if (!isArchive) {
+    const block = await podcastBlock(club, londonToday());
+    if (block) html = html.replace(`<section class="seo-section club-switch">`, block + `\n  <section class="seo-section club-switch">`);
   }
 
   // Same rationale as api/puzzle.js: today's page changes at London
