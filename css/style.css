@@ -891,3 +891,5 @@ a.clubbtn { text-decoration: none; }
 .podcast-icon { position: absolute; top: 50%; left: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(0,0,0,0.65); }
 .podcast-icon::after { content: ""; position: absolute; top: 20px; left: 26px; border-left: 20px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
 .podcast-frame { display: block; width: 100%; max-width: 560px; aspect-ratio: 16 / 9; margin: 10px auto 0; border: 0; border-radius: 12px; }
+.podcast-block a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.podcast-block a:hover { text-decoration-thickness: 2px; }
