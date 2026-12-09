@@ -3,99 +3,98 @@
   "club": "liverpool",
   "clubLabel": "Liverpool:",
   "clubShort": "Liverpool",
-  "question": "name the 10 players who were on the pitch for Liverpool at the final whistle of their Premier League Matchweek 14 fixture",
-  "note": "2026/27 season · vs Chelsea, 5 Dec 2026 · includes substitutes who finished the match · any order",
+  "question": "name the 10 non-English defenders with the most Premier League appearances for Liverpool",
+  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Milos Kerkez",
-      "detail": "",
+      "display": "Sami Hyypiä",
+      "detail": "318 appearances · Finland",
       "accept": [
-        "milos kerkez",
-        "kerkez"
+        "sami hyypia",
+        "hyypia"
       ]
     },
     {
-      "display": "Jérémy Jacquet",
-      "detail": "",
+      "display": "Andy Robertson",
+      "detail": "275 appearances · Scotland",
       "accept": [
-        "jeremy jacquet",
-        "jacquet"
+        "andy robertson",
+        "robertson",
+        "andrew robertson"
       ]
     },
     {
       "display": "Virgil van Dijk",
-      "detail": "",
+      "detail": "272 appearances · Netherlands",
       "accept": [
         "virgil van dijk",
+        "dijk",
         "van dijk",
-        "vandijk",
         "vvd"
       ]
     },
     {
-      "display": "Víctor Muñoz",
-      "detail": "",
+      "display": "Martin Škrtel",
+      "detail": "242 appearances · Slovakia",
       "accept": [
-        "victor munoz",
-        "munoz"
+        "martin skrtel",
+        "skrtel"
       ]
     },
     {
-      "display": "Trey Nyoni",
-      "detail": "",
+      "display": "John Arne Riise",
+      "detail": "234 appearances · Norway",
       "accept": [
-        "trey nyoni",
-        "nyoni"
+        "john arne riise",
+        "riise"
       ]
     },
     {
-      "display": "Lewis Koumas",
-      "detail": "",
+      "display": "Daniel Agger",
+      "detail": "175 appearances · Denmark",
       "accept": [
-        "lewis koumas",
-        "koumas"
+        "daniel agger",
+        "agger"
       ]
     },
     {
-      "display": "Joe Gomez",
-      "detail": "",
+      "display": "Joël Matip",
+      "detail": "150 appearances · Cameroon",
       "accept": [
-        "joe gomez",
-        "gomez"
+        "joel matip",
+        "matip"
       ]
     },
     {
-      "display": "Rio Ngumoha",
-      "detail": "",
+      "display": "Steve Finnan",
+      "detail": "145 appearances · Republic of Ireland",
       "accept": [
-        "rio ngumoha",
-        "ngumoha"
+        "steve finnan",
+        "finnan"
       ]
     },
     {
-      "display": "James McConnell",
-      "detail": "",
+      "display": "Stig Inge Bjørnebye",
+      "detail": "139 appearances · Norway",
       "accept": [
-        "james mcconnell",
-        "mcconnell"
+        "stig inge bjornebye",
+        "bjornebye"
       ]
     },
     {
-      "display": "Alisson Becker",
-      "detail": "",
+      "display": "Stéphane Henchoz",
+      "detail": "135 appearances · Switzerland",
       "accept": [
-        "alisson becker",
-        "alisson",
-        "becker"
+        "stephane henchoz",
+        "henchoz"
       ]
     }
   ],
   "editorial": {
-    "matchweek": 14,
-    "opponent": "Chelsea",
-    "matchDate": "5 Dec 2026",
-    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "Dejan Lovren | 131 | Croatia (editorial verification only, not an accepted answer)",
+    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
     "verified": "As stated in brief; not independently re-run by Claude"
   }
 }

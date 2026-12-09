@@ -3,96 +3,96 @@
   "club": "chelsea",
   "clubLabel": "Chelsea:",
   "clubShort": "Chelsea",
-  "question": "name the 10 non-English defenders with the most Premier League appearances for Chelsea",
-  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "question": "name the 10 outfield players who were on the pitch for Chelsea at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Liverpool, 5 Dec 2026 · includes substitutes who finished the match · any order",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "César Azpilicueta",
-      "detail": "349 appearances · Spain",
+      "display": "Pep Chavarría",
+      "detail": "",
       "accept": [
-        "cesar azpilicueta",
-        "azpilicueta",
-        "dave"
+        "pep chavarria",
+        "chavarria"
       ]
     },
     {
-      "display": "Branislav Ivanović",
-      "detail": "261 appearances · Serbia",
+      "display": "Roméo Lavia",
+      "detail": "",
       "accept": [
-        "branislav ivanovic",
-        "ivanovic"
+        "romeo lavia",
+        "lavia"
       ]
     },
     {
-      "display": "Steve Clarke",
-      "detail": "167 appearances · Scotland",
+      "display": "Josh Acheampong",
+      "detail": "",
       "accept": [
-        "steve clarke",
-        "clarke"
+        "josh acheampong",
+        "acheampong"
       ]
     },
     {
-      "display": "David Luiz",
-      "detail": "160 appearances · Brazil",
+      "display": "Levi Colwill",
+      "detail": "",
       "accept": [
-        "david luiz",
-        "luiz"
+        "levi colwill",
+        "colwill"
       ]
     },
     {
-      "display": "William Gallas",
-      "detail": "159 appearances · France",
+      "display": "Moisés Caicedo",
+      "detail": "",
       "accept": [
-        "william gallas",
-        "gallas"
+        "moises caicedo",
+        "caicedo"
       ]
     },
     {
-      "display": "Marcel Desailly",
-      "detail": "158 appearances · France",
+      "display": "Morgan Rogers",
+      "detail": "",
       "accept": [
-        "marcel desailly",
-        "desailly"
+        "morgan rogers",
+        "rogers"
       ]
     },
     {
-      "display": "Frank Sinclair",
-      "detail": "157 appearances · Jamaica",
+      "display": "Emmanuel Emegha",
+      "detail": "",
       "accept": [
-        "frank sinclair",
-        "sinclair"
+        "emmanuel emegha",
+        "emegha"
       ]
     },
     {
-      "display": "Marcos Alonso",
-      "detail": "154 appearances · Spain",
+      "display": "Malo Gusto",
+      "detail": "",
       "accept": [
-        "marcos alonso",
-        "alonso"
+        "malo gusto",
+        "gusto"
       ]
     },
     {
-      "display": "Dan Petrescu",
-      "detail": "150 appearances · Romania",
+      "display": "Valentín Barco",
+      "detail": "",
       "accept": [
-        "dan petrescu",
-        "petrescu"
+        "valentin barco",
+        "barco"
       ]
     },
     {
-      "display": "Frank Leboeuf",
-      "detail": "144 appearances · France",
+      "display": "Estêvão",
+      "detail": "",
       "accept": [
-        "frank leboeuf",
-        "leboeuf"
+        "estevao",
+        "estevao willian"
       ]
     }
   ],
   "editorial": {
-    "cutoff": "End of 2025/26",
-    "eleventhPlaceCheck": "Paulo Ferreira | 141 | Portugal (editorial verification only, not an accepted answer)",
-    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "matchweek": 14,
+    "opponent": "Liverpool",
+    "matchDate": "5 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
     "verified": "As stated in brief; not independently re-run by Claude"
   }
 }

@@ -3,97 +3,100 @@
   "club": "arsenal",
   "clubLabel": "Arsenal:",
   "clubShort": "Arsenal",
-  "question": "name the 10 non-English defenders with the most Premier League appearances for Arsenal",
-  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "question": "name the 10 outfield players who were on the pitch for Arsenal at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Tottenham, 6 Dec 2026 · includes substitutes who finished the match · any order",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Laurent Koscielny",
-      "detail": "255 appearances · France",
+      "display": "Jurriën Timber",
+      "detail": "",
       "accept": [
-        "laurent koscielny",
-        "koscielny"
+        "jurrien timber",
+        "timber"
       ]
     },
     {
-      "display": "Kolo Touré",
-      "detail": "225 appearances · Ivory Coast",
+      "display": "Ezri Konsa",
+      "detail": "",
       "accept": [
-        "kolo toure",
-        "toure"
-      ]
-    },
-    {
-      "display": "Bacary Sagna",
-      "detail": "213 appearances · France",
-      "accept": [
-        "bacary sagna",
-        "sagna"
+        "ezri konsa",
+        "konsa"
       ]
     },
     {
       "display": "Gabriel Magalhães",
-      "detail": "192 appearances · Brazil",
+      "detail": "",
       "accept": [
         "gabriel magalhaes",
-        "magalhaes",
-        "gabriel"
+        "gabriel",
+        "magalhaes"
       ]
     },
     {
-      "display": "Nacho Monreal",
-      "detail": "187 appearances · Spain",
+      "display": "Declan Rice",
+      "detail": "",
       "accept": [
-        "nacho monreal",
-        "monreal"
+        "declan rice",
+        "rice"
       ]
     },
     {
-      "display": "Gaël Clichy",
-      "detail": "187 appearances · France",
+      "display": "Eberechi Eze",
+      "detail": "",
       "accept": [
-        "gael clichy",
-        "clichy"
+        "eberechi eze",
+        "eze"
       ]
     },
     {
-      "display": "Héctor Bellerín",
-      "detail": "183 appearances · Spain",
+      "display": "Piero Hincapié",
+      "detail": "",
       "accept": [
-        "hector bellerin",
-        "bellerin"
+        "piero hincapie",
+        "hincapie"
       ]
     },
     {
-      "display": "Lauren",
-      "detail": "159 appearances · Cameroon",
+      "display": "Viktor Gyökeres",
+      "detail": "",
       "accept": [
-        "lauren",
-        "laureano bisanetame mayer"
+        "viktor gyokeres",
+        "gyokeres"
       ]
     },
     {
-      "display": "Per Mertesacker",
-      "detail": "156 appearances · Germany",
+      "display": "Mikel Merino",
+      "detail": "",
       "accept": [
-        "per mertesacker",
-        "mertesacker"
+        "mikel merino",
+        "merino"
       ]
     },
     {
-      "display": "Emmanuel Eboué",
-      "detail": "132 appearances · Ivory Coast",
+      "display": "Max Dowman",
+      "detail": "",
       "accept": [
-        "emmanuel eboue",
-        "eboue"
+        "max dowman",
+        "dowman"
+      ]
+    },
+    {
+      "display": "Myles Lewis-Skelly",
+      "detail": "",
+      "accept": [
+        "myles lewisskelly",
+        "myles lewis skelly",
+        "lewis skelly",
+        "skelly",
+        "lewisskelly"
       ]
     }
   ],
   "editorial": {
-    "cutoff": "End of 2025/26",
-    "eleventhPlaceCheck": "William Saliba | 131 | France (editorial verification only, not an accepted answer)",
-    "tieBreak": "Nacho Monreal 169 starts, Gaël Clichy 168",
-    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "matchweek": 14,
+    "opponent": "Tottenham",
+    "matchDate": "6 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
     "verified": "As stated in brief; not independently re-run by Claude"
   }
 }
