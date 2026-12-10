@@ -44,7 +44,7 @@ export const UPDATED = {
   "tottenham-manchester-city-penalty-misses": "2026-11-10",
   "premier-league-points-deductions-history": "2026-10-01",
   "brazilian-players-premier-league":      "2026-12-10",
-  "dutch-players-premier-league":          "2026-11-10",
+  "dutch-players-premier-league":          "2026-12-10",
   "academy-graduates-premier-league":      "2026-11-10",
   "club-captains-premier-league":          "2026-11-10",
   "player-of-the-month-premier-league":      "2026-09-01",
