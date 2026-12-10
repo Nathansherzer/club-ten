@@ -51,7 +51,7 @@
     "api/sitemap.js":      { "includeFiles": "puzzles/**" },
     "api/blog-post.js":    { "includeFiles": "blog-src/**" },
     "api/home-page.js":    { "includeFiles": "{puzzles/**,templates/index.html}" },
-    "api/archive-page.js": { "includeFiles": "{puzzles/**,templates/archive.html}" },
+    "api/archive-page.js": { "includeFiles": "{puzzles/**,templates/archive.html,blog/index.html}" },
     "api/club-page.js":    { "includeFiles": "{puzzles/**,templates/*.html}" }
   },
   "crons": [
