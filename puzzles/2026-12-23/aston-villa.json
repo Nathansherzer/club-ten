@@ -88,6 +88,6 @@
     "questionNumber": 25,
     "status": "code_prepared_pending_external_verification",
     "cutoff": "2026-12-05",
-    "verified": "Recomputed from player_matches; matches draft. Lukaku 10th/11th (Man City v Crystal Palace, both 4 goals/8 apps) separated by most recent goal. Watkins left Villa 30 Aug 2026, no 2026/27 goals."
+    "verified": "Audited by external agent 10 Dec 2026: all four boards match (see audit PDF)."
   }
 }

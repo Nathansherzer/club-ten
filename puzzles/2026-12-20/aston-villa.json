@@ -4,7 +4,7 @@
   "clubLabel": "Aston Villa:",
   "clubShort": "Aston Villa",
   "question": "name the 10 opposition players who have scored the most Premier League goals against Aston Villa",
-  "note": "Premier League only · Through 5 Dec 2026 · Own goals excluded · Ties by fewer appearances against the club",
+  "note": "Premier League only · Through 5 Dec 2026 · Own goals excluded · Ties by fewer appearances against the club, then fewer Premier League minutes against the club",
   "placeholder": "Type a player's name…",
   "answers": [
     {
@@ -95,6 +95,6 @@
     "questionNumber": 24,
     "status": "code_prepared_pending_external_verification",
     "cutoff": "2026-12-05",
-    "verified": "Recomputed from player_matches plus 2026/27 goals; matches draft. Boundary ties resolved by appearances (Newcastle 9th/10th Calvert-Lewin/Sterling; Villa 10th Salah over Les Ferdinand 16 apps)."
+    "verified": "Audited by external agent 10 Dec 2026: all four boards reproduce; Everton 10th (Ian Wright v Chris Armstrong, 8 goals and 11 apps each) needs the minutes tiebreak (791 v 857 minutes)."
   }
 }

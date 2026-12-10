@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the last 10 different players assigned Everton's No. 9 shirt in the Premier League squad-number era",
+  "note": "Since 1993/94 · Official first-team squad numbers, Championship seasons included · Through 5 Dec 2026 · Assigned, not necessarily worn · Ranked by most recent assignment",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Beto",
+      "detail": "2025/26–2026/27",
+      "accept": [
+        "beto"
+      ]
+    },
+    {
+      "display": "Dominic Calvert-Lewin",
+      "detail": "2019/20–2024/25",
+      "accept": [
+        "dominic calvert-lewin",
+        "lewin"
+      ]
+    },
+    {
+      "display": "Sandro Ramírez",
+      "detail": "2017/18–2018/19",
+      "accept": [
+        "sandro ramírez",
+        "ramírez"
+      ]
+    },
+    {
+      "display": "Arouna Koné",
+      "detail": "2013/14–2016/17",
+      "accept": [
+        "arouna koné",
+        "koné"
+      ]
+    },
+    {
+      "display": "Landon Donovan",
+      "detail": "2009/10 and 2011/12",
+      "accept": [
+        "landon donovan",
+        "donovan"
+      ]
+    },
+    {
+      "display": "Louis Saha",
+      "detail": "2008/09",
+      "accept": [
+        "louis saha",
+        "saha"
+      ]
+    },
+    {
+      "display": "James Beattie",
+      "detail": "2006/07",
+      "accept": [
+        "james beattie",
+        "beattie"
+      ]
+    },
+    {
+      "display": "Duncan Ferguson",
+      "detail": "1994/95–1998/99 and 2005/06",
+      "accept": [
+        "duncan ferguson",
+        "ferguson"
+      ]
+    },
+    {
+      "display": "Kevin Campbell",
+      "detail": "1998/99–2004/05",
+      "accept": [
+        "kevin campbell",
+        "campbell"
+      ]
+    },
+    {
+      "display": "Tony Cottee",
+      "detail": "1993/94–1994/95",
+      "accept": [
+        "tony cottee",
+        "cottee"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 29,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Audited by external agent 10 Dec 2026: all 40 names supported; seasons taken from the audit's display key (page 12). Boundary: Newcastle #11 Andy Cole, West Ham #11 Jobi McAnuff (2004/05, before Taricco), Villa #11 Stephen Ireland, Everton has only ten distinct holders."
+  }
+}

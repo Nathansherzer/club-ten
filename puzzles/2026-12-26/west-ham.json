@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the last 10 different players assigned West Ham United's No. 9 shirt in the Premier League squad-number era",
+  "note": "Since 1993/94 · Official first-team squad numbers, Championship seasons included · Through 5 Dec 2026 · Assigned, not necessarily worn · Ranked by most recent assignment",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Joël Piroe",
+      "detail": "2026/27",
+      "accept": [
+        "joël piroe",
+        "piroe"
+      ]
+    },
+    {
+      "display": "Callum Wilson",
+      "detail": "2025/26",
+      "accept": [
+        "callum wilson",
+        "wilson"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "2021/22–2024/25",
+      "accept": [
+        "michail antonio",
+        "antonio"
+      ]
+    },
+    {
+      "display": "Saïd Benrahma",
+      "detail": "2020/21",
+      "accept": [
+        "saïd benrahma",
+        "benrahma"
+      ]
+    },
+    {
+      "display": "Javier Hernández",
+      "detail": "2019/20",
+      "accept": [
+        "javier hernández",
+        "hernández"
+      ]
+    },
+    {
+      "display": "Andy Carroll",
+      "detail": "2013/14–2018/19",
+      "accept": [
+        "andy carroll",
+        "carroll"
+      ]
+    },
+    {
+      "display": "Carlton Cole",
+      "detail": "2010/11–2012/13",
+      "accept": [
+        "carlton cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Ilan",
+      "detail": "2009/10",
+      "accept": [
+        "ilan"
+      ]
+    },
+    {
+      "display": "Dean Ashton",
+      "detail": "2005/06–2008/09",
+      "accept": [
+        "dean ashton",
+        "ashton"
+      ]
+    },
+    {
+      "display": "Mauricio Taricco",
+      "detail": "2004/05",
+      "accept": [
+        "mauricio taricco",
+        "taricco"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 29,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Audited by external agent 10 Dec 2026: all 40 names supported; seasons taken from the audit's display key (page 12). Boundary: Newcastle #11 Andy Cole, West Ham #11 Jobi McAnuff (2004/05, before Taricco), Villa #11 Stephen Ireland, Everton has only ten distinct holders."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the last 10 different players assigned Newcastle United's No. 9 shirt in the Premier League squad-number era",
+  "note": "Since 1993/94 · Official first-team squad numbers, Championship seasons included · Through 5 Dec 2026 · Assigned, not necessarily worn · Ranked by most recent assignment",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Yoane Wissa",
+      "detail": "2025/26–2026/27",
+      "accept": [
+        "yoane wissa",
+        "wissa"
+      ]
+    },
+    {
+      "display": "Callum Wilson",
+      "detail": "2021/22–2024/25",
+      "accept": [
+        "callum wilson",
+        "wilson"
+      ]
+    },
+    {
+      "display": "Joelinton",
+      "detail": "2019/20–2020/21",
+      "accept": [
+        "joelinton"
+      ]
+    },
+    {
+      "display": "Salomón Rondón",
+      "detail": "2018/19",
+      "accept": [
+        "salomón rondón",
+        "rondón"
+      ]
+    },
+    {
+      "display": "Dwight Gayle",
+      "detail": "2016/17–2017/18",
+      "accept": [
+        "dwight gayle",
+        "gayle"
+      ]
+    },
+    {
+      "display": "Papiss Cissé",
+      "detail": "2011/12–2015/16",
+      "accept": [
+        "papiss cissé",
+        "cissé"
+      ]
+    },
+    {
+      "display": "Andy Carroll",
+      "detail": "2010/11",
+      "accept": [
+        "andy carroll",
+        "carroll"
+      ]
+    },
+    {
+      "display": "Obafemi Martins",
+      "detail": "2006/07–2008/09",
+      "accept": [
+        "obafemi martins",
+        "martins"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "1996/97–2005/06",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "1995/96",
+      "accept": [
+        "les ferdinand",
+        "ferdinand"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 29,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Audited by external agent 10 Dec 2026: all 40 names supported; seasons taken from the audit's display key (page 12). Boundary: Newcastle #11 Andy Cole, West Ham #11 Jobi McAnuff (2004/05, before Taricco), Villa #11 Stephen Ireland, Everton has only ten distinct holders."
+  }
+}

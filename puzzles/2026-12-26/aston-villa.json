@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the last 10 different players assigned Aston Villa's No. 9 shirt in the Premier League squad-number era",
+  "note": "Since 1993/94 · Official first-team squad numbers, Championship seasons included · Through 5 Dec 2026 · Assigned, not necessarily worn · Ranked by most recent assignment",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Harvey Elliott",
+      "detail": "2025/26",
+      "accept": [
+        "harvey elliott",
+        "elliott"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "2024/25",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "Jhon Durán",
+      "detail": "2024/25",
+      "accept": [
+        "jhon durán",
+        "durán"
+      ]
+    },
+    {
+      "display": "Bertrand Traoré",
+      "detail": "2022/23–2023/24",
+      "accept": [
+        "bertrand traoré",
+        "traoré"
+      ]
+    },
+    {
+      "display": "Danny Ings",
+      "detail": "2022/23",
+      "accept": [
+        "danny ings",
+        "ings"
+      ]
+    },
+    {
+      "display": "Wesley",
+      "detail": "2019/20–2021/22",
+      "accept": [
+        "wesley"
+      ]
+    },
+    {
+      "display": "Scott Hogan",
+      "detail": "2016/17–2018/19",
+      "accept": [
+        "scott hogan",
+        "hogan"
+      ]
+    },
+    {
+      "display": "Scott Sinclair",
+      "detail": "2014/15–2015/16",
+      "accept": [
+        "scott sinclair",
+        "sinclair"
+      ]
+    },
+    {
+      "display": "Nicklas Helenius",
+      "detail": "2013/14",
+      "accept": [
+        "nicklas helenius",
+        "helenius"
+      ]
+    },
+    {
+      "display": "Darren Bent",
+      "detail": "2011/12–2012/13",
+      "accept": [
+        "darren bent",
+        "bent"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 29,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Audited by external agent 10 Dec 2026: all 40 names supported; seasons taken from the audit's display key (page 12). Boundary: Newcastle #11 Andy Cole, West Ham #11 Jobi McAnuff (2004/05, before Taricco), Villa #11 Stephen Ireland, Everton has only ten distinct holders."
+  }
+}

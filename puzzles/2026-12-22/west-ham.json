@@ -39,7 +39,7 @@
     },
     {
       "display": "Scott Parker",
-      "detail": "123 (108 + 15)",
+      "detail": "124 (109 + 15)",
       "accept": [
         "scott parker",
         "parker"
@@ -90,6 +90,6 @@
     "questionNumber": 27,
     "status": "code_prepared_pending_external_verification",
     "cutoff": "2026-12-05",
-    "verified": "Recomputed by player_id; matches draft. Carlton Cole West Ham 216 per Wikipedia and brief (dataset says 215). Keane 2026/27 apps (6 through 5 Dec) rely on whether he played on 6 Dec: confirm."
+    "verified": "Audited by external agent 10 Dec 2026: all names and order match; Scott Parker West Ham total corrected to 109 (124 combined). Everton boundary: Keane 236 and Garner 127 confirmed. Note for #11 on Newcastle/Spurs: Sandro Tonali 91 (79 + 12) now precedes Yedlin."
   }
 }

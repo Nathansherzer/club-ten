@@ -94,6 +94,6 @@
     "questionNumber": 28,
     "status": "code_prepared_pending_external_verification",
     "cutoff": "2026-12-05",
-    "verified": "Recomputed from player_seasons; matches draft. Abou (France U21 only) and Magassa (France youth) treated as French; Abou over Magassa on minutes (1,305 v 979)."
+    "verified": "Audited by external agent 10 Dec 2026: all four boards match (see audit PDF)."
   }
 }
