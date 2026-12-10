@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-21",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 French players with the most Premier League appearances for Everton",
+  "note": "Premier League only · Through 5 Dec 2026 · Senior international nationality, recognised football nationality if uncapped · Ties by most minutes",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Sylvain Distin",
+      "detail": "174 apps",
+      "accept": [
+        "sylvain distin",
+        "distin"
+      ]
+    },
+    {
+      "display": "Lucas Digne",
+      "detail": "113 apps",
+      "accept": [
+        "lucas digne",
+        "digne"
+      ]
+    },
+    {
+      "display": "Louis Saha",
+      "detail": "97 apps",
+      "accept": [
+        "louis saha",
+        "saha"
+      ]
+    },
+    {
+      "display": "Morgan Schneiderlin",
+      "detail": "73 apps",
+      "accept": [
+        "morgan schneiderlin",
+        "schneiderlin"
+      ]
+    },
+    {
+      "display": "Thierno Barry",
+      "detail": "51 apps",
+      "accept": [
+        "thierno barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Kurt Zouma",
+      "detail": "32 apps",
+      "accept": [
+        "kurt zouma",
+        "zouma"
+      ]
+    },
+    {
+      "display": "Olivier Dacourt",
+      "detail": "30 apps",
+      "accept": [
+        "olivier dacourt",
+        "dacourt"
+      ]
+    },
+    {
+      "display": "Neal Maupay",
+      "detail": "29 apps",
+      "accept": [
+        "neal maupay",
+        "maupay"
+      ]
+    },
+    {
+      "display": "Djibril Sidibé",
+      "detail": "25 apps",
+      "accept": [
+        "djibril sidibé",
+        "sidibé"
+      ]
+    },
+    {
+      "display": "Mickaël Madar",
+      "detail": "19 apps",
+      "accept": [
+        "mickaël madar",
+        "madar"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 28,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed from player_seasons; matches draft. Abou (France U21 only) and Magassa (France youth) treated as French; Abou over Magassa on minutes (1,305 v 979)."
+  }
+}

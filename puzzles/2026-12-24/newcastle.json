@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-24",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players who appeared in the most Premier League matches alongside Alan Shearer for Newcastle United",
+  "note": "Premier League only · Through 5 Dec 2026 · Both must appear in the match, unused substitutes excluded · Ties by matches started together",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Shay Given",
+      "detail": "240 matches",
+      "accept": [
+        "shay given",
+        "given"
+      ]
+    },
+    {
+      "display": "Gary Speed",
+      "detail": "184 matches",
+      "accept": [
+        "gary speed",
+        "speed"
+      ]
+    },
+    {
+      "display": "Aaron Hughes",
+      "detail": "169 matches",
+      "accept": [
+        "aaron hughes",
+        "hughes"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "168 matches",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Kieron Dyer",
+      "detail": "147 matches",
+      "accept": [
+        "kieron dyer",
+        "dyer"
+      ]
+    },
+    {
+      "display": "Rob Lee",
+      "detail": "120 matches",
+      "accept": [
+        "rob lee",
+        "lee",
+        "robert lee"
+      ]
+    },
+    {
+      "display": "Nikos Dabizas",
+      "detail": "116 matches",
+      "accept": [
+        "nikos dabizas",
+        "dabizas",
+        "nikolaos dabizas"
+      ]
+    },
+    {
+      "display": "Laurent Robert",
+      "detail": "116 matches",
+      "accept": [
+        "laurent robert",
+        "robert"
+      ]
+    },
+    {
+      "display": "Shola Ameobi",
+      "detail": "114 matches",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    },
+    {
+      "display": "Andy O'Brien",
+      "detail": "106 matches",
+      "accept": [
+        "andy o'brien",
+        "o'brien",
+        "andrew obrien"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 26,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed counting every appearance row; matches draft."
+  }
+}

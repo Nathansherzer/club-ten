@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-20",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 opposition players who have scored the most Premier League goals against Aston Villa",
+  "note": "Premier League only · Through 5 Dec 2026 · Own goals excluded · Ties by fewer appearances against the club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Wayne Rooney",
+      "detail": "13 goals",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Frank Lampard",
+      "detail": "13 goals",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "Thierry Henry",
+      "detail": "12 goals",
+      "accept": [
+        "thierry henry",
+        "henry"
+      ]
+    },
+    {
+      "display": "Robbie Fowler",
+      "detail": "12 goals",
+      "accept": [
+        "robbie fowler",
+        "fowler"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "12 goals",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Steven Gerrard",
+      "detail": "12 goals",
+      "accept": [
+        "steven gerrard",
+        "gerrard",
+        "steve gerrard"
+      ]
+    },
+    {
+      "display": "Sergio Agüero",
+      "detail": "9 goals",
+      "accept": [
+        "sergio agüero",
+        "agüero",
+        "kun aguero"
+      ]
+    },
+    {
+      "display": "Olivier Giroud",
+      "detail": "9 goals",
+      "accept": [
+        "olivier giroud",
+        "giroud"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "9 goals",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Mohamed Salah",
+      "detail": "9 goals",
+      "accept": [
+        "mohamed salah",
+        "salah",
+        "mo salah"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 24,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed from player_matches plus 2026/27 goals; matches draft. Boundary ties resolved by appearances (Newcastle 9th/10th Calvert-Lewin/Sterling; Villa 10th Salah over Les Ferdinand 16 apps)."
+  }
+}

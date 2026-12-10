@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-22",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players with the most combined Premier League appearances for Newcastle United and Tottenham Hotspur",
+  "note": "Premier League only · Through 5 Dec 2026 · Players must have played for both clubs · Only appearances for these two clubs count · Ties by most recent appearance for either club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Stephen Carr",
+      "detail": "304 (78 + 226)",
+      "accept": [
+        "stephen carr",
+        "carr"
+      ]
+    },
+    {
+      "display": "Jermaine Jenas",
+      "detail": "265 (110 + 155)",
+      "accept": [
+        "jermaine jenas",
+        "jenas"
+      ]
+    },
+    {
+      "display": "Sol Campbell",
+      "detail": "262 (7 + 255)",
+      "accept": [
+        "sol campbell",
+        "campbell"
+      ]
+    },
+    {
+      "display": "Moussa Sissoko",
+      "detail": "259 (118 + 141)",
+      "accept": [
+        "moussa sissoko",
+        "sissoko"
+      ]
+    },
+    {
+      "display": "Kieran Trippier",
+      "detail": "187 (118 + 69)",
+      "accept": [
+        "kieran trippier",
+        "trippier"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "186 (68 + 118)",
+      "accept": [
+        "les ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Danny Rose",
+      "detail": "167 (11 + 156)",
+      "accept": [
+        "danny rose",
+        "rose"
+      ]
+    },
+    {
+      "display": "Ruel Fox",
+      "detail": "164 (58 + 106)",
+      "accept": [
+        "ruel fox",
+        "fox"
+      ]
+    },
+    {
+      "display": "David Ginola",
+      "detail": "158 (58 + 100)",
+      "accept": [
+        "david ginola",
+        "ginola"
+      ]
+    },
+    {
+      "display": "Scott Parker",
+      "detail": "105 (55 + 50)",
+      "accept": [
+        "scott parker",
+        "parker"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 27,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed by player_id; matches draft. Carlton Cole West Ham 216 per Wikipedia and brief (dataset says 215). Keane 2026/27 apps (6 through 5 Dec) rely on whether he played on 6 Dec: confirm."
+  }
+}

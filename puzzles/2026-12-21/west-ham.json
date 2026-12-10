@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-21",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 French players with the most Premier League appearances for West Ham United",
+  "note": "Premier League only · Through 5 Dec 2026 · Senior international nationality, recognised football nationality if uncapped · Ties by most minutes",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alphonse Areola",
+      "detail": "83 apps",
+      "accept": [
+        "alphonse areola",
+        "areola"
+      ]
+    },
+    {
+      "display": "Kurt Zouma",
+      "detail": "82 apps",
+      "accept": [
+        "kurt zouma",
+        "zouma"
+      ]
+    },
+    {
+      "display": "Sébastien Schemmel",
+      "detail": "63 apps",
+      "accept": [
+        "sébastien schemmel",
+        "schemmel"
+      ]
+    },
+    {
+      "display": "Jean-Clair Todibo",
+      "detail": "50 apps",
+      "accept": [
+        "jean-clair todibo",
+        "todibo"
+      ]
+    },
+    {
+      "display": "Dimitri Payet",
+      "detail": "48 apps",
+      "accept": [
+        "dimitri payet",
+        "payet"
+      ]
+    },
+    {
+      "display": "Marc Keller",
+      "detail": "44 apps",
+      "accept": [
+        "marc keller",
+        "keller"
+      ]
+    },
+    {
+      "display": "Frédéric Piquionne",
+      "detail": "34 apps",
+      "accept": [
+        "frédéric piquionne",
+        "piquionne"
+      ]
+    },
+    {
+      "display": "Édouard Cissé",
+      "detail": "25 apps",
+      "accept": [
+        "édouard cissé",
+        "cissé"
+      ]
+    },
+    {
+      "display": "Morgan Amalfitano",
+      "detail": "24 apps",
+      "accept": [
+        "morgan amalfitano",
+        "amalfitano"
+      ]
+    },
+    {
+      "display": "Samassi Abou",
+      "detail": "22 apps",
+      "accept": [
+        "samassi abou",
+        "abou"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 28,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed from player_seasons; matches draft. Abou (France U21 only) and Magassa (France youth) treated as French; Abou over Magassa on minutes (1,305 v 979)."
+  }
+}

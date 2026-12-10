@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-24",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players who appeared in the most Premier League matches alongside Gabriel Agbonlahor for Aston Villa",
+  "note": "Premier League only · Through 5 Dec 2026 · Both must appear in the match, unused substitutes excluded · Ties by matches started together",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Stiliyan Petrov",
+      "detail": "168 matches",
+      "accept": [
+        "stiliyan petrov",
+        "petrov"
+      ]
+    },
+    {
+      "display": "Ashley Young",
+      "detail": "140 matches",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Gareth Barry",
+      "detail": "115 matches",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Brad Guzan",
+      "detail": "107 matches",
+      "accept": [
+        "brad guzan",
+        "guzan"
+      ]
+    },
+    {
+      "display": "John Carew",
+      "detail": "102 matches",
+      "accept": [
+        "john carew",
+        "carew"
+      ]
+    },
+    {
+      "display": "Brad Friedel",
+      "detail": "98 matches",
+      "accept": [
+        "brad friedel",
+        "friedel"
+      ]
+    },
+    {
+      "display": "Ciaran Clark",
+      "detail": "97 matches",
+      "accept": [
+        "ciaran clark",
+        "clark"
+      ]
+    },
+    {
+      "display": "Fabian Delph",
+      "detail": "94 matches",
+      "accept": [
+        "fabian delph",
+        "delph"
+      ]
+    },
+    {
+      "display": "Andreas Weimann",
+      "detail": "92 matches",
+      "accept": [
+        "andreas weimann",
+        "weimann"
+      ]
+    },
+    {
+      "display": "Nigel Reo-Coker",
+      "detail": "90 matches",
+      "accept": [
+        "nigel reo-coker",
+        "coker"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 26,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed counting every appearance row; matches draft."
+  }
+}

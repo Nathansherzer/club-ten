@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-25",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 outfield players who started for West Ham United against Fiorentina in the 2023 Europa Conference League final",
+  "note": "West Ham United 2-1 Fiorentina · 7 Jun 2023 · Starting XI only, goalkeeper excluded · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Vladimír Coufal",
+      "detail": "",
+      "accept": [
+        "vladimír coufal",
+        "coufal"
+      ]
+    },
+    {
+      "display": "Kurt Zouma",
+      "detail": "",
+      "accept": [
+        "kurt zouma",
+        "zouma"
+      ]
+    },
+    {
+      "display": "Nayef Aguerd",
+      "detail": "",
+      "accept": [
+        "nayef aguerd",
+        "aguerd"
+      ]
+    },
+    {
+      "display": "Emerson Palmieri",
+      "detail": "",
+      "accept": [
+        "emerson palmieri",
+        "palmieri"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "",
+      "accept": [
+        "tomáš souček",
+        "souček"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Jarrod Bowen",
+      "detail": "",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Lucas Paquetá",
+      "detail": "",
+      "accept": [
+        "lucas paquetá",
+        "paquetá"
+      ]
+    },
+    {
+      "display": "Saïd Benrahma",
+      "detail": "",
+      "accept": [
+        "saïd benrahma",
+        "benrahma"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "",
+      "accept": [
+        "michail antonio",
+        "antonio"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 30,
+    "status": "code_prepared_pending_external_verification",
+    "matchDate": "2023-06-07",
+    "result": "West Ham United 2-1 Fiorentina",
+    "source": "https://www.skysports.com/football/fiorentina-vs-west-ham-united/teams/481715",
+    "verified": "Starting XIs checked against Wikipedia final pages; match reports linked in brief not opened."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-25",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 outfield players who started for Everton against Manchester United in the 1995 FA Cup final",
+  "note": "Everton 1-0 Manchester United · 20 May 1995 · Starting XI only, goalkeeper excluded · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Gary Ablett",
+      "detail": "",
+      "accept": [
+        "gary ablett",
+        "ablett"
+      ]
+    },
+    {
+      "display": "Andy Hinchcliffe",
+      "detail": "",
+      "accept": [
+        "andy hinchcliffe",
+        "hinchcliffe"
+      ]
+    },
+    {
+      "display": "David Unsworth",
+      "detail": "",
+      "accept": [
+        "david unsworth",
+        "unsworth"
+      ]
+    },
+    {
+      "display": "Dave Watson",
+      "detail": "",
+      "accept": [
+        "dave watson",
+        "watson"
+      ]
+    },
+    {
+      "display": "Matt Jackson",
+      "detail": "",
+      "accept": [
+        "matt jackson",
+        "jackson"
+      ]
+    },
+    {
+      "display": "Barry Horne",
+      "detail": "",
+      "accept": [
+        "barry horne",
+        "horne"
+      ]
+    },
+    {
+      "display": "Anders Limpar",
+      "detail": "",
+      "accept": [
+        "anders limpar",
+        "limpar"
+      ]
+    },
+    {
+      "display": "Joe Parkinson",
+      "detail": "",
+      "accept": [
+        "joe parkinson",
+        "parkinson"
+      ]
+    },
+    {
+      "display": "Graham Stuart",
+      "detail": "",
+      "accept": [
+        "graham stuart",
+        "stuart"
+      ]
+    },
+    {
+      "display": "Paul Rideout",
+      "detail": "",
+      "accept": [
+        "paul rideout",
+        "rideout"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 30,
+    "status": "code_prepared_pending_external_verification",
+    "matchDate": "1995-05-20",
+    "result": "Everton 1-0 Manchester United",
+    "source": "https://www.11v11.com/matches/everton-v-manchester-united-20-may-1995-217049/",
+    "verified": "Starting XIs checked against Wikipedia final pages; match reports linked in brief not opened."
+  }
+}

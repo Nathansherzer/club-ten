@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-18",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 most recent different players sent off in a Premier League match for West Ham United",
+  "note": "Premier League only · Through 5 Dec 2026 · Straight reds and second yellows count, bench dismissals do not · Ranked by most recent dismissal, same day by later minute",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jean-Clair Todibo",
+      "detail": "31 Jan 2026",
+      "accept": [
+        "jean-clair todibo",
+        "todibo"
+      ]
+    },
+    {
+      "display": "Lucas Paquetá",
+      "detail": "30 Nov 2025",
+      "accept": [
+        "lucas paquetá",
+        "paquetá"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "13 Sep 2025",
+      "accept": [
+        "tomáš souček",
+        "souček"
+      ]
+    },
+    {
+      "display": "Konstantinos Mavropanos",
+      "detail": "18 Jan 2025",
+      "accept": [
+        "konstantinos mavropanos",
+        "mavropanos"
+      ]
+    },
+    {
+      "display": "Edson Álvarez",
+      "detail": "2 Nov 2024",
+      "accept": [
+        "edson álvarez",
+        "álvarez"
+      ]
+    },
+    {
+      "display": "Mohammed Kudus",
+      "detail": "19 Oct 2024",
+      "accept": [
+        "mohammed kudus",
+        "kudus"
+      ]
+    },
+    {
+      "display": "Kalvin Phillips",
+      "detail": "17 Feb 2024",
+      "accept": [
+        "kalvin phillips",
+        "phillips"
+      ]
+    },
+    {
+      "display": "Vladimír Coufal",
+      "detail": "21 Jan 2024",
+      "accept": [
+        "vladimír coufal",
+        "coufal"
+      ]
+    },
+    {
+      "display": "Nayef Aguerd",
+      "detail": "20 Aug 2023",
+      "accept": [
+        "nayef aguerd",
+        "aguerd"
+      ]
+    },
+    {
+      "display": "Craig Dawson",
+      "detail": "24 Apr 2022",
+      "accept": [
+        "craig dawson",
+        "dawson"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 21,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Computed from player_matches/team data through 2025/26 plus Wikipedia 2026/27 sendoffs; matches draft exactly. Dedić (Newcastle, 6 Dec) excluded: after cutoff."
+  }
+}

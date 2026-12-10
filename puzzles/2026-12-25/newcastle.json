@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-25",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 outfield players who started for Newcastle United against Liverpool in the 2025 League Cup final",
+  "note": "Newcastle United 2-1 Liverpool · 16 Mar 2025 · Starting XI only, goalkeeper excluded · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Kieran Trippier",
+      "detail": "",
+      "accept": [
+        "kieran trippier",
+        "trippier"
+      ]
+    },
+    {
+      "display": "Fabian Schär",
+      "detail": "",
+      "accept": [
+        "fabian schär",
+        "schär"
+      ]
+    },
+    {
+      "display": "Dan Burn",
+      "detail": "",
+      "accept": [
+        "dan burn",
+        "burn"
+      ]
+    },
+    {
+      "display": "Tino Livramento",
+      "detail": "",
+      "accept": [
+        "tino livramento",
+        "livramento"
+      ]
+    },
+    {
+      "display": "Sandro Tonali",
+      "detail": "",
+      "accept": [
+        "sandro tonali",
+        "tonali"
+      ]
+    },
+    {
+      "display": "Bruno Guimarães",
+      "detail": "",
+      "accept": [
+        "bruno guimarães",
+        "guimarães"
+      ]
+    },
+    {
+      "display": "Joelinton",
+      "detail": "",
+      "accept": [
+        "joelinton"
+      ]
+    },
+    {
+      "display": "Jacob Murphy",
+      "detail": "",
+      "accept": [
+        "jacob murphy",
+        "murphy"
+      ]
+    },
+    {
+      "display": "Harvey Barnes",
+      "detail": "",
+      "accept": [
+        "harvey barnes",
+        "barnes"
+      ]
+    },
+    {
+      "display": "Alexander Isak",
+      "detail": "",
+      "accept": [
+        "alexander isak",
+        "isak"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 30,
+    "status": "code_prepared_pending_external_verification",
+    "matchDate": "2025-03-16",
+    "result": "Newcastle United 2-1 Liverpool",
+    "source": "https://www.newcastleunited.com/en/news/team-news-magpies-unchanged-for-carabao-cup-final",
+    "verified": "Starting XIs checked against Wikipedia final pages; match reports linked in brief not opened."
+  }
+}

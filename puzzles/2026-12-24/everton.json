@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-24",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players who appeared in the most Premier League matches alongside Leighton Baines for Everton",
+  "note": "Premier League only · Through 5 Dec 2026 · Both must appear in the match, unused substitutes excluded · Ties by matches started together",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Tim Howard",
+      "detail": "262 matches",
+      "accept": [
+        "tim howard",
+        "howard"
+      ]
+    },
+    {
+      "display": "Phil Jagielka",
+      "detail": "252 matches",
+      "accept": [
+        "phil jagielka",
+        "jagielka"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "210 matches",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "Séamus Coleman",
+      "detail": "189 matches",
+      "accept": [
+        "séamus coleman",
+        "coleman"
+      ]
+    },
+    {
+      "display": "Sylvain Distin",
+      "detail": "161 matches",
+      "accept": [
+        "sylvain distin",
+        "distin"
+      ]
+    },
+    {
+      "display": "Steven Pienaar",
+      "detail": "160 matches",
+      "accept": [
+        "steven pienaar",
+        "pienaar"
+      ]
+    },
+    {
+      "display": "Phil Neville",
+      "detail": "147 matches",
+      "accept": [
+        "phil neville",
+        "neville"
+      ]
+    },
+    {
+      "display": "Marouane Fellaini",
+      "detail": "128 matches",
+      "accept": [
+        "marouane fellaini",
+        "fellaini"
+      ]
+    },
+    {
+      "display": "Kevin Mirallas",
+      "detail": "122 matches",
+      "accept": [
+        "kevin mirallas",
+        "mirallas"
+      ]
+    },
+    {
+      "display": "Tim Cahill",
+      "detail": "121 matches",
+      "accept": [
+        "tim cahill",
+        "cahill",
+        "timothy cahill"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 26,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed counting every appearance row; matches draft."
+  }
+}

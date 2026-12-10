@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-23",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 clubs Romelu Lukaku scored the most Premier League goals against while playing for Everton",
+  "note": "Premier League only · Through 5 Dec 2026 · Goals for Everton only · Ties by fewer appearances against the club, then most recent goal",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "West Ham United",
+      "detail": "7 goals",
+      "accept": [
+        "west ham",
+        "west ham united"
+      ]
+    },
+    {
+      "display": "Aston Villa",
+      "detail": "6 goals",
+      "accept": [
+        "aston villa",
+        "villa"
+      ]
+    },
+    {
+      "display": "Bournemouth",
+      "detail": "5 goals",
+      "accept": [
+        "bournemouth",
+        "afc bournemouth"
+      ]
+    },
+    {
+      "display": "Sunderland",
+      "detail": "5 goals",
+      "accept": [
+        "sunderland"
+      ]
+    },
+    {
+      "display": "Leicester City",
+      "detail": "4 goals",
+      "accept": [
+        "leicester",
+        "leicester city"
+      ]
+    },
+    {
+      "display": "Hull City",
+      "detail": "4 goals",
+      "accept": [
+        "hull",
+        "hull city"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "4 goals",
+      "accept": [
+        "southampton"
+      ]
+    },
+    {
+      "display": "Newcastle United",
+      "detail": "4 goals",
+      "accept": [
+        "newcastle",
+        "newcastle united"
+      ]
+    },
+    {
+      "display": "West Bromwich Albion",
+      "detail": "4 goals",
+      "accept": [
+        "west brom",
+        "west bromwich",
+        "west bromwich albion",
+        "wba"
+      ]
+    },
+    {
+      "display": "Manchester City",
+      "detail": "4 goals",
+      "accept": [
+        "man city",
+        "manchester city"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 25,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed from player_matches; matches draft. Lukaku 10th/11th (Man City v Crystal Palace, both 4 goals/8 apps) separated by most recent goal. Watkins left Villa 30 Aug 2026, no 2026/27 goals."
+  }
+}

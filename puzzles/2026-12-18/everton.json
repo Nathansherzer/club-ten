@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-18",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 most recent different players sent off in a Premier League match for Everton",
+  "note": "Premier League only · Through 5 Dec 2026 · Straight reds and second yellows count, bench dismissals do not · Ranked by most recent dismissal, same day by later minute",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "James Tarkowski",
+      "detail": "23 Nov 2026",
+      "accept": [
+        "james tarkowski",
+        "tarkowski"
+      ]
+    },
+    {
+      "display": "Jake O'Brien",
+      "detail": "10 Feb 2026",
+      "accept": [
+        "jake o'brien",
+        "o'brien",
+        "jake obrien"
+      ]
+    },
+    {
+      "display": "Jack Grealish",
+      "detail": "7 Jan 2026",
+      "accept": [
+        "jack grealish",
+        "grealish"
+      ]
+    },
+    {
+      "display": "Michael Keane",
+      "detail": "7 Jan 2026",
+      "accept": [
+        "michael keane",
+        "keane"
+      ]
+    },
+    {
+      "display": "Idrissa Gueye",
+      "detail": "24 Nov 2025",
+      "accept": [
+        "idrissa gueye",
+        "gueye",
+        "idrissa gana gueye",
+        "gana gueye"
+      ]
+    },
+    {
+      "display": "Abdoulaye Doucouré",
+      "detail": "12 Feb 2025",
+      "accept": [
+        "abdoulaye doucouré",
+        "doucouré"
+      ]
+    },
+    {
+      "display": "Ashley Young",
+      "detail": "17 Aug 2024",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Mason Holgate",
+      "detail": "22 Apr 2023",
+      "accept": [
+        "mason holgate",
+        "holgate"
+      ]
+    },
+    {
+      "display": "Salomón Rondón",
+      "detail": "15 May 2022",
+      "accept": [
+        "salomón rondón",
+        "rondón"
+      ]
+    },
+    {
+      "display": "Jarrad Branthwaite",
+      "detail": "15 May 2022",
+      "accept": [
+        "jarrad branthwaite",
+        "branthwaite"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 21,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Computed from player_matches/team data through 2025/26 plus Wikipedia 2026/27 sendoffs; matches draft exactly. Dedić (Newcastle, 6 Dec) excluded: after cutoff."
+  }
+}

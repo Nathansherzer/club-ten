@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-23",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 clubs Alan Shearer scored the most Premier League goals against while playing for Newcastle United",
+  "note": "Premier League only · Through 5 Dec 2026 · Goals for Newcastle United only · Ties by fewer appearances against the club, then most recent goal",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Leeds United",
+      "detail": "12 goals",
+      "accept": [
+        "leeds",
+        "leeds united"
+      ]
+    },
+    {
+      "display": "Middlesbrough",
+      "detail": "9 goals",
+      "accept": [
+        "middlesbrough",
+        "boro"
+      ]
+    },
+    {
+      "display": "Everton",
+      "detail": "9 goals",
+      "accept": [
+        "everton"
+      ]
+    },
+    {
+      "display": "Sheffield Wednesday",
+      "detail": "8 goals",
+      "accept": [
+        "sheffield wednesday",
+        "sheff wed",
+        "sheffield wed"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "8 goals",
+      "accept": [
+        "southampton"
+      ]
+    },
+    {
+      "display": "Coventry City",
+      "detail": "7 goals",
+      "accept": [
+        "coventry",
+        "coventry city"
+      ]
+    },
+    {
+      "display": "Blackburn Rovers",
+      "detail": "7 goals",
+      "accept": [
+        "blackburn",
+        "blackburn rovers"
+      ]
+    },
+    {
+      "display": "Tottenham Hotspur",
+      "detail": "7 goals",
+      "accept": [
+        "tottenham",
+        "spurs",
+        "tottenham hotspur"
+      ]
+    },
+    {
+      "display": "Aston Villa",
+      "detail": "7 goals",
+      "accept": [
+        "aston villa",
+        "villa"
+      ]
+    },
+    {
+      "display": "Manchester United",
+      "detail": "7 goals",
+      "accept": [
+        "man united",
+        "man utd",
+        "manchester utd",
+        "manchester united"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 25,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed from player_matches; matches draft. Lukaku 10th/11th (Man City v Crystal Palace, both 4 goals/8 apps) separated by most recent goal. Watkins left Villa 30 Aug 2026, no 2026/27 goals."
+  }
+}

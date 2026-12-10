@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-25",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 outfield players who started for Aston Villa against Bayern Munich in the 1982 European Cup final",
+  "note": "Aston Villa 1-0 Bayern Munich · 26 May 1982 · Starting XI only, goalkeeper excluded · any order",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Kenny Swain",
+      "detail": "",
+      "accept": [
+        "kenny swain",
+        "swain"
+      ]
+    },
+    {
+      "display": "Gary Williams",
+      "detail": "",
+      "accept": [
+        "gary williams",
+        "williams"
+      ]
+    },
+    {
+      "display": "Allan Evans",
+      "detail": "",
+      "accept": [
+        "allan evans",
+        "evans"
+      ]
+    },
+    {
+      "display": "Ken McNaught",
+      "detail": "",
+      "accept": [
+        "ken mcnaught",
+        "mcnaught"
+      ]
+    },
+    {
+      "display": "Des Bremner",
+      "detail": "",
+      "accept": [
+        "des bremner",
+        "bremner"
+      ]
+    },
+    {
+      "display": "Dennis Mortimer",
+      "detail": "",
+      "accept": [
+        "dennis mortimer",
+        "mortimer"
+      ]
+    },
+    {
+      "display": "Gordon Cowans",
+      "detail": "",
+      "accept": [
+        "gordon cowans",
+        "cowans"
+      ]
+    },
+    {
+      "display": "Tony Morley",
+      "detail": "",
+      "accept": [
+        "tony morley",
+        "morley"
+      ]
+    },
+    {
+      "display": "Gary Shaw",
+      "detail": "",
+      "accept": [
+        "gary shaw",
+        "shaw"
+      ]
+    },
+    {
+      "display": "Peter Withe",
+      "detail": "",
+      "accept": [
+        "peter withe",
+        "withe"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 30,
+    "status": "code_prepared_pending_external_verification",
+    "matchDate": "1982-05-26",
+    "result": "Aston Villa 1-0 Bayern Munich",
+    "source": "https://www.transfermarkt.co.uk/aston-villa-fc_fc-bayern-munique/index/spielbericht/1020824",
+    "verified": "Starting XIs checked against Wikipedia final pages; match reports linked in brief not opened."
+  }
+}

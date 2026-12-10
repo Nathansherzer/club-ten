@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-22",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players with the most combined Premier League appearances for West Ham United and Chelsea",
+  "note": "Premier League only · Through 5 Dec 2026 · Players must have played for both clubs · Only appearances for these two clubs count · Ties by most recent appearance for either club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Frank Lampard",
+      "detail": "577 (148 + 429)",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "Joe Cole",
+      "detail": "340 (157 + 183)",
+      "accept": [
+        "joe cole"
+      ]
+    },
+    {
+      "display": "Carlton Cole",
+      "detail": "241 (216 + 25)",
+      "accept": [
+        "carlton cole"
+      ]
+    },
+    {
+      "display": "Kurt Zouma",
+      "detail": "181 (82 + 99)",
+      "accept": [
+        "kurt zouma",
+        "zouma"
+      ]
+    },
+    {
+      "display": "Scott Parker",
+      "detail": "123 (108 + 15)",
+      "accept": [
+        "scott parker",
+        "parker"
+      ]
+    },
+    {
+      "display": "Emerson Palmieri",
+      "detail": "122 (89 + 33)",
+      "accept": [
+        "emerson palmieri",
+        "palmieri"
+      ]
+    },
+    {
+      "display": "Ian Pearce",
+      "detail": "119 (118 + 1)",
+      "accept": [
+        "ian pearce",
+        "pearce"
+      ]
+    },
+    {
+      "display": "Victor Moses",
+      "detail": "108 (21 + 87)",
+      "accept": [
+        "victor moses",
+        "moses"
+      ]
+    },
+    {
+      "display": "Scott Minto",
+      "detail": "105 (51 + 54)",
+      "accept": [
+        "scott minto",
+        "minto"
+      ]
+    },
+    {
+      "display": "Wayne Bridge",
+      "detail": "102 (15 + 87)",
+      "accept": [
+        "wayne bridge",
+        "bridge"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 27,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed by player_id; matches draft. Carlton Cole West Ham 216 per Wikipedia and brief (dataset says 215). Keane 2026/27 apps (6 through 5 Dec) rely on whether he played on 6 Dec: confirm."
+  }
+}

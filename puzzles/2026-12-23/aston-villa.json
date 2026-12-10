@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-23",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 clubs Ollie Watkins scored the most Premier League goals against while playing for Aston Villa",
+  "note": "Premier League only · Through 5 Dec 2026 · Goals for Aston Villa only · Ties by fewer appearances against the club, then most recent goal",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Brighton & Hove Albion",
+      "detail": "9 goals",
+      "accept": [
+        "brighton",
+        "brighton and hove albion",
+        "brighton & hove albion"
+      ]
+    },
+    {
+      "display": "Liverpool",
+      "detail": "8 goals",
+      "accept": [
+        "liverpool"
+      ]
+    },
+    {
+      "display": "Arsenal",
+      "detail": "7 goals",
+      "accept": [
+        "arsenal"
+      ]
+    },
+    {
+      "display": "Brentford",
+      "detail": "6 goals",
+      "accept": [
+        "brentford"
+      ]
+    },
+    {
+      "display": "Fulham",
+      "detail": "6 goals",
+      "accept": [
+        "fulham"
+      ]
+    },
+    {
+      "display": "Newcastle United",
+      "detail": "6 goals",
+      "accept": [
+        "newcastle",
+        "newcastle united"
+      ]
+    },
+    {
+      "display": "Everton",
+      "detail": "5 goals",
+      "accept": [
+        "everton"
+      ]
+    },
+    {
+      "display": "West Ham United",
+      "detail": "5 goals",
+      "accept": [
+        "west ham",
+        "west ham united"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "4 goals",
+      "accept": [
+        "southampton"
+      ]
+    },
+    {
+      "display": "Manchester City",
+      "detail": "4 goals",
+      "accept": [
+        "man city",
+        "manchester city"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 25,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed from player_matches; matches draft. Lukaku 10th/11th (Man City v Crystal Palace, both 4 goals/8 apps) separated by most recent goal. Watkins left Villa 30 Aug 2026, no 2026/27 goals."
+  }
+}

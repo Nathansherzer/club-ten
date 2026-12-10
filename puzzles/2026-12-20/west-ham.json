@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-20",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 opposition players who have scored the most Premier League goals against West Ham United",
+  "note": "Premier League only · Through 5 Dec 2026 · Own goals excluded · Ties by fewer appearances against the club",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Wayne Rooney",
+      "detail": "14 goals",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "13 goals",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Callum Wilson",
+      "detail": "12 goals",
+      "accept": [
+        "callum wilson",
+        "wilson"
+      ]
+    },
+    {
+      "display": "Erling Haaland",
+      "detail": "11 goals",
+      "accept": [
+        "erling haaland",
+        "haaland"
+      ]
+    },
+    {
+      "display": "Jimmy Floyd Hasselbaink",
+      "detail": "11 goals",
+      "accept": [
+        "jimmy floyd hasselbaink",
+        "hasselbaink",
+        "jimmy hasselbaink"
+      ]
+    },
+    {
+      "display": "Mohamed Salah",
+      "detail": "11 goals",
+      "accept": [
+        "mohamed salah",
+        "salah",
+        "mo salah"
+      ]
+    },
+    {
+      "display": "Andy Cole",
+      "detail": "11 goals",
+      "accept": [
+        "andy cole",
+        "cole",
+        "andrew cole"
+      ]
+    },
+    {
+      "display": "Harry Kane",
+      "detail": "11 goals",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "10 goals",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "9 goals",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 24,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed from player_matches plus 2026/27 goals; matches draft. Boundary ties resolved by appearances (Newcastle 9th/10th Calvert-Lewin/Sterling; Villa 10th Salah over Les Ferdinand 16 apps)."
+  }
+}

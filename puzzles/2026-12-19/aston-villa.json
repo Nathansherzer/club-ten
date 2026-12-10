@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-19",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 clubs Aston Villa have beaten most often in the Premier League",
+  "note": "Premier League only · Through 5 Dec 2026 · Home and away wins combined · Ties by better goal difference, then goals scored",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Everton",
+      "detail": "28 wins",
+      "accept": [
+        "everton"
+      ]
+    },
+    {
+      "display": "Tottenham Hotspur",
+      "detail": "21 wins",
+      "accept": [
+        "tottenham",
+        "spurs",
+        "tottenham hotspur"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "19 wins",
+      "accept": [
+        "southampton"
+      ]
+    },
+    {
+      "display": "Fulham",
+      "detail": "17 wins",
+      "accept": [
+        "fulham"
+      ]
+    },
+    {
+      "display": "West Ham United",
+      "detail": "17 wins",
+      "accept": [
+        "west ham",
+        "west ham united"
+      ]
+    },
+    {
+      "display": "Chelsea",
+      "detail": "17 wins",
+      "accept": [
+        "chelsea"
+      ]
+    },
+    {
+      "display": "Blackburn Rovers",
+      "detail": "15 wins",
+      "accept": [
+        "blackburn",
+        "blackburn rovers"
+      ]
+    },
+    {
+      "display": "Newcastle United",
+      "detail": "15 wins",
+      "accept": [
+        "newcastle",
+        "newcastle united"
+      ]
+    },
+    {
+      "display": "Middlesbrough",
+      "detail": "14 wins",
+      "accept": [
+        "middlesbrough",
+        "boro"
+      ]
+    },
+    {
+      "display": "Liverpool",
+      "detail": "14 wins",
+      "accept": [
+        "liverpool"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 23,
+    "status": "code_prepared_pending_external_verification",
+    "cutoff": "2026-12-05",
+    "verified": "Recomputed from team_matches through 2025/26 plus 2026/27 results. Differs from draft at three points: Newcastle 10th is Manchester United (13 wins, GD +25), not Middlesbrough; Everton 10th is Aston Villa (14, GD +26, GF 34), not Middlesbrough (14, GD +26, GF 30); West Ham 8th/9th are Aston Villa then Sunderland."
+  }
+}
