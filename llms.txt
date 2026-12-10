@@ -31,8 +31,5 @@ Club Ten is a club-specific take on the "tenaball" / "ten-a-ball" style of trivi
 
 ## Blog posts
 
-- [The Oldest Goal Scorers in Premier League History at Arsenal, Chelsea, Liverpool, Man City, Man United and Spurs](https://topclubten.com/blog/oldest-premier-league-goalscorers) (27 August 2026): the oldest player to score a Premier League goal for each Big Six club, ranked and verified against match reports.
-- [Dutch Players at the Premier League's Big Six: Appearances and Career Highlights](https://topclubten.com/blog/dutch-players-premier-league) (26 August 2026): Dutch players' Premier League appearance records, club by club.
-- [Most Expensive Premier League to Premier League Transfers of All Time](https://topclubten.com/blog/most-expensive-premier-league-transfers) (22 August 2026): every record-breaking domestic (PL-to-PL) transfer ranked by fee, club by club.
-- [Brazilian Players in the Premier League: Appearance Leaders at Every Big Six Club](https://topclubten.com/blog/brazilian-players-premier-league) (17 August 2026): Brazil's most-capped Premier League players, club by club.
-- [The All-Time European Goals Records at Arsenal, Chelsea, Liverpool, Man City, Man United and Spurs](https://topclubten.com/blog/premier-league-european-goals-records) (10 August 2026): who leads the European goals table for each Big Six club.
+- [Dutch Players in the Premier League: Most Appearances by Club](https://topclubten.com/blog/dutch-players-premier-league) (26 August 2026): Bergkamp's first touch and the Dutch players with the most Premier League appearances for each Big Six club.
+- [Brazilian Players in the Premier League: Most Appearances for Every Big Six Club](https://topclubten.com/blog/brazilian-players-premier-league) (17 August 2026): Brazil's most-capped Premier League players, club by club.

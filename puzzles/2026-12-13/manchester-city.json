@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 non-English defenders with the most Premier League appearances for Manchester City",
+  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Vincent Kompany",
+      "detail": "265 appearances · Belgium",
+      "accept": [
+        "vincent kompany",
+        "kompany"
+      ]
+    },
+    {
+      "display": "Richard Dunne",
+      "detail": "253 appearances · Republic of Ireland",
+      "accept": [
+        "richard dunne",
+        "dunne"
+      ]
+    },
+    {
+      "display": "Pablo Zabaleta",
+      "detail": "230 appearances · Argentina",
+      "accept": [
+        "pablo zabaleta",
+        "zabaleta"
+      ]
+    },
+    {
+      "display": "Sylvain Distin",
+      "detail": "178 appearances · France",
+      "accept": [
+        "sylvain distin",
+        "distin"
+      ]
+    },
+    {
+      "display": "Rúben Dias",
+      "detail": "170 appearances · Portugal",
+      "accept": [
+        "ruben dias",
+        "dias"
+      ]
+    },
+    {
+      "display": "Aleksandar Kolarov",
+      "detail": "165 appearances · Serbia",
+      "accept": [
+        "aleksandar kolarov",
+        "kolarov"
+      ]
+    },
+    {
+      "display": "Gaël Clichy",
+      "detail": "138 appearances · France",
+      "accept": [
+        "gael clichy",
+        "clichy"
+      ]
+    },
+    {
+      "display": "Nicolás Otamendi",
+      "detail": "136 appearances · Argentina",
+      "accept": [
+        "nicolas otamendi",
+        "otamendi"
+      ]
+    },
+    {
+      "display": "Sun Jihai",
+      "detail": "123 appearances · China",
+      "accept": [
+        "sun jihai",
+        "jihai sun",
+        "jihai"
+      ]
+    },
+    {
+      "display": "Jesús Navas",
+      "detail": "123 appearances · Spain",
+      "accept": [
+        "jesus navas",
+        "navas"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "Aymeric Laporte | 121 | Spain (editorial verification only, not an accepted answer)",
+    "tieBreak": "Sun Jihai 91 starts, Jesús Navas 77",
+    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

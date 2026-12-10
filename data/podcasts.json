@@ -9,5 +9,16 @@
         "title": "Scouts looking at GESSIME YASSINE? Burn CHALLENGES new signings! NUFC morning news!"
       }
     ]
+  },
+  "manchester-city": {
+    "show": "Esteemed Kompany",
+    "channelUrl": "https://www.youtube.com/@EsteemedKompany",
+    "episodes": [
+      {
+        "start": "2026-12-09",
+        "videoId": "ljMWBUVb_So",
+        "title": "Where's the spark gone, Man City? | Barcelona 2-1 Man City"
+      }
+    ]
   }
 }

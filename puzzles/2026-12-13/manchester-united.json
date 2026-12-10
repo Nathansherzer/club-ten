@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 non-English defenders with the most Premier League appearances for Manchester United",
+  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Denis Irwin",
+      "detail": "296 appearances · Republic of Ireland",
+      "accept": [
+        "denis irwin",
+        "irwin"
+      ]
+    },
+    {
+      "display": "Patrice Evra",
+      "detail": "273 appearances · France",
+      "accept": [
+        "patrice evra",
+        "evra"
+      ]
+    },
+    {
+      "display": "John O'Shea",
+      "detail": "256 appearances · Republic of Ireland",
+      "accept": [
+        "john oshea",
+        "oshea"
+      ]
+    },
+    {
+      "display": "Mikaël Silvestre",
+      "detail": "249 appearances · France",
+      "accept": [
+        "mikael silvestre",
+        "silvestre"
+      ]
+    },
+    {
+      "display": "Antonio Valencia",
+      "detail": "241 appearances · Ecuador",
+      "accept": [
+        "antonio valencia",
+        "valencia"
+      ]
+    },
+    {
+      "display": "Nemanja Vidić",
+      "detail": "211 appearances · Serbia",
+      "accept": [
+        "nemanja vidic",
+        "vidic"
+      ]
+    },
+    {
+      "display": "Victor Lindelöf",
+      "detail": "194 appearances · Sweden",
+      "accept": [
+        "victor lindelof",
+        "lindelof"
+      ]
+    },
+    {
+      "display": "Diogo Dalot",
+      "detail": "173 appearances · Portugal",
+      "accept": [
+        "diogo dalot",
+        "dalot"
+      ]
+    },
+    {
+      "display": "Jonny Evans",
+      "detail": "161 appearances · Northern Ireland",
+      "accept": [
+        "jonny evans",
+        "evans"
+      ]
+    },
+    {
+      "display": "Aaron Wan-Bissaka",
+      "detail": "130 appearances · DR Congo",
+      "accept": [
+        "aaron wanbissaka",
+        "aaron wan bissaka",
+        "wan bissaka",
+        "awb"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "Rafael | 109 | Brazil (editorial verification only, not an accepted answer)",
+    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

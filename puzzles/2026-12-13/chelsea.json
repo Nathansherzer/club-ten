@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-13",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 non-English defenders with the most Premier League appearances for Chelsea",
+  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "César Azpilicueta",
+      "detail": "349 appearances · Spain",
+      "accept": [
+        "cesar azpilicueta",
+        "azpilicueta",
+        "dave"
+      ]
+    },
+    {
+      "display": "Branislav Ivanović",
+      "detail": "261 appearances · Serbia",
+      "accept": [
+        "branislav ivanovic",
+        "ivanovic"
+      ]
+    },
+    {
+      "display": "Steve Clarke",
+      "detail": "167 appearances · Scotland",
+      "accept": [
+        "steve clarke",
+        "clarke"
+      ]
+    },
+    {
+      "display": "David Luiz",
+      "detail": "160 appearances · Brazil",
+      "accept": [
+        "david luiz",
+        "luiz"
+      ]
+    },
+    {
+      "display": "William Gallas",
+      "detail": "159 appearances · France",
+      "accept": [
+        "william gallas",
+        "gallas"
+      ]
+    },
+    {
+      "display": "Marcel Desailly",
+      "detail": "158 appearances · France",
+      "accept": [
+        "marcel desailly",
+        "desailly"
+      ]
+    },
+    {
+      "display": "Frank Sinclair",
+      "detail": "157 appearances · Jamaica",
+      "accept": [
+        "frank sinclair",
+        "sinclair"
+      ]
+    },
+    {
+      "display": "Marcos Alonso",
+      "detail": "154 appearances · Spain",
+      "accept": [
+        "marcos alonso",
+        "alonso"
+      ]
+    },
+    {
+      "display": "Dan Petrescu",
+      "detail": "150 appearances · Romania",
+      "accept": [
+        "dan petrescu",
+        "petrescu"
+      ]
+    },
+    {
+      "display": "Frank Leboeuf",
+      "detail": "144 appearances · France",
+      "accept": [
+        "frank leboeuf",
+        "leboeuf"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "Paulo Ferreira | 141 | Portugal (editorial verification only, not an accepted answer)",
+    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

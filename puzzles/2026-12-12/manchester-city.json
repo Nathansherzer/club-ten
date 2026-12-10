@@ -3,97 +3,96 @@
   "club": "manchester-city",
   "clubLabel": "Man City:",
   "clubShort": "Man City",
-  "question": "name the 10 non-English defenders with the most Premier League appearances for Manchester City",
-  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "question": "name the 10 outfield players who were on the pitch for Man City at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Brentford, 5 Dec 2026 · includes substitutes who finished the match · any order",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Vincent Kompany",
-      "detail": "265 appearances · Belgium",
+      "display": "Matheus Nunes",
+      "detail": "",
       "accept": [
-        "vincent kompany",
-        "kompany"
-      ]
-    },
-    {
-      "display": "Richard Dunne",
-      "detail": "253 appearances · Republic of Ireland",
-      "accept": [
-        "richard dunne",
-        "dunne"
-      ]
-    },
-    {
-      "display": "Pablo Zabaleta",
-      "detail": "230 appearances · Argentina",
-      "accept": [
-        "pablo zabaleta",
-        "zabaleta"
-      ]
-    },
-    {
-      "display": "Sylvain Distin",
-      "detail": "178 appearances · France",
-      "accept": [
-        "sylvain distin",
-        "distin"
+        "matheus nunes",
+        "nunes"
       ]
     },
     {
       "display": "Rúben Dias",
-      "detail": "170 appearances · Portugal",
+      "detail": "",
       "accept": [
         "ruben dias",
         "dias"
       ]
     },
     {
-      "display": "Aleksandar Kolarov",
-      "detail": "165 appearances · Serbia",
+      "display": "Marc Guéhi",
+      "detail": "",
       "accept": [
-        "aleksandar kolarov",
-        "kolarov"
+        "marc guehi",
+        "guehi"
       ]
     },
     {
-      "display": "Gaël Clichy",
-      "detail": "138 appearances · France",
+      "display": "Elliot Anderson",
+      "detail": "",
       "accept": [
-        "gael clichy",
-        "clichy"
+        "elliot anderson",
+        "anderson"
       ]
     },
     {
-      "display": "Nicolás Otamendi",
-      "detail": "136 appearances · Argentina",
+      "display": "Erling Haaland",
+      "detail": "",
       "accept": [
-        "nicolas otamendi",
-        "otamendi"
+        "erling haaland",
+        "haaland"
       ]
     },
     {
-      "display": "Sun Jihai",
-      "detail": "123 appearances · China",
+      "display": "Ayyoub Bouaddi",
+      "detail": "",
       "accept": [
-        "sun jihai",
-        "jihai sun",
-        "jihai"
+        "ayyoub bouaddi",
+        "bouaddi"
       ]
     },
     {
-      "display": "Jesús Navas",
-      "detail": "123 appearances · Spain",
+      "display": "Phil Foden",
+      "detail": "",
       "accept": [
-        "jesus navas",
-        "navas"
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "Jérémy Doku",
+      "detail": "",
+      "accept": [
+        "jeremy doku",
+        "doku"
+      ]
+    },
+    {
+      "display": "Joško Gvardiol",
+      "detail": "",
+      "accept": [
+        "josko gvardiol",
+        "gvardiol"
+      ]
+    },
+    {
+      "display": "Rayan Cherki",
+      "detail": "",
+      "accept": [
+        "rayan cherki",
+        "cherki"
       ]
     }
   ],
   "editorial": {
-    "cutoff": "End of 2025/26",
-    "eleventhPlaceCheck": "Aymeric Laporte | 121 | Spain (editorial verification only, not an accepted answer)",
-    "tieBreak": "Sun Jihai 91 starts, Jesús Navas 77",
-    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "matchweek": 14,
+    "opponent": "Brentford",
+    "matchDate": "5 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
     "verified": "As stated in brief; not independently re-run by Claude"
   }
 }

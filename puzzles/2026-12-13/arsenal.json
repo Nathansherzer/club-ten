@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 non-English defenders with the most Premier League appearances for Arsenal",
+  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Laurent Koscielny",
+      "detail": "255 appearances · France",
+      "accept": [
+        "laurent koscielny",
+        "koscielny"
+      ]
+    },
+    {
+      "display": "Kolo Touré",
+      "detail": "225 appearances · Ivory Coast",
+      "accept": [
+        "kolo toure",
+        "toure"
+      ]
+    },
+    {
+      "display": "Bacary Sagna",
+      "detail": "213 appearances · France",
+      "accept": [
+        "bacary sagna",
+        "sagna"
+      ]
+    },
+    {
+      "display": "Gabriel Magalhães",
+      "detail": "192 appearances · Brazil",
+      "accept": [
+        "gabriel magalhaes",
+        "magalhaes",
+        "gabriel"
+      ]
+    },
+    {
+      "display": "Nacho Monreal",
+      "detail": "187 appearances · Spain",
+      "accept": [
+        "nacho monreal",
+        "monreal"
+      ]
+    },
+    {
+      "display": "Gaël Clichy",
+      "detail": "187 appearances · France",
+      "accept": [
+        "gael clichy",
+        "clichy"
+      ]
+    },
+    {
+      "display": "Héctor Bellerín",
+      "detail": "183 appearances · Spain",
+      "accept": [
+        "hector bellerin",
+        "bellerin"
+      ]
+    },
+    {
+      "display": "Lauren",
+      "detail": "159 appearances · Cameroon",
+      "accept": [
+        "lauren",
+        "laureano bisanetame mayer"
+      ]
+    },
+    {
+      "display": "Per Mertesacker",
+      "detail": "156 appearances · Germany",
+      "accept": [
+        "per mertesacker",
+        "mertesacker"
+      ]
+    },
+    {
+      "display": "Emmanuel Eboué",
+      "detail": "132 appearances · Ivory Coast",
+      "accept": [
+        "emmanuel eboue",
+        "eboue"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "William Saliba | 131 | France (editorial verification only, not an accepted answer)",
+    "tieBreak": "Nacho Monreal 169 starts, Gaël Clichy 168",
+    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

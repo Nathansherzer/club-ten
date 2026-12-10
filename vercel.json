@@ -29,6 +29,11 @@
       "destination": "/arsenal?partner=arseblog&utm_source=arseblog&utm_medium=referral&utm_campaign=arseblog-referral",
       "permanent": false
     },
+    { "source": "/blog/south-american-players-premier-league", "destination": "/blog/brazilian-players-premier-league", "permanent": true },
+    { "source": "/blog/premier-league-european-goals-records", "destination": "/blog", "permanent": true },
+    { "source": "/blog/oldest-premier-league-goalscorers", "destination": "/blog", "permanent": true },
+    { "source": "/blog/most-expensive-premier-league-transfers", "destination": "/blog", "permanent": true },
+    { "source": "/blog/tallest-outfield-players-premier-league", "destination": "/blog", "permanent": true },
     { "source": "/arsenal-football-quiz",           "destination": "/arsenal",           "permanent": true },
     { "source": "/chelsea-football-quiz",           "destination": "/chelsea",           "permanent": true },
     { "source": "/liverpool-football-quiz",         "destination": "/liverpool",         "permanent": true },
@@ -51,7 +56,7 @@
     "api/sitemap.js":      { "includeFiles": "puzzles/**" },
     "api/blog-post.js":    { "includeFiles": "blog-src/**" },
     "api/home-page.js":    { "includeFiles": "{puzzles/**,templates/index.html}" },
-    "api/archive-page.js": { "includeFiles": "{puzzles/**,templates/archive.html}" },
+    "api/archive-page.js": { "includeFiles": "{puzzles/**,templates/archive.html,blog/index.html}" },
     "api/club-page.js":    { "includeFiles": "{puzzles/**,templates/*.html,data/podcasts.json}" }
   },
   "crons": [

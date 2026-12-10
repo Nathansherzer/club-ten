@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-13",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 non-English defenders with the most Premier League appearances for Liverpool",
+  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Sami Hyypiä",
+      "detail": "318 appearances · Finland",
+      "accept": [
+        "sami hyypia",
+        "hyypia"
+      ]
+    },
+    {
+      "display": "Andy Robertson",
+      "detail": "275 appearances · Scotland",
+      "accept": [
+        "andy robertson",
+        "robertson",
+        "andrew robertson"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "272 appearances · Netherlands",
+      "accept": [
+        "virgil van dijk",
+        "dijk",
+        "van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Martin Škrtel",
+      "detail": "242 appearances · Slovakia",
+      "accept": [
+        "martin skrtel",
+        "skrtel"
+      ]
+    },
+    {
+      "display": "John Arne Riise",
+      "detail": "234 appearances · Norway",
+      "accept": [
+        "john arne riise",
+        "riise"
+      ]
+    },
+    {
+      "display": "Daniel Agger",
+      "detail": "175 appearances · Denmark",
+      "accept": [
+        "daniel agger",
+        "agger"
+      ]
+    },
+    {
+      "display": "Joël Matip",
+      "detail": "150 appearances · Cameroon",
+      "accept": [
+        "joel matip",
+        "matip"
+      ]
+    },
+    {
+      "display": "Steve Finnan",
+      "detail": "145 appearances · Republic of Ireland",
+      "accept": [
+        "steve finnan",
+        "finnan"
+      ]
+    },
+    {
+      "display": "Stig Inge Bjørnebye",
+      "detail": "139 appearances · Norway",
+      "accept": [
+        "stig inge bjornebye",
+        "bjornebye"
+      ]
+    },
+    {
+      "display": "Stéphane Henchoz",
+      "detail": "135 appearances · Switzerland",
+      "accept": [
+        "stephane henchoz",
+        "henchoz"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "Dejan Lovren | 131 | Croatia (editorial verification only, not an accepted answer)",
+    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

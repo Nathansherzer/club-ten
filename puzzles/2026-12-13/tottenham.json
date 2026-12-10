@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-13",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 non-English defenders with the most Premier League appearances for Tottenham",
+  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ben Davies",
+      "detail": "245 appearances · Wales",
+      "accept": [
+        "ben davies",
+        "davies"
+      ]
+    },
+    {
+      "display": "Jan Vertonghen",
+      "detail": "232 appearances · Belgium",
+      "accept": [
+        "jan vertonghen",
+        "vertonghen"
+      ]
+    },
+    {
+      "display": "Stephen Carr",
+      "detail": "226 appearances · Republic of Ireland",
+      "accept": [
+        "stephen carr",
+        "carr"
+      ]
+    },
+    {
+      "display": "Toby Alderweireld",
+      "detail": "174 appearances · Belgium",
+      "accept": [
+        "toby alderweireld",
+        "alderweireld"
+      ]
+    },
+    {
+      "display": "Colin Calderwood",
+      "detail": "163 appearances · Scotland",
+      "accept": [
+        "colin calderwood",
+        "calderwood"
+      ]
+    },
+    {
+      "display": "Benoît Assou-Ekotto",
+      "detail": "155 appearances · Cameroon",
+      "accept": [
+        "benoit assouekotto",
+        "benoit assou ekotto",
+        "assou ekotto",
+        "assouekotto"
+      ]
+    },
+    {
+      "display": "Davinson Sánchez",
+      "detail": "143 appearances · Colombia",
+      "accept": [
+        "davinson sanchez",
+        "sanchez"
+      ]
+    },
+    {
+      "display": "Mauricio Taricco",
+      "detail": "130 appearances · Argentina",
+      "accept": [
+        "mauricio taricco",
+        "taricco"
+      ]
+    },
+    {
+      "display": "Cristian Romero",
+      "detail": "123 appearances · Argentina",
+      "accept": [
+        "cristian romero",
+        "romero",
+        "cuti romero"
+      ]
+    },
+    {
+      "display": "Pedro Porro",
+      "detail": "117 appearances · Spain",
+      "accept": [
+        "pedro porro",
+        "porro"
+      ]
+    }
+  ],
+  "editorial": {
+    "cutoff": "End of 2025/26",
+    "eleventhPlaceCheck": "Younès Kaboul | 110 | France (editorial verification only, not an accepted answer)",
+    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "verified": "As stated in brief; not independently re-run by Claude"
+  }
+}

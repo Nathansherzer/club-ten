@@ -612,6 +612,11 @@ button.share:active { transform: scale(0.97); }
   margin-top: 20px;
   line-height: 1.65;
 }
+.page-content h1 {
+  font-size: 1.15rem;
+  color: var(--green);
+  margin: 0 0 8px;
+}
 .page-content h2 {
   font-size: 1rem;
   color: var(--green);
@@ -882,6 +887,7 @@ a.clubbtn { text-decoration: none; }
 /* Highlighted bonus line under a question (puzzle field "bonus") */
 .question .question-bonus { display:block; margin-top:10px; font-size:0.92rem; font-weight:700; line-height:1.4; color:var(--gold); }
 
+<<<<<<< HEAD
 /* Featured podcast block (club pages) */
 .podcast-block { text-align: center; }
 .podcast-sub { font-size: 0.9rem; margin: 6px 0; }
@@ -893,3 +899,14 @@ a.clubbtn { text-decoration: none; }
 .podcast-frame { display: block; width: 100%; max-width: 560px; aspect-ratio: 16 / 9; margin: 10px auto 0; border: 0; border-radius: 12px; }
 .podcast-block a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .podcast-block a:hover { text-decoration-thickness: 2px; }
+=======
+/* Archive page info sections */
+.archive-info { text-align: left; }
+.archive-info > h2 { text-align: left; }
+.archive-info h3 { font-size: 0.9rem; color: var(--text); margin: 14px 0 4px; }
+.archive-info p { color: var(--muted); font-size: 0.85rem; line-height: 1.6; margin-top: 4px; }
+.archive-info a { color: var(--green); }
+.archive-blog-list { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+.archive-blog-item h3 { margin: 0; }
+.archive-blog-item .archive-blog-date { color: var(--muted); font-size: 0.75rem; }
+>>>>>>> origin/main

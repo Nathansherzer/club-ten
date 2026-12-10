@@ -3,97 +3,98 @@
   "club": "manchester-united",
   "clubLabel": "Man United:",
   "clubShort": "Man United",
-  "question": "name the 10 non-English defenders with the most Premier League appearances for Manchester United",
-  "note": "Premier League only · nationality and position as classified by the Premier League · ties by starts · through the end of 2025/26",
+  "question": "name the 10 outfield players who were on the pitch for Man United at the final whistle of their Premier League Matchweek 14 fixture",
+  "note": "2026/27 season · vs Coventry City, 5 Dec 2026 · includes substitutes who finished the match · any order",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Denis Irwin",
-      "detail": "296 appearances · Republic of Ireland",
-      "accept": [
-        "denis irwin",
-        "irwin"
-      ]
-    },
-    {
-      "display": "Patrice Evra",
-      "detail": "273 appearances · France",
-      "accept": [
-        "patrice evra",
-        "evra"
-      ]
-    },
-    {
-      "display": "John O'Shea",
-      "detail": "256 appearances · Republic of Ireland",
-      "accept": [
-        "john oshea",
-        "oshea"
-      ]
-    },
-    {
-      "display": "Mikaël Silvestre",
-      "detail": "249 appearances · France",
-      "accept": [
-        "mikael silvestre",
-        "silvestre"
-      ]
-    },
-    {
-      "display": "Antonio Valencia",
-      "detail": "241 appearances · Ecuador",
-      "accept": [
-        "antonio valencia",
-        "valencia"
-      ]
-    },
-    {
-      "display": "Nemanja Vidić",
-      "detail": "211 appearances · Serbia",
-      "accept": [
-        "nemanja vidic",
-        "vidic"
-      ]
-    },
-    {
-      "display": "Victor Lindelöf",
-      "detail": "194 appearances · Sweden",
-      "accept": [
-        "victor lindelof",
-        "lindelof"
-      ]
-    },
-    {
       "display": "Diogo Dalot",
-      "detail": "173 appearances · Portugal",
+      "detail": "",
       "accept": [
         "diogo dalot",
         "dalot"
       ]
     },
     {
-      "display": "Jonny Evans",
-      "detail": "161 appearances · Northern Ireland",
+      "display": "Andrey Santos",
+      "detail": "",
       "accept": [
-        "jonny evans",
-        "evans"
+        "andrey santos",
+        "santos"
       ]
     },
     {
-      "display": "Aaron Wan-Bissaka",
-      "detail": "130 appearances · DR Congo",
+      "display": "Youri Tielemans",
+      "detail": "",
       "accept": [
-        "aaron wanbissaka",
-        "aaron wan bissaka",
-        "wan bissaka",
-        "awb"
+        "youri tielemans",
+        "tielemans"
+      ]
+    },
+    {
+      "display": "Bruno Fernandes",
+      "detail": "",
+      "accept": [
+        "bruno fernandes",
+        "fernandes"
+      ]
+    },
+    {
+      "display": "Mason Mount",
+      "detail": "",
+      "accept": [
+        "mason mount",
+        "mount"
+      ]
+    },
+    {
+      "display": "Matthijs de Ligt",
+      "detail": "",
+      "accept": [
+        "matthijs de ligt",
+        "de ligt",
+        "deligt",
+        "ligt"
+      ]
+    },
+    {
+      "display": "Ayden Heaven",
+      "detail": "",
+      "accept": [
+        "ayden heaven",
+        "heaven"
+      ]
+    },
+    {
+      "display": "Patrick Dorgu",
+      "detail": "",
+      "accept": [
+        "patrick dorgu",
+        "dorgu"
+      ]
+    },
+    {
+      "display": "Joshua Zirkzee",
+      "detail": "",
+      "accept": [
+        "joshua zirkzee",
+        "zirkzee"
+      ]
+    },
+    {
+      "display": "Noussair Mazraoui",
+      "detail": "",
+      "accept": [
+        "noussair mazraoui",
+        "mazraoui"
       ]
     }
   ],
   "editorial": {
-    "cutoff": "End of 2025/26",
-    "eleventhPlaceCheck": "Rafael | 109 | Brazil (editorial verification only, not an accepted answer)",
-    "source": "PL History Dashboard player_seasons.csv, player_matches.csv (https://github.com/ethankaufman/PL-History-Dashboard)",
+    "matchweek": 14,
+    "opponent": "Coventry City",
+    "matchDate": "5 Dec 2026",
+    "source": "Sky Sports lineups and substitutions, 11v11 match reports, LFCHistory and Liverpool FC match reports (as stated in brief)",
     "verified": "As stated in brief; not independently re-run by Claude"
   }
 }
