@@ -4,7 +4,7 @@
   "clubLabel": "West Ham:",
   "clubShort": "West Ham",
   "question": "name the 10 clubs West Ham United have beaten most often in the Premier League",
-  "note": "Premier League only · Through 5 Dec 2026 · Home and away wins combined · Ties by goal difference in those wins, then goals scored in those wins",
+  "note": "Premier League only · Through 5 Dec 2026 · Home and away wins combined · Ties by goal difference across all Premier League meetings, then goals scored in those meetings",
   "placeholder": "Type a club name…",
   "type": "clubs",
   "answers": [
@@ -62,18 +62,18 @@
       ]
     },
     {
+      "display": "Sunderland",
+      "detail": "14 wins",
+      "accept": [
+        "sunderland"
+      ]
+    },
+    {
       "display": "Aston Villa",
       "detail": "14 wins",
       "accept": [
         "aston villa",
         "villa"
-      ]
-    },
-    {
-      "display": "Sunderland",
-      "detail": "14 wins",
-      "accept": [
-        "sunderland"
       ]
     },
     {
@@ -89,6 +89,6 @@
     "questionNumber": 23,
     "status": "code_prepared_pending_external_verification",
     "cutoff": "2026-12-05",
-    "verified": "Audited by external agent 10 Dec 2026: win counts and all four boards reproduce when both tiebreakers use wins only; note now says so. Full head-to-head goal difference would change three boards (Newcastle 10th, West Ham 8th/9th, Everton 8th-10th)."
+    "verified": "Audited by external agent 10 Dec 2026 and recomputed: tiebreaks use goal difference and goals scored across ALL Premier League meetings (not wins only). Matches the original research draft at Newcastle 10th (Middlesbrough), West Ham 8th/9th (Sunderland, Aston Villa) and Everton 10th (Middlesbrough); Everton 8th/9th are Blackburn then Chelsea. Villa unchanged."
   }
 }
