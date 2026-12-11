@@ -39,6 +39,13 @@
       ]
     },
     {
+      "display": "Richarlison",
+      "detail": "5 seasons · 1,617 days",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
       "display": "Pedro Porro",
       "detail": "5 seasons · 1,403 days",
       "accept": [
@@ -77,13 +84,6 @@
         "lucas bergvall",
         "bergvall"
       ]
-    },
-    {
-      "display": "Archie Gray",
-      "detail": "3 seasons · 885 days",
-      "accept": [
-        "archie gray"
-      ]
     }
   ],
   "editorial": {
@@ -112,6 +112,12 @@
         "start": "2022-01-31",
         "seasons": 6,
         "days": 1768
+      },
+      {
+        "player": "Richarlison",
+        "start": "2022-07-01",
+        "seasons": 5,
+        "days": 1617
       },
       {
         "player": "Pedro Porro",
@@ -150,7 +156,7 @@
         "days": 885
       }
     ],
-    "verified": "As supplied by Nathan; arithmetic (days to 4 Dec 2026, season counts, order) re-computed by Claude; eligibility and dates not independently checked",
+    "verified": "As supplied by Nathan; arithmetic (days to 4 Dec 2026, season counts, order) re-computed by Claude; eligibility and dates not independently checked; Richarlison (joined 1 Jul 2022, no loans, 1 PL appearance in 2026/27) added at #5 on 10 Dec 2026, pushing Archie Gray to 11th",
     "sources": [
       "Official Premier League 2026/27 squad registrations",
       "Premier League historical appearance records",
