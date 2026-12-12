@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-16",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 players with the most Premier League appearances for Chelsea who also played for AC Milan",
+  "note": "Ranked by PL appearances for the selected club only · Competitive first-team appearance for both clubs · Ties by PL starts · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Michael Essien",
+      "detail": "168 PL apps",
+      "accept": [
+        "michael essien",
+        "essien"
+      ]
+    },
+    {
+      "display": "Marcel Desailly",
+      "detail": "158 PL apps",
+      "accept": [
+        "marcel desailly",
+        "desailly"
+      ]
+    },
+    {
+      "display": "Carlo Cudicini",
+      "detail": "142 PL apps",
+      "accept": [
+        "carlo cudicini",
+        "cudicini"
+      ]
+    },
+    {
+      "display": "Thiago Silva",
+      "detail": "113 PL apps",
+      "accept": [
+        "thiago silva",
+        "silva",
+        "thiago emiliano da silva"
+      ]
+    },
+    {
+      "display": "Fernando Torres",
+      "detail": "110 PL apps",
+      "accept": [
+        "fernando torres",
+        "torres"
+      ]
+    },
+    {
+      "display": "Ruben Loftus-Cheek",
+      "detail": "103 PL apps",
+      "accept": [
+        "ruben loftus-cheek",
+        "cheek",
+        "loftus cheek",
+        "loftus-cheek"
+      ]
+    },
+    {
+      "display": "Christian Pulisic",
+      "detail": "98 PL apps",
+      "accept": [
+        "christian pulisic",
+        "pulisic"
+      ]
+    },
+    {
+      "display": "Alex",
+      "detail": "86 PL apps",
+      "accept": [
+        "alex",
+        "alex rodrigo dias da costa"
+      ]
+    },
+    {
+      "display": "Olivier Giroud",
+      "detail": "75 PL apps",
+      "accept": [
+        "olivier giroud",
+        "giroud"
+      ]
+    },
+    {
+      "display": "Tammy Abraham",
+      "detail": "58 PL apps",
+      "accept": [
+        "tammy abraham",
+        "abraham"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "European Club Connections",
+    "europeanClub": "AC Milan",
+    "eleventh": "Samuele Dalla Bona 55",
+    "eligibilityNotes": "Carlo Cudicini never played in Serie A for Milan but made 2 Champions League appearances and 1 Coppa Italia appearance in 1992/93 (Wikipedia season table), so qualifies. Alex played for Milan 2014-16. Alvaro Morata (Chelsea 47 PL apps, Milan 2024-26) is eligible but outside the top 11.",
+    "verified": "PL appearance totals (and starts, for tiebreaks) recomputed from player_matches by player ID: all 60 listed figures match the brief. Eligibility (competitive senior first-team appearance for the European club) checked against Wikipedia for the borderline cases named in eligibilityNotes; the full eligible pool was reasoned from player histories and not checked exhaustively."
+  }
+}

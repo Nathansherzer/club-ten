@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-16",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players with the most Premier League appearances for Arsenal who also played for Marseille",
+  "note": "Ranked by PL appearances for the selected club only · Competitive first-team appearance for both clubs · Ties by PL starts · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Robert Pirès",
+      "detail": "189 PL apps",
+      "accept": [
+        "robert pirès",
+        "pirès",
+        "robert pires",
+        "pires"
+      ]
+    },
+    {
+      "display": "Mathieu Flamini",
+      "detail": "168 PL apps",
+      "accept": [
+        "mathieu flamini",
+        "flamini"
+      ]
+    },
+    {
+      "display": "William Saliba",
+      "detail": "131 PL apps",
+      "accept": [
+        "william saliba",
+        "saliba"
+      ]
+    },
+    {
+      "display": "Pierre-Emerick Aubameyang",
+      "detail": "128 PL apps",
+      "accept": [
+        "pierre-emerick aubameyang",
+        "aubameyang",
+        "auba"
+      ]
+    },
+    {
+      "display": "Abou Diaby",
+      "detail": "124 PL apps",
+      "accept": [
+        "abou diaby",
+        "diaby"
+      ]
+    },
+    {
+      "display": "Alexis Sánchez",
+      "detail": "122 PL apps",
+      "accept": [
+        "alexis sánchez",
+        "sánchez",
+        "alexis sanchez",
+        "alexis"
+      ]
+    },
+    {
+      "display": "Sylvain Wiltord",
+      "detail": "106 PL apps",
+      "accept": [
+        "sylvain wiltord",
+        "wiltord"
+      ]
+    },
+    {
+      "display": "William Gallas",
+      "detail": "101 PL apps",
+      "accept": [
+        "william gallas",
+        "gallas"
+      ]
+    },
+    {
+      "display": "Samir Nasri",
+      "detail": "86 PL apps",
+      "accept": [
+        "samir nasri",
+        "nasri"
+      ]
+    },
+    {
+      "display": "Sead Kolašinac",
+      "detail": "80 PL apps",
+      "accept": [
+        "sead kolašinac",
+        "kolašinac",
+        "sead kolasinac",
+        "kolasinac"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "European Club Connections",
+    "europeanClub": "Marseille",
+    "eleventh": "Mattéo Guendouzi 57",
+    "eligibilityNotes": "",
+    "verified": "PL appearance totals (and starts, for tiebreaks) recomputed from player_matches by player ID: all 60 listed figures match the brief. Eligibility (competitive senior first-team appearance for the European club) checked against Wikipedia for the borderline cases named in eligibilityNotes; the full eligible pool was reasoned from player histories and not checked exhaustively."
+  }
+}

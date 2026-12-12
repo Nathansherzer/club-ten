@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players with the most Premier League appearances for Tottenham Hotspur who also played for Ajax",
+  "note": "Ranked by PL appearances for the selected club only · Competitive first-team appearance for both clubs · Ties by PL starts · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jan Vertonghen",
+      "detail": "232 PL apps",
+      "accept": [
+        "jan vertonghen",
+        "vertonghen"
+      ]
+    },
+    {
+      "display": "Christian Eriksen",
+      "detail": "226 PL apps",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "Toby Alderweireld",
+      "detail": "174 PL apps",
+      "accept": [
+        "toby alderweireld",
+        "alderweireld"
+      ]
+    },
+    {
+      "display": "Davinson Sánchez",
+      "detail": "143 PL apps",
+      "accept": [
+        "davinson sánchez",
+        "sánchez",
+        "davinson sanchez",
+        "sanchez"
+      ]
+    },
+    {
+      "display": "Rafael van der Vaart",
+      "detail": "63 PL apps",
+      "accept": [
+        "rafael van der vaart",
+        "vaart",
+        "der vaart",
+        "van der vaart",
+        "vdv"
+      ]
+    },
+    {
+      "display": "Teemu Tainio",
+      "detail": "61 PL apps",
+      "accept": [
+        "teemu tainio",
+        "tainio"
+      ]
+    },
+    {
+      "display": "Steven Bergwijn",
+      "detail": "60 PL apps",
+      "accept": [
+        "steven bergwijn",
+        "bergwijn"
+      ]
+    },
+    {
+      "display": "Mido",
+      "detail": "48 PL apps",
+      "accept": [
+        "mido",
+        "ahmed hossam hussein abdelhamid"
+      ]
+    },
+    {
+      "display": "Edgar Davids",
+      "detail": "40 PL apps",
+      "accept": [
+        "edgar davids",
+        "davids"
+      ]
+    },
+    {
+      "display": "Mohammed Kudus",
+      "detail": "19 PL apps",
+      "accept": [
+        "mohammed kudus",
+        "kudus"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "European Club Connections",
+    "europeanClub": "Ajax",
+    "eleventh": "Thimothée Atouba 18; 12th Steven Pienaar 10",
+    "eligibilityNotes": "Atouba made 1 first-team appearance for Ajax (Wikipedia).",
+    "verified": "PL appearance totals (and starts, for tiebreaks) recomputed from player_matches by player ID: all 60 listed figures match the brief. Eligibility (competitive senior first-team appearance for the European club) checked against Wikipedia for the borderline cases named in eligibilityNotes; the full eligible pool was reasoned from player histories and not checked exhaustively."
+  }
+}

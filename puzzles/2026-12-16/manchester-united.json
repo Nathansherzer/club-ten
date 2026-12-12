@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-16",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 players with the most Premier League appearances for Manchester United who also played for Inter Milan",
+  "note": "Ranked by PL appearances for the selected club only · Competitive first-team appearance for both clubs · Ties by PL starts · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mikaël Silvestre",
+      "detail": "249 PL apps",
+      "accept": [
+        "mikaël silvestre",
+        "silvestre",
+        "mikael silvestre"
+      ]
+    },
+    {
+      "display": "Nemanja Vidić",
+      "detail": "211 PL apps",
+      "accept": [
+        "nemanja vidić",
+        "vidić",
+        "nemanja vidic",
+        "vidic"
+      ]
+    },
+    {
+      "display": "Ashley Young",
+      "detail": "192 PL apps",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Paul Ince",
+      "detail": "116 PL apps",
+      "accept": [
+        "paul ince",
+        "ince"
+      ]
+    },
+    {
+      "display": "Christian Eriksen",
+      "detail": "73 PL apps",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "André Onana",
+      "detail": "72 PL apps",
+      "accept": [
+        "andré onana",
+        "onana",
+        "andre onana"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "66 PL apps",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Diego Forlán",
+      "detail": "63 PL apps",
+      "accept": [
+        "diego forlán",
+        "forlán",
+        "diego forlan",
+        "forlan"
+      ]
+    },
+    {
+      "display": "Matteo Darmian",
+      "detail": "60 PL apps",
+      "accept": [
+        "matteo darmian",
+        "darmian"
+      ]
+    },
+    {
+      "display": "Juan Sebastián Verón",
+      "detail": "51 PL apps",
+      "accept": [
+        "juan sebastián verón",
+        "verón",
+        "juan sebastian veron",
+        "veron"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "European Club Connections",
+    "europeanClub": "Inter Milan",
+    "eleventh": "Laurent Blanc 48",
+    "eligibilityNotes": "Other eligible outside the top ten: Henrikh Mkhitaryan 39, Zlatan Ibrahimovic 33, Alexis Sanchez 32, Alex Telles 30.",
+    "verified": "PL appearance totals (and starts, for tiebreaks) recomputed from player_matches by player ID: all 60 listed figures match the brief. Eligibility (competitive senior first-team appearance for the European club) checked against Wikipedia for the borderline cases named in eligibilityNotes; the full eligible pool was reasoned from player histories and not checked exhaustively."
+  }
+}

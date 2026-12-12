@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-16",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players with the most Premier League appearances for Liverpool who also played for Real Madrid",
+  "note": "Ranked by PL appearances for the selected club only · Competitive first-team appearance for both clubs · Ties by PL starts · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Trent Alexander-Arnold",
+      "detail": "259 PL apps",
+      "accept": [
+        "trent alexander-arnold",
+        "arnold",
+        "alexander arnold",
+        "trent",
+        "taa"
+      ]
+    },
+    {
+      "display": "Steve McManaman",
+      "detail": "240 PL apps",
+      "accept": [
+        "steve mcmanaman",
+        "mcmanaman"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "216 PL apps",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Fabinho",
+      "detail": "151 PL apps",
+      "accept": [
+        "fabinho",
+        "fabio henrique tavares"
+      ]
+    },
+    {
+      "display": "Xabi Alonso",
+      "detail": "143 PL apps",
+      "accept": [
+        "xabi alonso",
+        "alonso"
+      ]
+    },
+    {
+      "display": "Jerzy Dudek",
+      "detail": "127 PL apps",
+      "accept": [
+        "jerzy dudek",
+        "dudek"
+      ]
+    },
+    {
+      "display": "Álvaro Arbeloa",
+      "detail": "66 PL apps",
+      "accept": [
+        "álvaro arbeloa",
+        "arbeloa",
+        "alvaro arbeloa"
+      ]
+    },
+    {
+      "display": "Fernando Morientes",
+      "detail": "41 PL apps",
+      "accept": [
+        "fernando morientes",
+        "morientes"
+      ]
+    },
+    {
+      "display": "Nicolas Anelka",
+      "detail": "20 PL apps",
+      "accept": [
+        "nicolas anelka",
+        "anelka"
+      ]
+    },
+    {
+      "display": "Antonio Núñez",
+      "detail": "18 PL apps",
+      "accept": [
+        "antonio núñez",
+        "núñez",
+        "antonio nunez",
+        "nunez"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "European Club Connections",
+    "europeanClub": "Real Madrid",
+    "eleventh": "Nuri Şahin 7",
+    "eligibilityNotes": "Fabinho made 1 first-team appearance for Real Madrid on loan in 2013 (Wikipedia career table), so qualifies.",
+    "verified": "PL appearance totals (and starts, for tiebreaks) recomputed from player_matches by player ID: all 60 listed figures match the brief. Eligibility (competitive senior first-team appearance for the European club) checked against Wikipedia for the borderline cases named in eligibilityNotes; the full eligible pool was reasoned from player histories and not checked exhaustively."
+  }
+}

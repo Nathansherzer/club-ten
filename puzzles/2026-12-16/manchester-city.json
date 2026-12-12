@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-16",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players with the most Premier League appearances for Manchester City who also played for Barcelona",
+  "note": "Ranked by PL appearances for the selected club only · Competitive first-team appearance for both clubs · Ties by PL starts · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Sergio Agüero",
+      "detail": "275 PL apps",
+      "accept": [
+        "sergio agüero",
+        "agüero",
+        "sergio aguero",
+        "kun aguero"
+      ]
+    },
+    {
+      "display": "Yaya Touré",
+      "detail": "230 PL apps",
+      "accept": [
+        "yaya touré",
+        "touré",
+        "yaya toure",
+        "toure"
+      ]
+    },
+    {
+      "display": "İlkay Gündoğan",
+      "detail": "221 PL apps",
+      "accept": [
+        "i̇lkay gündoğan",
+        "gündoğan",
+        "ilkay gundogan",
+        "gundogan"
+      ]
+    },
+    {
+      "display": "João Cancelo",
+      "detail": "98 PL apps",
+      "accept": [
+        "joão cancelo",
+        "cancelo",
+        "joao cancelo"
+      ]
+    },
+    {
+      "display": "Nico González",
+      "detail": "36 PL apps",
+      "accept": [
+        "nico gonzález",
+        "gonzález",
+        "nico gonzalez",
+        "nico"
+      ]
+    },
+    {
+      "display": "Claudio Bravo",
+      "detail": "29 PL apps",
+      "accept": [
+        "claudio bravo",
+        "bravo"
+      ]
+    },
+    {
+      "display": "Ferran Torres",
+      "detail": "28 PL apps",
+      "accept": [
+        "ferran torres",
+        "torres"
+      ]
+    },
+    {
+      "display": "Eric García",
+      "detail": "19 PL apps",
+      "accept": [
+        "eric garcía",
+        "garcía",
+        "eric garcia"
+      ]
+    },
+    {
+      "display": "Nolito",
+      "detail": "19 PL apps",
+      "accept": [
+        "nolito",
+        "manuel agudo duran"
+      ]
+    },
+    {
+      "display": "Geovanni",
+      "detail": "19 PL apps",
+      "accept": [
+        "geovanni",
+        "geovanni deiberson mauricio"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "European Club Connections",
+    "europeanClub": "Barcelona",
+    "eleventh": "Sylvinho 10",
+    "eligibilityNotes": "Three-way tie on 19 broken by PL starts: García 11, Nolito 9, Geovanni 2. Nolito made 2 first-team appearances for Barcelona in 2010/11 (Wikipedia).",
+    "verified": "PL appearance totals (and starts, for tiebreaks) recomputed from player_matches by player ID: all 60 listed figures match the brief. Eligibility (competitive senior first-team appearance for the European club) checked against Wikipedia for the borderline cases named in eligibilityNotes; the full eligible pool was reasoned from player histories and not checked exhaustively."
+  }
+}
