@@ -57,6 +57,13 @@ import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 import { matchGuess, norm, editDist } from "../lib/match.js";
 import { ALL_CLUBS, CLUB_START, BACKUP_DATE } from "../lib/puzzle-meta.js";
+import { sameFirstName } from "../lib/nicknames.js";
+
+// Puzzles dated on/after this day get the hard "bank name variant" check
+// below. Older (already played) puzzles are left alone.
+const VARIANT_CHECK_FROM = "2026-12-12";
+// Pairs reviewed and confirmed to be DIFFERENT people: "<answer display>|<bank name>".
+let VARIANT_OK = new Set();
 
 // Mirror of getSuggestions() in js/utils.js — kept separate for the same
 // reason lib/match.js mirrors norm()/matchGuess() rather than importing
@@ -94,6 +101,10 @@ async function loadBanks() {
       banks[type] = null; // bank file missing/unreadable — skip that check, don't crash
     }
   }
+  try {
+    const ok = JSON.parse(await readFile(join(ROOT, "data", "bank-variant-ok.json"), "utf-8"));
+    VARIANT_OK = new Set(ok.map(x => x.toLowerCase()));
+  } catch { /* no allowlist yet */ }
   return banks;
 }
 
@@ -239,6 +250,34 @@ async function validateFile(path, banks) {
     data.answers.forEach(ans => {
       if (ans.display && !bank.set.has(norm(ans.display))) {
         errors.push(`${rel}: "${ans.display}" not found in ${BANK_FILES[type]} — no autocomplete suggestion will appear`);
+      }
+    });
+  }
+
+  // HARD check (new): a name-bank entry with the same surname and a
+  // nickname-equivalent first name (Andy/Andrew Robertson, Dave/David
+  // Watson) is almost always the same player. If the dropdown offers it
+  // and the puzzle would reject it, a player who picks that suggestion is
+  // told they are wrong. For upcoming puzzles this is an error; if the
+  // bank entry really is a different person, add "<display>|<bank name>"
+  // to data/bank-variant-ok.json.
+  if (bank && type === "players" && (data.date || "") >= VARIANT_CHECK_FROM) {
+    const lastTok = n => norm(n).split(" ").pop();
+    data.answers.forEach((ans, expectedSlot) => {
+      if (!ans.display) return;
+      const dt = ans.display.split(/\s+/);
+      if (dt.length < 2) return;
+      const first = norm(dt[0]);
+      for (const entry of bank.array) {
+        const et = entry.split(/\s+/);
+        if (et.length < 2 || norm(entry) === norm(ans.display)) continue;
+        if (lastTok(entry) !== lastTok(ans.display)) continue;
+        if (!sameFirstName(first, norm(et[0]))) continue;
+        if (VARIANT_OK.has((ans.display + "|" + entry).toLowerCase())) continue;
+        const result = matchGuess(entry, data.answers, new Set());
+        if (!result || result.slot !== expectedSlot) {
+          errors.push(`${rel}: bank entry "${entry}" looks like "${ans.display}" under a nickname, but the puzzle would not accept it. Add "${norm(entry)}" to that answer's accept list, or list the pair in data/bank-variant-ok.json if it is a different person`);
+        }
       }
     });
   }
