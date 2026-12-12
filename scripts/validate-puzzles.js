@@ -56,12 +56,17 @@ import { readdir, readFile } from "fs/promises";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 import { matchGuess, norm, editDist } from "../lib/match.js";
-import { ALL_CLUBS, CLUB_START, BACKUP_DATE } from "../lib/puzzle-meta.js";
+import { ALL_CLUBS, CLUB_START, BACKUP_DATE, londonToday } from "../lib/puzzle-meta.js";
 import { sameFirstName } from "../lib/nicknames.js";
 
 // Puzzles dated on/after this day get the hard "bank name variant" check
 // below. Older (already played) puzzles are left alone.
-const VARIANT_CHECK_FROM = "2026-12-12";
+const VARIANT_CHECK_FROM = (() => {
+  // everything still reachable by players: the 10-day archive window, today and the future
+  const d = new Date(londonToday() + "T00:00:00Z");
+  d.setUTCDate(d.getUTCDate() - 10);
+  return d.toISOString().slice(0, 10);
+})();
 // Pairs reviewed and confirmed to be DIFFERENT people: "<answer display>|<bank name>".
 let VARIANT_OK = new Set();
 

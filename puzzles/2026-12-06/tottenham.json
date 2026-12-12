@@ -52,7 +52,8 @@
       "display": "Paul Robinson",
       "detail": "37 England caps",
       "accept": [
-        "paul robinson"
+        "paul robinson",
+        "robinson"
       ]
     },
     {
@@ -76,7 +77,9 @@
       "display": "Danny Rose",
       "detail": "29 England caps",
       "accept": [
-        "danny rose"
+        "danny rose",
+        "rose",
+        "dan rose"
       ]
     },
     {
