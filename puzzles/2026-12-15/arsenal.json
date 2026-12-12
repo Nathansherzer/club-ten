@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-15",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 Arsenal outfield players who played in the most Premier League matches in which David Seaman kept a clean sheet",
+  "note": "Premier League only · Includes starters and substitutes · Ties broken by minutes played in qualifying matches · Data as of 11 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Lee Dixon",
+      "detail": "107 matches",
+      "accept": [
+        "lee dixon",
+        "dixon"
+      ]
+    },
+    {
+      "display": "Tony Adams",
+      "detail": "101 matches",
+      "accept": [
+        "tony adams",
+        "adams"
+      ]
+    },
+    {
+      "display": "Nigel Winterburn",
+      "detail": "96 matches",
+      "accept": [
+        "nigel winterburn",
+        "winterburn"
+      ]
+    },
+    {
+      "display": "Martin Keown",
+      "detail": "94 matches",
+      "accept": [
+        "martin keown",
+        "keown"
+      ]
+    },
+    {
+      "display": "Ray Parlour",
+      "detail": "93 matches",
+      "accept": [
+        "ray parlour",
+        "parlour"
+      ]
+    },
+    {
+      "display": "Dennis Bergkamp",
+      "detail": "73 matches",
+      "accept": [
+        "dennis bergkamp",
+        "bergkamp"
+      ]
+    },
+    {
+      "display": "Ian Wright",
+      "detail": "69 matches",
+      "accept": [
+        "ian wright",
+        "wright"
+      ]
+    },
+    {
+      "display": "Patrick Vieira",
+      "detail": "64 matches",
+      "accept": [
+        "patrick vieira",
+        "vieira"
+      ]
+    },
+    {
+      "display": "Steve Bould",
+      "detail": "58 matches",
+      "accept": [
+        "steve bould",
+        "bould"
+      ]
+    },
+    {
+      "display": "Paul Merson",
+      "detail": "58 matches",
+      "accept": [
+        "paul merson",
+        "merson"
+      ]
+    }
+  ],
+  "editorial": {
+    "theme": "Goalkeeper clean-sheet teammates (Lloris retirement tribute)",
+    "goalkeeper": "David Seaman",
+    "goalkeeperCleanSheetsAnalysed": 137,
+    "minutesForTiebreakOnly": {
+      "Lee Dixon": 8917,
+      "Tony Adams": 9048,
+      "Nigel Winterburn": 8240,
+      "Martin Keown": 7681,
+      "Ray Parlour": 7475,
+      "Dennis Bergkamp": 5799,
+      "Ian Wright": 5676,
+      "Patrick Vieira": 5514,
+      "Steve Bould": 4833,
+      "Paul Merson": 4702
+    },
+    "verified": "Recomputed from player_matches by player ID: matches where the named goalkeeper's own row has clean_sheet=1; outfield teammates with positive minutes; ranked by matches then minutes. Arsenal, Chelsea, Man City, Man United and Spurs reproduce the brief exactly (all 60 counts and minutes). Liverpool: 103 clean sheets to 2025/26 + 5 in 2026/27 through MW14 (Ipswich, Fulham, Bournemouth, Brighton, Man Utd, per Wikipedia) = 108; Van Dijk +5 (played every PL match), Joe Gomez +1 (47 matches) NOT independently confirmed. Seaman: season-level data 138, match-level 137 (137 used)."
+  }
+}

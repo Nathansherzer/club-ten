@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-15",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 Man United outfield players who played in the most Premier League matches in which Peter Schmeichel kept a clean sheet",
+  "note": "Premier League only · Includes starters and substitutes · Ties broken by minutes played in qualifying matches · Data as of 11 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Denis Irwin",
+      "detail": "100 matches",
+      "accept": [
+        "denis irwin",
+        "irwin"
+      ]
+    },
+    {
+      "display": "Ryan Giggs",
+      "detail": "100 matches",
+      "accept": [
+        "ryan giggs",
+        "giggs"
+      ]
+    },
+    {
+      "display": "Gary Pallister",
+      "detail": "86 matches",
+      "accept": [
+        "gary pallister",
+        "pallister"
+      ]
+    },
+    {
+      "display": "Brian McClair",
+      "detail": "65 matches",
+      "accept": [
+        "brian mcclair",
+        "mcclair"
+      ]
+    },
+    {
+      "display": "Steve Bruce",
+      "detail": "64 matches",
+      "accept": [
+        "steve bruce",
+        "bruce"
+      ]
+    },
+    {
+      "display": "Nicky Butt",
+      "detail": "59 matches",
+      "accept": [
+        "nicky butt",
+        "butt"
+      ]
+    },
+    {
+      "display": "Eric Cantona",
+      "detail": "58 matches",
+      "accept": [
+        "eric cantona",
+        "cantona"
+      ]
+    },
+    {
+      "display": "Roy Keane",
+      "detail": "58 matches",
+      "accept": [
+        "roy keane",
+        "keane"
+      ]
+    },
+    {
+      "display": "David Beckham",
+      "detail": "55 matches",
+      "accept": [
+        "david beckham",
+        "beckham"
+      ]
+    },
+    {
+      "display": "Andy Cole",
+      "detail": "53 matches",
+      "accept": [
+        "andy cole",
+        "cole",
+        "andrew cole"
+      ]
+    }
+  ],
+  "editorial": {
+    "theme": "Goalkeeper clean-sheet teammates (Lloris retirement tribute)",
+    "goalkeeper": "Peter Schmeichel",
+    "goalkeeperCleanSheetsAnalysed": 112,
+    "minutesForTiebreakOnly": {
+      "Denis Irwin": 8762,
+      "Ryan Giggs": 8283,
+      "Gary Pallister": 7478,
+      "Brian McClair": 4054,
+      "Steve Bruce": 5633,
+      "Nicky Butt": 4533,
+      "Eric Cantona": 5160,
+      "Roy Keane": 4922,
+      "David Beckham": 4426,
+      "Andy Cole": 3986
+    },
+    "verified": "Recomputed from player_matches by player ID: matches where the named goalkeeper's own row has clean_sheet=1; outfield teammates with positive minutes; ranked by matches then minutes. Arsenal, Chelsea, Man City, Man United and Spurs reproduce the brief exactly (all 60 counts and minutes). Liverpool: 103 clean sheets to 2025/26 + 5 in 2026/27 through MW14 (Ipswich, Fulham, Bournemouth, Brighton, Man Utd, per Wikipedia) = 108; Van Dijk +5 (played every PL match), Joe Gomez +1 (47 matches) NOT independently confirmed. Seaman: season-level data 138, match-level 137 (137 used)."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-15",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "in tribute to Hugo Lloris, name the 10 Tottenham outfield players who played in the most Premier League matches in which he kept a clean sheet",
+  "note": "Premier League only · Includes starters and substitutes · Ties broken by minutes played in qualifying matches · Data as of 11 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Harry Kane",
+      "detail": "99 matches",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Eric Dier",
+      "detail": "86 matches",
+      "accept": [
+        "eric dier",
+        "dier"
+      ]
+    },
+    {
+      "display": "Son Heung-min",
+      "detail": "85 matches",
+      "accept": [
+        "son heung-min",
+        "min",
+        "son",
+        "heung min son",
+        "heungmin son"
+      ]
+    },
+    {
+      "display": "Jan Vertonghen",
+      "detail": "71 matches",
+      "accept": [
+        "jan vertonghen",
+        "vertonghen"
+      ]
+    },
+    {
+      "display": "Ben Davies",
+      "detail": "70 matches",
+      "accept": [
+        "ben davies",
+        "davies"
+      ]
+    },
+    {
+      "display": "Christian Eriksen",
+      "detail": "68 matches",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "Mousa Dembélé",
+      "detail": "62 matches",
+      "accept": [
+        "mousa dembélé",
+        "dembélé",
+        "moussa dembele",
+        "dembele"
+      ]
+    },
+    {
+      "display": "Toby Alderweireld",
+      "detail": "58 matches",
+      "accept": [
+        "toby alderweireld",
+        "alderweireld"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "58 matches",
+      "accept": [
+        "dele alli",
+        "alli"
+      ]
+    },
+    {
+      "display": "Erik Lamela",
+      "detail": "52 matches",
+      "accept": [
+        "erik lamela",
+        "lamela"
+      ]
+    }
+  ],
+  "editorial": {
+    "theme": "Goalkeeper clean-sheet teammates (Lloris retirement tribute)",
+    "goalkeeper": "Hugo Lloris",
+    "goalkeeperCleanSheetsAnalysed": 127,
+    "minutesForTiebreakOnly": {
+      "Harry Kane": 8192,
+      "Eric Dier": 7427,
+      "Son Heung-min": 6041,
+      "Jan Vertonghen": 6335,
+      "Ben Davies": 5435,
+      "Christian Eriksen": 5490,
+      "Mousa Dembélé": 4191,
+      "Toby Alderweireld": 5087,
+      "Dele Alli": 4658,
+      "Erik Lamela": 2696
+    },
+    "verified": "Recomputed from player_matches by player ID: matches where the named goalkeeper's own row has clean_sheet=1; outfield teammates with positive minutes; ranked by matches then minutes. Arsenal, Chelsea, Man City, Man United and Spurs reproduce the brief exactly (all 60 counts and minutes). Liverpool: 103 clean sheets to 2025/26 + 5 in 2026/27 through MW14 (Ipswich, Fulham, Bournemouth, Brighton, Man Utd, per Wikipedia) = 108; Van Dijk +5 (played every PL match), Joe Gomez +1 (47 matches) NOT independently confirmed. Seaman: season-level data 138, match-level 137 (137 used)."
+  }
+}
