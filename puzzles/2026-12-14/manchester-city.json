@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-14",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players with the most combined Premier League appearances for Manchester City and West Ham",
+  "note": "Must have appeared for both clubs in the Premier League · Combined PL appearances for both clubs only · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Pablo Zabaleta",
+      "detail": "303 apps (Man City 230 + West Ham 73)",
+      "accept": [
+        "pablo zabaleta",
+        "zabaleta"
+      ]
+    },
+    {
+      "display": "Joe Hart",
+      "detail": "285 apps (Man City 266 + West Ham 19)",
+      "accept": [
+        "joe hart",
+        "hart"
+      ]
+    },
+    {
+      "display": "Trevor Sinclair",
+      "detail": "259 apps (Man City 82 + West Ham 177)",
+      "accept": [
+        "trevor sinclair",
+        "sinclair"
+      ]
+    },
+    {
+      "display": "Steve Lomas",
+      "detail": "235 apps (Man City 76 + West Ham 159)",
+      "accept": [
+        "steve lomas",
+        "lomas"
+      ]
+    },
+    {
+      "display": "Frank Lampard",
+      "detail": "180 apps (Man City 32 + West Ham 148)",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "David James",
+      "detail": "157 apps (Man City 93 + West Ham 64)",
+      "accept": [
+        "david james",
+        "james"
+      ]
+    },
+    {
+      "display": "Ian Bishop",
+      "detail": "144 apps (Man City 10 + West Ham 134)",
+      "accept": [
+        "ian bishop",
+        "bishop"
+      ]
+    },
+    {
+      "display": "Carlos Tévez",
+      "detail": "139 apps (Man City 113 + West Ham 26)",
+      "accept": [
+        "carlos tévez",
+        "tévez",
+        "carlos tevez",
+        "tevez"
+      ]
+    },
+    {
+      "display": "Samir Nasri",
+      "detail": "134 apps (Man City 129 + West Ham 5)",
+      "accept": [
+        "samir nasri",
+        "nasri"
+      ]
+    },
+    {
+      "display": "Eyal Berkovic",
+      "detail": "96 apps (Man City 31 + West Ham 65)",
+      "accept": [
+        "eyal berkovic",
+        "berkovic",
+        "eyal berkovich",
+        "berkovich"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Played for Both Clubs",
+    "status": "recomputed_by_claude_11_dec_2026",
+    "eligiblePlayers": 17,
+    "eleventh": "Paulo Wanchope 84 (49 + 35)",
+    "verified": "All ten answers, counts, order and the 11th-place candidate recomputed from match-level (player_matches) and season-level data by player ID; no ties in the top ten or at the 10th/11th cutoff. Match-level and brief agree on Zabaleta 230 and Tévez 113 (season-level data shows 229 and 112).",
+    "source": "player_matches.csv, player_seasons.csv (PL-History-Dashboard), premierleague.com/en/stats"
+  }
+}

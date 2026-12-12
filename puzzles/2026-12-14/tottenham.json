@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-14",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players with the most combined Premier League appearances for Tottenham Hotspur and Fulham",
+  "note": "Must have appeared for both clubs in the Premier League · Combined PL appearances for both clubs only · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Simon Davies",
+      "detail": "258 apps (Tottenham 121 + Fulham 137)",
+      "accept": [
+        "simon davies",
+        "davies"
+      ]
+    },
+    {
+      "display": "Mousa Dembélé",
+      "detail": "243 apps (Tottenham 181 + Fulham 62)",
+      "accept": [
+        "mousa dembélé",
+        "dembélé",
+        "moussa dembele",
+        "mousa dembele",
+        "dembele"
+      ]
+    },
+    {
+      "display": "Steed Malbranque",
+      "detail": "234 apps (Tottenham 62 + Fulham 172)",
+      "accept": [
+        "steed malbranque",
+        "malbranque"
+      ]
+    },
+    {
+      "display": "Clint Dempsey",
+      "detail": "218 apps (Tottenham 29 + Fulham 189)",
+      "accept": [
+        "clint dempsey",
+        "dempsey"
+      ]
+    },
+    {
+      "display": "Danny Murphy",
+      "detail": "191 apps (Tottenham 22 + Fulham 169)",
+      "accept": [
+        "danny murphy",
+        "murphy"
+      ]
+    },
+    {
+      "display": "Dimitar Berbatov",
+      "detail": "121 apps (Tottenham 70 + Fulham 51)",
+      "accept": [
+        "dimitar berbatov",
+        "berbatov"
+      ]
+    },
+    {
+      "display": "Ryan Sessegnon",
+      "detail": "116 apps (Tottenham 38 + Fulham 78)",
+      "accept": [
+        "ryan sessegnon",
+        "sessegnon"
+      ]
+    },
+    {
+      "display": "Paul Konchesky",
+      "detail": "109 apps (Tottenham 12 + Fulham 97)",
+      "accept": [
+        "paul konchesky",
+        "konchesky"
+      ]
+    },
+    {
+      "display": "Bobby Zamora",
+      "detail": "107 apps (Tottenham 16 + Fulham 91)",
+      "accept": [
+        "bobby zamora",
+        "zamora"
+      ]
+    },
+    {
+      "display": "João Palhinha",
+      "detail": "101 apps (Tottenham 33 + Fulham 68)",
+      "accept": [
+        "joão palhinha",
+        "palhinha",
+        "joao palhinha"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Played for Both Clubs",
+    "status": "recomputed_by_claude_11_dec_2026",
+    "eligiblePlayers": 25,
+    "eleventh": "Kasey Keller 98 (85 + 13)",
+    "verified": "All ten answers, counts, order and the 11th-place candidate recomputed from match-level (player_matches) and season-level data by player ID; no ties in the top ten or at the 10th/11th cutoff. Match-level and brief agree on Zabaleta 230 and Tévez 113 (season-level data shows 229 and 112).",
+    "source": "player_matches.csv, player_seasons.csv (PL-History-Dashboard), premierleague.com/en/stats"
+  }
+}

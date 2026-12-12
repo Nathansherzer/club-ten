@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-14",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players with the most combined Premier League appearances for Arsenal and Chelsea",
+  "note": "Must have appeared for both clubs in the Premier League · Combined PL appearances for both clubs only · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Petr Čech",
+      "detail": "443 apps (Arsenal 110 + Chelsea 333)",
+      "accept": [
+        "petr čech",
+        "čech",
+        "petr cech",
+        "cech"
+      ]
+    },
+    {
+      "display": "Ashley Cole",
+      "detail": "385 apps (Arsenal 156 + Chelsea 229)",
+      "accept": [
+        "ashley cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Cesc Fàbregas",
+      "detail": "350 apps (Arsenal 212 + Chelsea 138)",
+      "accept": [
+        "cesc fàbregas",
+        "fàbregas",
+        "cesc fabregas",
+        "fabregas"
+      ]
+    },
+    {
+      "display": "William Gallas",
+      "detail": "260 apps (Arsenal 101 + Chelsea 159)",
+      "accept": [
+        "william gallas",
+        "gallas"
+      ]
+    },
+    {
+      "display": "Willian",
+      "detail": "259 apps (Arsenal 25 + Chelsea 234)",
+      "accept": [
+        "willian",
+        "willian borges da silva"
+      ]
+    },
+    {
+      "display": "Olivier Giroud",
+      "detail": "255 apps (Arsenal 180 + Chelsea 75)",
+      "accept": [
+        "olivier giroud",
+        "giroud"
+      ]
+    },
+    {
+      "display": "David Luiz",
+      "detail": "213 apps (Arsenal 53 + Chelsea 160)",
+      "accept": [
+        "david luiz",
+        "luiz",
+        "david luiz moreira marinho"
+      ]
+    },
+    {
+      "display": "Jorginho",
+      "detail": "196 apps (Arsenal 53 + Chelsea 143)",
+      "accept": [
+        "jorginho",
+        "jorge luiz frello filho"
+      ]
+    },
+    {
+      "display": "Nicolas Anelka",
+      "detail": "190 apps (Arsenal 65 + Chelsea 125)",
+      "accept": [
+        "nicolas anelka",
+        "anelka"
+      ]
+    },
+    {
+      "display": "Kai Havertz",
+      "detail": "163 apps (Arsenal 72 + Chelsea 91)",
+      "accept": [
+        "kai havertz",
+        "havertz"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Played for Both Clubs",
+    "status": "recomputed_by_claude_11_dec_2026",
+    "eligiblePlayers": 17,
+    "eleventh": "Pierre-Emerick Aubameyang 143 (128 + 15)",
+    "verified": "All ten answers, counts, order and the 11th-place candidate recomputed from match-level (player_matches) and season-level data by player ID; no ties in the top ten or at the 10th/11th cutoff. Match-level and brief agree on Zabaleta 230 and Tévez 113 (season-level data shows 229 and 112). Arsenal and Chelsea pages carry the identical question.",
+    "source": "player_matches.csv, player_seasons.csv (PL-History-Dashboard), premierleague.com/en/stats"
+  }
+}

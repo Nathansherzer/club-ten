@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-14",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players with the most combined Premier League appearances for Liverpool and Newcastle United",
+  "note": "Must have appeared for both clubs in the Premier League · Combined PL appearances for both clubs only · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "James Milner",
+      "detail": "324 apps (Liverpool 230 + Newcastle United 94)",
+      "accept": [
+        "james milner",
+        "milner"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "287 apps (Liverpool 216 + Newcastle United 71)",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Georginio Wijnaldum",
+      "detail": "217 apps (Liverpool 179 + Newcastle United 38)",
+      "accept": [
+        "georginio wijnaldum",
+        "wijnaldum",
+        "gini wijnaldum"
+      ]
+    },
+    {
+      "display": "Dietmar Hamann",
+      "detail": "214 apps (Liverpool 191 + Newcastle United 23)",
+      "accept": [
+        "dietmar hamann",
+        "hamann",
+        "didi hamann"
+      ]
+    },
+    {
+      "display": "Jonjo Shelvey",
+      "detail": "191 apps (Liverpool 47 + Newcastle United 144)",
+      "accept": [
+        "jonjo shelvey",
+        "shelvey"
+      ]
+    },
+    {
+      "display": "John Barnes",
+      "detail": "189 apps (Liverpool 162 + Newcastle United 27)",
+      "accept": [
+        "john barnes",
+        "barnes"
+      ]
+    },
+    {
+      "display": "José Enrique",
+      "detail": "161 apps (Liverpool 76 + Newcastle United 85)",
+      "accept": [
+        "josé enrique",
+        "enrique",
+        "jose enrique"
+      ]
+    },
+    {
+      "display": "Craig Bellamy",
+      "detail": "147 apps (Liverpool 54 + Newcastle United 93)",
+      "accept": [
+        "craig bellamy",
+        "bellamy"
+      ]
+    },
+    {
+      "display": "Ian Rush",
+      "detail": "140 apps (Liverpool 130 + Newcastle United 10)",
+      "accept": [
+        "ian rush",
+        "rush"
+      ]
+    },
+    {
+      "display": "Andy Carroll",
+      "detail": "122 apps (Liverpool 44 + Newcastle United 78)",
+      "accept": [
+        "andy carroll",
+        "carroll"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Played for Both Clubs",
+    "status": "recomputed_by_claude_11_dec_2026",
+    "eligiblePlayers": 16,
+    "eleventh": "Javier Manquillo 106 (10 + 96)",
+    "verified": "All ten answers, counts, order and the 11th-place candidate recomputed from match-level (player_matches) and season-level data by player ID; no ties in the top ten or at the 10th/11th cutoff. Match-level and brief agree on Zabaleta 230 and Tévez 113 (season-level data shows 229 and 112).",
+    "source": "player_matches.csv, player_seasons.csv (PL-History-Dashboard), premierleague.com/en/stats"
+  }
+}
