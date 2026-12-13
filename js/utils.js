@@ -94,10 +94,20 @@ function matchGuess(guess, answers) {
  * getSuggestions(query, nameBank) returns up to 6 names from the bank
  * where the query matches the start of any word in the name.
  *
+ * The matching names are RANKED, not returned in bank order, so the name the
+ * player is most likely typing is never pushed out of the 6 slots by names
+ * that only match on a surname (typing "dani" used to hide the single name
+ * "Dani" behind "Arthur Daniels", "Barney Daniels"...). Order:
+ *   0. the whole name equals what was typed          ("Dani")
+ *   1. what was typed is a WHOLE WORD of the name     ("Dani Ceballos", "Mohamed Salah")
+ *   2. the name starts with what was typed            ("Danilo", "Daniel Agger")
+ *   3. every other match (a word merely starts with it, e.g. "Daniels")
+ * Inside a tier shorter names come first, then bank order. The ranking never
+ * looks at today's puzzle, so it can't reveal answers.
+ *
  * Examples:
  *   "sal" → matches "Mohamed Salah" (word "salah" starts with "sal")
  *   "van" → matches "Louis van Gaal", "Robin van Persie", "Virgil van Dijk"
- *   "sol" → matches "Ole Gunnar Solskjaer", "Graeme Souness (no — "sou"≠"sol")
  *
  * The filter is case/accent-insensitive because both sides go through norm().
  */
@@ -105,10 +115,15 @@ function getSuggestions(query, nameBank) {
   const q = norm(query);
   if (q.length < 2) return [];
   const words = q.split(" ").filter(w => w.length > 0);
-  return nameBank
-    .filter(name => {
-      const n = " " + norm(name);
-      return words.every(w => n.includes(" " + w));
-    })
-    .slice(0, 6);
+  const hits = [];
+  nameBank.forEach((name, i) => {
+    const n = norm(name);
+    const padded = " " + n;
+    if (!words.every(w => padded.includes(" " + w))) return;
+    const nWords = n.split(" ");
+    const tier = n === q ? 0 : words.every(w => nWords.includes(w)) ? 1 : n.startsWith(q) ? 2 : 3;
+    hits.push({ name, tier, len: n.length, i });
+  });
+  hits.sort((a, b) => a.tier - b.tier || a.len - b.len || a.i - b.i);
+  return hits.slice(0, 6).map(h => h.name);
 }

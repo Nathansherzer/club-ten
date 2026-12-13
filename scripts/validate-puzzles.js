@@ -77,12 +77,17 @@ function getSuggestions(query, nameBank) {
   const q = norm(query);
   if (q.length < 2) return [];
   const words = q.split(" ").filter(w => w.length > 0);
-  return nameBank
-    .filter(name => {
-      const n = " " + norm(name);
-      return words.every(w => n.includes(" " + w));
-    })
-    .slice(0, 6);
+  const hits = [];
+  nameBank.forEach((name, i) => {
+    const n = norm(name);
+    const padded = " " + n;
+    if (!words.every(w => padded.includes(" " + w))) return;
+    const nWords = n.split(" ");
+    const tier = n === q ? 0 : words.every(w => nWords.includes(w)) ? 1 : n.startsWith(q) ? 2 : 3;
+    hits.push({ name, tier, len: n.length, i });
+  });
+  hits.sort((a, b) => a.tier - b.tier || a.len - b.len || a.i - b.i);
+  return hits.slice(0, 6).map(h => h.name);
 }
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
