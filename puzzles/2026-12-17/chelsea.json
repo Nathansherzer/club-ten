@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-17",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 players with the most Premier League appearances for Chelsea",
+  "note": "Premier League only · Starts and substitute appearances both count · Tied totals can appear in either order · As of 14 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "John Terry",
+      "detail": "492 PL apps",
+      "accept": [
+        "john terry",
+        "terry"
+      ]
+    },
+    {
+      "display": "Frank Lampard",
+      "detail": "429 PL apps",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "César Azpilicueta",
+      "detail": "349 PL apps",
+      "accept": [
+        "césar azpilicueta",
+        "azpilicueta",
+        "cesar azpilicueta",
+        "azpi"
+      ]
+    },
+    {
+      "display": "Petr Čech",
+      "detail": "333 PL apps",
+      "accept": [
+        "petr čech",
+        "čech",
+        "petr cech",
+        "cech"
+      ]
+    },
+    {
+      "display": "Branislav Ivanović",
+      "detail": "261 PL apps",
+      "accept": [
+        "branislav ivanović",
+        "ivanović",
+        "branislav ivanovic",
+        "ivanovic"
+      ]
+    },
+    {
+      "display": "Dennis Wise",
+      "detail": "261 PL apps",
+      "accept": [
+        "dennis wise",
+        "wise"
+      ]
+    },
+    {
+      "display": "Didier Drogba",
+      "detail": "254 PL apps",
+      "accept": [
+        "didier drogba",
+        "drogba"
+      ]
+    },
+    {
+      "display": "John Obi Mikel",
+      "detail": "249 PL apps",
+      "accept": [
+        "john obi mikel",
+        "mikel",
+        "obi mikel",
+        "john mikel"
+      ]
+    },
+    {
+      "display": "Eden Hazard",
+      "detail": "245 PL apps",
+      "accept": [
+        "eden hazard",
+        "hazard"
+      ]
+    },
+    {
+      "display": "Willian",
+      "detail": "234 PL apps",
+      "accept": [
+        "willian",
+        "willian borges da silva"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Most Premier League appearances",
+    "asOf": "2026-12-14",
+    "eleventh": "Gianfranco Zola 229 and Ashley Cole 229 (tied 11th)",
+    "activePlayers": "No active players near the top ten",
+    "verified": "All ten totals recomputed from player_matches (every appearance row, by player ID) through 2025/26, plus 2026/27 league appearances for active players from Wikipedia season pages (dates in the notes). Matches the brief's 11v11 figures exactly. Counts for ACTIVE players change weekly: re-check on publication day.",
+    "source": "11v11.com team appearance tables (brief), player_matches.csv, Wikipedia 2026/27 season pages"
+  }
+}

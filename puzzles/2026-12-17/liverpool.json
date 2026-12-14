@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-17",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players with the most Premier League appearances for Liverpool",
+  "note": "Premier League only · Starts and substitute appearances both count · Tied totals can appear in either order · As of 14 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jamie Carragher",
+      "detail": "508 PL apps",
+      "accept": [
+        "jamie carragher",
+        "carragher",
+        "james carragher"
+      ]
+    },
+    {
+      "display": "Steven Gerrard",
+      "detail": "504 PL apps",
+      "accept": [
+        "steven gerrard",
+        "gerrard"
+      ]
+    },
+    {
+      "display": "Jordan Henderson",
+      "detail": "360 PL apps",
+      "accept": [
+        "jordan henderson",
+        "henderson"
+      ]
+    },
+    {
+      "display": "Sami Hyypiä",
+      "detail": "318 PL apps",
+      "accept": [
+        "sami hyypiä",
+        "hyypiä",
+        "sami hyypia",
+        "hyypia"
+      ]
+    },
+    {
+      "display": "Mohamed Salah",
+      "detail": "315 PL apps",
+      "accept": [
+        "mohamed salah",
+        "salah"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "286 PL apps",
+      "accept": [
+        "virgil van dijk",
+        "dijk",
+        "van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Pepe Reina",
+      "detail": "285 PL apps",
+      "accept": [
+        "pepe reina",
+        "reina",
+        "jose reina"
+      ]
+    },
+    {
+      "display": "Andy Robertson",
+      "detail": "275 PL apps",
+      "accept": [
+        "andy robertson",
+        "robertson",
+        "andrew robertson",
+        "robbo"
+      ]
+    },
+    {
+      "display": "Alisson Becker",
+      "detail": "270 PL apps",
+      "accept": [
+        "alisson becker",
+        "becker",
+        "alisson"
+      ]
+    },
+    {
+      "display": "Robbie Fowler",
+      "detail": "266 PL apps",
+      "accept": [
+        "robbie fowler",
+        "fowler"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Most Premier League appearances",
+    "asOf": "2026-12-14",
+    "eleventh": "Trent Alexander-Arnold 259 (left the club)",
+    "activePlayers": "Van Dijk 272 + 14 and Alisson 255 + 15 in 2026/27 (Wikipedia, updated 12 Dec); both only add from here, so the set is safe but the order can change",
+    "verified": "All ten totals recomputed from player_matches (every appearance row, by player ID) through 2025/26, plus 2026/27 league appearances for active players from Wikipedia season pages (dates in the notes). Matches the brief's 11v11 figures exactly. Counts for ACTIVE players change weekly: re-check on publication day.",
+    "source": "11v11.com team appearance tables (brief), player_matches.csv, Wikipedia 2026/27 season pages"
+  }
+}

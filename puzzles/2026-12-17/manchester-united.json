@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-17",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 players with the most Premier League appearances for Man United",
+  "note": "Premier League only · Starts and substitute appearances both count · Tied totals can appear in either order · As of 14 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ryan Giggs",
+      "detail": "632 PL apps",
+      "accept": [
+        "ryan giggs",
+        "giggs"
+      ]
+    },
+    {
+      "display": "Paul Scholes",
+      "detail": "499 PL apps",
+      "accept": [
+        "paul scholes",
+        "scholes"
+      ]
+    },
+    {
+      "display": "David de Gea",
+      "detail": "415 PL apps",
+      "accept": [
+        "david de gea",
+        "gea",
+        "de gea"
+      ]
+    },
+    {
+      "display": "Gary Neville",
+      "detail": "400 PL apps",
+      "accept": [
+        "gary neville",
+        "neville"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "393 PL apps",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Roy Keane",
+      "detail": "326 PL apps",
+      "accept": [
+        "roy keane",
+        "keane"
+      ]
+    },
+    {
+      "display": "Michael Carrick",
+      "detail": "316 PL apps",
+      "accept": [
+        "michael carrick",
+        "carrick"
+      ]
+    },
+    {
+      "display": "Rio Ferdinand",
+      "detail": "312 PL apps",
+      "accept": [
+        "rio ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Denis Irwin",
+      "detail": "296 PL apps",
+      "accept": [
+        "denis irwin",
+        "irwin"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "294 PL apps",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Most Premier League appearances",
+    "asOf": "2026-12-14",
+    "eleventh": "Patrice Evra 273",
+    "activePlayers": "Rashford 287 + 7 (4 starts, 3 sub) in 2026/27 (Wikipedia, updated 13 Dec). He is 2 behind Irwin, so order can change but not the set",
+    "verified": "All ten totals recomputed from player_matches (every appearance row, by player ID) through 2025/26, plus 2026/27 league appearances for active players from Wikipedia season pages (dates in the notes). Matches the brief's 11v11 figures exactly. Counts for ACTIVE players change weekly: re-check on publication day.",
+    "source": "11v11.com team appearance tables (brief), player_matches.csv, Wikipedia 2026/27 season pages"
+  }
+}

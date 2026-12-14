@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-17",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players with the most Premier League appearances for Man City",
+  "note": "Premier League only · Starts and substitute appearances both count · Tied totals can appear in either order · As of 14 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "David Silva",
+      "detail": "309 PL apps",
+      "accept": [
+        "david silva"
+      ]
+    },
+    {
+      "display": "Bernardo Silva",
+      "detail": "304 PL apps",
+      "accept": [
+        "bernardo silva"
+      ]
+    },
+    {
+      "display": "Kevin De Bruyne",
+      "detail": "285 PL apps",
+      "accept": [
+        "kevin de bruyne",
+        "bruyne",
+        "de bruyne",
+        "kdb"
+      ]
+    },
+    {
+      "display": "Ederson",
+      "detail": "276 PL apps",
+      "accept": [
+        "ederson",
+        "ederson moraes"
+      ]
+    },
+    {
+      "display": "Sergio Agüero",
+      "detail": "275 PL apps",
+      "accept": [
+        "sergio agüero",
+        "agüero",
+        "sergio aguero",
+        "aguero",
+        "kun aguero"
+      ]
+    },
+    {
+      "display": "Joe Hart",
+      "detail": "266 PL apps",
+      "accept": [
+        "joe hart",
+        "hart"
+      ]
+    },
+    {
+      "display": "Vincent Kompany",
+      "detail": "265 PL apps",
+      "accept": [
+        "vincent kompany",
+        "kompany"
+      ]
+    },
+    {
+      "display": "Fernandinho",
+      "detail": "264 PL apps",
+      "accept": [
+        "fernandinho"
+      ]
+    },
+    {
+      "display": "Richard Dunne",
+      "detail": "253 PL apps",
+      "accept": [
+        "richard dunne",
+        "dunne"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "236 PL apps",
+      "accept": [
+        "phil foden",
+        "foden",
+        "philip foden"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Most Premier League appearances",
+    "asOf": "2026-12-14",
+    "eleventh": "Yaya Touré 230 and Pablo Zabaleta 230 (tied 11th)",
+    "activePlayers": "Foden 225 + 11 in 2026/27 (Wikipedia, updated 12 Dec). Bernardo Silva and Ederson have left, so their totals are final",
+    "verified": "All ten totals recomputed from player_matches (every appearance row, by player ID) through 2025/26, plus 2026/27 league appearances for active players from Wikipedia season pages (dates in the notes). Matches the brief's 11v11 figures exactly. Counts for ACTIVE players change weekly: re-check on publication day.",
+    "source": "11v11.com team appearance tables (brief), player_matches.csv, Wikipedia 2026/27 season pages"
+  }
+}

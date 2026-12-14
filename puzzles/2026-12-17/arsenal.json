@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-17",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players with the most Premier League appearances for Arsenal",
+  "note": "Premier League only · Starts and substitute appearances both count · Tied totals can appear in either order · As of 14 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ray Parlour",
+      "detail": "333 PL apps",
+      "accept": [
+        "ray parlour",
+        "parlour"
+      ]
+    },
+    {
+      "display": "David Seaman",
+      "detail": "325 PL apps",
+      "accept": [
+        "david seaman",
+        "seaman"
+      ]
+    },
+    {
+      "display": "Dennis Bergkamp",
+      "detail": "315 PL apps",
+      "accept": [
+        "dennis bergkamp",
+        "bergkamp"
+      ]
+    },
+    {
+      "display": "Martin Keown",
+      "detail": "310 PL apps",
+      "accept": [
+        "martin keown",
+        "keown"
+      ]
+    },
+    {
+      "display": "Lee Dixon",
+      "detail": "305 PL apps",
+      "accept": [
+        "lee dixon",
+        "dixon"
+      ]
+    },
+    {
+      "display": "Patrick Vieira",
+      "detail": "279 PL apps",
+      "accept": [
+        "patrick vieira",
+        "vieira"
+      ]
+    },
+    {
+      "display": "Nigel Winterburn",
+      "detail": "270 PL apps",
+      "accept": [
+        "nigel winterburn",
+        "winterburn"
+      ]
+    },
+    {
+      "display": "Theo Walcott",
+      "detail": "270 PL apps",
+      "accept": [
+        "theo walcott",
+        "walcott"
+      ]
+    },
+    {
+      "display": "Aaron Ramsey",
+      "detail": "262 PL apps",
+      "accept": [
+        "aaron ramsey",
+        "ramsey"
+      ]
+    },
+    {
+      "display": "Thierry Henry",
+      "detail": "258 PL apps",
+      "accept": [
+        "thierry henry",
+        "henry"
+      ]
+    }
+  ],
+  "editorial": {
+    "category": "Most Premier League appearances",
+    "asOf": "2026-12-14",
+    "eleventh": "Laurent Koscielny 255 and Tony Adams 255 (tied 11th)",
+    "activePlayers": "Bukayo Saka (ACTIVE) 233 after 7 league apps in 2026/27; needs 26 more to reach the top ten",
+    "verified": "All ten totals recomputed from player_matches (every appearance row, by player ID) through 2025/26, plus 2026/27 league appearances for active players from Wikipedia season pages (dates in the notes). Matches the brief's 11v11 figures exactly. Counts for ACTIVE players change weekly: re-check on publication day.",
+    "source": "11v11.com team appearance tables (brief), player_matches.csv, Wikipedia 2026/27 season pages"
+  }
+}
