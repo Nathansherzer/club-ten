@@ -485,6 +485,8 @@ button.guess:disabled { opacity: 0.5; cursor: not-allowed; }
 }
 .endcard h2        { font-size: 1.15rem; margin-bottom: 6px; }
 .endcard .scoreline { font-size: 1.6rem; margin: 4px 0 10px; }
+.endcard .peer-compare { color: var(--text); font-size: 0.9rem; line-height: 1.4; margin: 0 0 10px; }
+.endcard .peer-compare:empty { display: none; }
 .endcard .stats    { color: var(--muted); font-size: 0.83rem; margin-bottom: 10px; }
 
 .countdown {
