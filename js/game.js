@@ -838,6 +838,7 @@ function showEndCard(won) {
     document.getElementById("statsLine").textContent =
       `${streakMsg}  ·  Played: ${stats.played}  ·  Perfect: ${stats.perfect}`;
     renderScoreChart(stats.scores);
+    loadPeerCompare();
     startCountdown();
   }
 
@@ -849,6 +850,78 @@ function showEndCard(won) {
   if (rival && rivalEl && !isArchivePlay) {
     rivalEl.innerHTML = `<a href="/${rival.club}" class="rival-btn" onclick="if(typeof gtag==='function')gtag('event','rival_click',{from_club:'${club}',to_club:'${rival.club}'})">Try today's ${rival.label} puzzle →</a>`;
   }
+}
+
+
+/* ==========================================================
+   PEER COMPARISON — "You found more answers than 72% of today's players"
+   Sends the finished score once to /api/result (anonymous counts only,
+   no names or IDs) and shows one line on the end card. If the service is
+   not configured or fails, nothing is shown.
+   ========================================================== */
+
+const PEER_MIN_COUNT   = 3;   // other finished players needed to show any comparison
+const PEER_MIN_PERCENT = 10;  // other finished players needed before we show a percentage
+
+function getPlayId() {
+  const key = `ct_pid_${londonDateString()}_${club}`;
+  try {
+    let id = localStorage.getItem(key);
+    if (!id) {
+      id = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(36).slice(2))
+        .replace(/[^A-Za-z0-9_-]/g, "");
+      localStorage.setItem(key, id);
+    }
+    return id;
+  } catch { return null; }
+}
+
+function peerMessage(d, label) {
+  const others = d.n - 1;
+  if (others < PEER_MIN_COUNT) return { main: `You're one of the first to finish today's ${label} puzzle.` };
+  if (others < PEER_MIN_PERCENT) {
+    return d.below > 0
+      ? { main: `You found more answers than ${d.below} of the ${others} other players so far today.` }
+      : { main: `${others} other players have finished today's ${label} puzzle so far.` };
+  }
+  const tie = d.equal > 0 ? Math.round(d.equal * 100 / others) : 0;
+  const small = tie >= 1 ? `${tie}% found the same number as you.` : "";
+  if (d.score === 10) {
+    const share = Math.round(d.perfect * 100 / d.n);
+    return { main: `Perfect score! ${share <= 40 ? "Only " : ""}${share}% of today's ${label} players have found all ten so far.` };
+  }
+  const pct = Math.floor(d.below * 100 / others);
+  if (pct > 0) return { main: `You found more answers than ${pct}% of today's ${label} players so far.`, small };
+  if (d.equal > 0) return { main: `${tie}% of today's ${label} players so far found the same number as you.` };
+  return { main: `All ${others} other players so far found more answers. Today's board is a tough one.` };
+}
+
+async function loadPeerCompare() {
+  const el = document.getElementById("peerCompare");
+  if (!el || isArchivePlay || !puzzle) return;
+  const id = getPlayId();
+  if (!id) return;
+  try {
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 4000);
+    const res = await fetch("/api/result", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ club, date: puzzle.date, score: found.size, id }),
+      signal: ctl.signal
+    });
+    clearTimeout(timer);
+    if (!res.ok) return;
+    const d = await res.json();
+    if (!d || !d.available) return;
+    const m = peerMessage(d, CLUB_NAMES[club] || "club");
+    el.textContent = m.main;
+    if (m.small) {
+      const sm = document.createElement("small");
+      sm.textContent = m.small;
+      el.appendChild(sm);
+    }
+  } catch { /* leave the line empty */ }
 }
 
 function renderScoreChart(scores) {
