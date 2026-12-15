@@ -26,8 +26,15 @@
 
 import { VALID_CLUBS, londonToday } from "../lib/puzzle-meta.js";
 
-const URL_  = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL || process.env.STORAGE_KV_REST_API_URL;
-const TOKEN = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN || process.env.STORAGE_KV_REST_API_TOKEN;
+// Use a matched URL + token pair. The STORAGE_-prefixed pair (the Vercel
+// integration's connection name) wins, so a stale unprefixed variable from an
+// older database can never be mixed in.
+const PAIRS = [
+  [process.env.STORAGE_KV_REST_API_URL, process.env.STORAGE_KV_REST_API_TOKEN],
+  [process.env.UPSTASH_REDIS_REST_URL, process.env.UPSTASH_REDIS_REST_TOKEN],
+  [process.env.KV_REST_API_URL, process.env.KV_REST_API_TOKEN]
+];
+const [URL_, TOKEN] = PAIRS.find(([u, t]) => u && t) || [];
 
 const DAY = 86400;
 
