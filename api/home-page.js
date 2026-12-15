@@ -3,54 +3,56 @@
    URL: GET /  (via vercel.json rewrite)
 
    The homepage never personalizes to one club server-side — the
-   saved club lives only in the visitor's localStorage, and even
-   client-side, js/game.js always shows the picker on "/" regardless
-   (onHomepage → showPicker(), unconditionally). So instead of one
-   question, this renders a small additive section listing all six
-   clubs' current question with a link to that club's page. Nothing
-   else in index.html is touched — the picker and hidden game shell
-   are served exactly as before, so there is no hydration conflict.
+   saved club lives only in the visitor's localStorage, and
+   js/game.js always shows the picker on "/". So this adds one small
+   server-rendered section right after the picker: the newest
+   "Stories" (articles), each with a short summary, read from the card
+   list in blog/index.html so it needs no separate upkeep. Nothing else
+   in index.html is touched — the picker and hidden game shell are
+   served exactly as before, so there is no hydration conflict.
 
-   Inserted right after the club-picker buttons, not above them —
-   position in the page has no bearing on whether a crawler reads it;
-   it's still real server-rendered text in the same response body
-   either way. Kept below the picker purely so a first-time visitor
-   sees "pick your club" before the day's question list.
+   The old "Today's Club Ten challenges" list of ten questions was
+   removed on purpose: it added no value for readers and made the page
+   look thin to Google's content review.
    ========================================================== */
 
 import { readFile } from "fs/promises";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
-import { VALID_CLUBS, CLUB_NAMES, londonToday, esc, loadTodayPuzzle } from "../lib/puzzle-meta.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+const STORY_COUNT = 4;
+
+// Newest stories, parsed from the blog index cards (newest first).
+async function renderStories() {
+  let idx;
+  try { idx = await readFile(join(ROOT, "blog", "index.html"), "utf-8"); } catch { return ""; }
+  const cards = [...idx.matchAll(/<a class="blog-card" href="([^"]+)">\s*<span class="blog-card-date">([^<]+)<\/span>\s*<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].slice(0, STORY_COUNT);
+  if (!cards.length) return "";
+  const items = cards.map(([, href, date, title, blurb]) => {
+    const b = blurb.replace(/<[^>]+>/g, "").trim();
+    return `
+      <article class="story-item">
+        <h3><a href="${href}">${title.trim()}</a></h3>
+        <span class="story-date">${date}</span>
+        <p>${b}</p>
+      </article>`;
+  }).join("");
+  return `
+  <section class="seo-section stories-section" id="latestStories">
+    <h2>Latest Club Ten stories</h2>
+    <div class="stories-list">${items}
+    </div>
+    <p class="stories-all"><a href="/blog">All stories</a></p>
+  </section>
+`;
+}
 
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).send("Method not allowed");
 
-  const today = londonToday();
-
-  const rows = await Promise.all([...VALID_CLUBS].map(async club => {
-    const { data } = await loadTodayPuzzle(ROOT, club, today);
-    return { club, name: CLUB_NAMES[club], question: data ? data.question : null };
-  }));
-
-  const listHtml = rows.map(({ club, name, question }) => `
-      <li>
-        <a href="/${club}">
-          <strong>${esc(name)}:</strong>
-          ${question ? esc(question) : "today's puzzle is being prepared"}
-        </a>
-      </li>`).join("");
-
-  const section = `
-  <section class="seo-section" id="todaysChallenges">
-    <h2>Today's Club Ten challenges</h2>
-    <p>A new top-10 question for each club, every day. Pick one to play.</p>
-    <ul class="today-challenges-list">${listHtml}
-    </ul>
-  </section>
-`;
+  const section = await renderStories();
 
   let template;
   try {

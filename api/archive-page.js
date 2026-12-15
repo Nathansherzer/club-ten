@@ -57,10 +57,10 @@ async function renderBlog() {
       </div>`;
   }).join("");
   return `<section class="seo-section archive-info">
-    <h2>Latest from the Club Ten blog</h2>
+    <h2>Latest Club Ten stories</h2>
     <div class="archive-blog-list">${items}
     </div>
-    <p><a href="/blog">All blog posts</a></p>
+    <p><a href="/blog">All stories</a></p>
   </section>`;
 }
 
