@@ -26,8 +26,8 @@
 
 import { VALID_CLUBS, londonToday } from "../lib/puzzle-meta.js";
 
-const URL_  = process.env.UPSTASH_REDIS_REST_URL   || process.env.KV_REST_API_URL;
-const TOKEN = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
+const URL_  = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL || process.env.STORAGE_KV_REST_API_URL;
+const TOKEN = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN || process.env.STORAGE_KV_REST_API_TOKEN;
 
 const DAY = 86400;
 
