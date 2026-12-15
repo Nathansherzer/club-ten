@@ -29,6 +29,7 @@ const DAILY = [
 const STATIC = [
   { loc: "/how-to-play", changefreq: "monthly", priority: "0.5", lastmod: "2026-10-14" },
   { loc: "/blog",        changefreq: "weekly",  priority: "0.7", lastmod: "2026-11-10" },
+  { loc: "/author/nathan-sherzer", changefreq: "monthly", priority: "0.5", lastmod: "2026-12-16" },
   { loc: "/about",       changefreq: "monthly", priority: "0.6", lastmod: "2026-10-14" },
   { loc: "/privacy",     changefreq: "monthly", priority: "0.3", lastmod: "2026-10-14" },
   { loc: "/contact",     changefreq: "monthly", priority: "0.3", lastmod: "2026-10-14" },
