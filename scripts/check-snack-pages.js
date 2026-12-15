@@ -104,7 +104,7 @@ for (const [name, mod, q] of jobs) {
 report("blog index (static)", checkIncluded("blog/index", readFileSync(join(ROOT, "blog/index.html"), "utf8")));
 // Owner decision (25 Nov): About/Contact/How to Play = CMP + consent-gated analytics, no ads.
 // Privacy/reference/utm-links = shared CMP controls + Cookie settings only: no analytics, no ads.
-for (const p of ["about.html", "contact.html", "how-to-play.html"]) report(`non-ad analytics ${p}`, checkNonAd(p, readFileSync(join(ROOT, p), "utf8"), "analytics"));
+for (const p of ["about.html", "contact.html", "how-to-play.html", "author/nathan-sherzer.html"]) report(`non-ad analytics ${p}`, checkNonAd(p, readFileSync(join(ROOT, p), "utf8"), "analytics"));
 for (const p of ["privacy.html", "reference.html", "utm-links.html"]) report(`non-ad no-analytics ${p}`, checkNonAd(p, readFileSync(join(ROOT, p), "utf8"), "cmp"));
 
 // ---- every blog-src file (published, scheduled, or not yet registered) gets the canonical integration ----

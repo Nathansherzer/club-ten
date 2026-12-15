@@ -14,6 +14,7 @@ Club Ten is a club-specific take on the "tenaball" / "ten-a-ball" style of trivi
 - [Archive](https://topclubten.com/archive): browse and replay past puzzles
 - [Stories](https://topclubten.com/blog): weekly articles on Premier League records, history, and stats
 - [How to play](https://topclubten.com/how-to-play): rules and format
+- [Nathan Sherzer](https://topclubten.com/author/nathan-sherzer): author and founder of Club Ten
 - [About](https://topclubten.com/about): what the site is and how puzzles are researched
 
 ## Club pages
