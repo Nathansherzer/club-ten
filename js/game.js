@@ -860,7 +860,6 @@ function showEndCard(won) {
    not configured or fails, nothing is shown.
    ========================================================== */
 
-const PEER_MIN_COUNT   = 3;   // other finished players needed to show any comparison
 const PEER_MIN_PERCENT = 10;  // other finished players needed before we show a percentage
 
 function getPlayId() {
@@ -877,23 +876,17 @@ function getPlayId() {
 }
 
 function peerMessage(d, label) {
+  // Only two kinds of line are ever shown, and never how many people played:
+  // "one of the first" until enough others have finished, then a percentage.
   const others = d.n - 1;
-  if (others < PEER_MIN_COUNT) return { main: `You're one of the first to finish today's ${label} puzzle.` };
-  if (others < PEER_MIN_PERCENT) {
-    return d.below > 0
-      ? { main: `You found more answers than ${d.below} of the ${others} other players so far today.` }
-      : { main: `${others} other players have finished today's ${label} puzzle so far.` };
-  }
-  const tie = d.equal > 0 ? Math.round(d.equal * 100 / others) : 0;
-  const small = tie >= 1 ? `${tie}% found the same number as you.` : "";
+  if (others < PEER_MIN_PERCENT) return { main: `You're one of the first to finish today's ${label} puzzle.` };
   if (d.score === 10) {
     const share = Math.round(d.perfect * 100 / d.n);
     return { main: `Perfect score! ${share <= 40 ? "Only " : ""}${share}% of today's ${label} players have found all ten so far.` };
   }
   const pct = Math.floor(d.below * 100 / others);
-  if (pct > 0) return { main: `You found more answers than ${pct}% of today's ${label} players so far.`, small };
-  if (d.equal > 0) return { main: `${tie}% of today's ${label} players so far found the same number as you.` };
-  return { main: `All ${others} other players so far found more answers. Today's board is a tough one.` };
+  if (pct > 0) return { main: `You found more answers than ${pct}% of today's ${label} players so far.` };
+  return { main: `Tough one today: most ${label} players so far found more answers than you.` };
 }
 
 async function loadPeerCompare() {
@@ -916,11 +909,6 @@ async function loadPeerCompare() {
     if (!d || !d.available) return;
     const m = peerMessage(d, CLUB_NAMES[club] || "club");
     el.textContent = m.main;
-    if (m.small) {
-      const sm = document.createElement("small");
-      sm.textContent = m.small;
-      el.appendChild(sm);
-    }
   } catch { /* leave the line empty */ }
 }
 

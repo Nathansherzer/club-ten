@@ -45,16 +45,16 @@ r = await call({ club: "arsenal", date, score: 5, id: "x" }); ok(r.s === 400, "b
 
 // end-card wording, taken straight from js/game.js
 const src = readFileSync(new URL("../js/game.js", import.meta.url), "utf8");
-const m = src.match(/const PEER_MIN_COUNT[\s\S]*?function getPlayId/)[0].replace("function getPlayId", "");
+const m = src.match(/const PEER_MIN_PERCENT[^\n]*/)[0];
 const pm = src.match(/function peerMessage[\s\S]*?\n}\n/)[0];
-const peerMessage = new Function(m + pm + "; return peerMessage;")();
-const t = (d) => JSON.stringify(peerMessage({ equal: 0, perfect: 0, ...d }, "Spurs"));
-ok(t({ n: 1, below: 0, score: 5 }).includes("one of the first"), "n=1 -> first");
-ok(t({ n: 6, below: 4, score: 5 }).includes("more answers than 4 of the 5 other players"), "small count wording");
-ok(t({ n: 6, below: 0, score: 1 }).includes("5 other players have finished"), "small, none below");
-ok(t({ n: 101, below: 72, score: 6, equal: 10 }).includes("72% of today's Spurs players so far") && t({ n: 101, below: 72, score: 6, equal: 10 }).includes("10% found the same"), "percentage + tie note");
-ok(t({ n: 101, below: 0, score: 0, equal: 20 }).includes("20% of today's Spurs players so far found the same"), "pct 0 with ties");
-ok(t({ n: 101, below: 0, score: 0, equal: 0 }).includes("All 100 other players"), "everyone higher");
+const peerMessage = new Function(m + "\n" + pm + "; return peerMessage;")();
+const t = (d) => peerMessage({ equal: 0, perfect: 0, ...d }, "Spurs").main;
+ok(t({ n: 1, below: 0, score: 5 }).includes("one of the first"), "n=1 -> one of the first");
+ok(t({ n: 10, below: 7, score: 5 }).includes("one of the first"), "9 others -> still one of the first");
+ok(!/\d+ (other )?players/.test(t({ n: 6, below: 4, score: 5 })), "never shows how many played");
+ok(t({ n: 11, below: 7, score: 5 }).includes("70% of today's Spurs players so far"), "10 others -> percentage");
+ok(t({ n: 101, below: 72, score: 6, equal: 10 }) === "You found more answers than 72% of today's Spurs players so far.", "percentage wording, no tie line");
+ok(t({ n: 101, below: 0, score: 0 }).includes("Tough one today"), "nobody below -> tough one");
 ok(t({ n: 50, below: 49, score: 10, perfect: 5 }).includes("Only 10%"), "perfect score wording");
 srv.close();
 console.log(fail ? `\n${fail} FAILED` : "\nall passed"); process.exit(fail ? 1 : 0);
