@@ -837,7 +837,25 @@ header .logo a:hover { opacity: 0.85; }
 }
 .club-switch-links a:hover { border-color: var(--green); }
 
-/* Today's Club Ten challenges (homepage) */
+/* Latest stories (homepage) */
+.stories-section { text-align: left; }
+.stories-section > h2 { text-align: center; }
+.stories-list { display: flex; flex-direction: column; gap: 10px; }
+.story-item {
+  background: var(--card);
+  border: 1px solid var(--slot-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.story-item h3 { margin: 0; font-size: 0.95rem; line-height: 1.35; }
+.story-item h3 a { color: var(--text); text-decoration: none; }
+.story-item h3 a:hover { color: var(--green); }
+.story-item .story-date { display: block; color: var(--muted); font-size: 0.75rem; margin-top: 3px; }
+.story-item p { color: var(--muted); font-size: 0.85rem; line-height: 1.55; margin-top: 6px; }
+.stories-all { text-align: center; margin-top: 12px; font-size: 0.85rem; }
+.stories-all a { color: var(--green); }
+
+/* Today's Club Ten challenges (homepage, no longer used) */
 .today-challenges-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .today-challenges-list a {
   display: block;

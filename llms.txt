@@ -12,7 +12,7 @@ Club Ten is a club-specific take on the "tenaball" / "ten-a-ball" style of trivi
 
 - [Homepage](https://topclubten.com/): pick a club and play today's puzzle
 - [Archive](https://topclubten.com/archive): browse and replay past puzzles
-- [Blog](https://topclubten.com/blog): weekly articles on Premier League records, history, and stats
+- [Stories](https://topclubten.com/blog): weekly articles on Premier League records, history, and stats
 - [How to play](https://topclubten.com/how-to-play): rules and format
 - [About](https://topclubten.com/about): what the site is and how puzzles are researched
 
@@ -29,7 +29,7 @@ Club Ten is a club-specific take on the "tenaball" / "ten-a-ball" style of trivi
 - [Everton](https://topclubten.com/everton)
 - [Aston Villa](https://topclubten.com/aston-villa)
 
-## Blog posts
+## Stories
 
 - [The Left-Back on Everton's Top Scorers List: David Unsworth](https://topclubten.com/blog/everton-david-unsworth-top-scorers) (14 December 2026): David Unsworth is eighth on Everton's Premier League scorers list with 33 goals, 19 from penalties.
 - [Dutch Players in the Premier League: Most Appearances by Club](https://topclubten.com/blog/dutch-players-premier-league) (26 August 2026): Bergkamp's first touch and the Dutch players with the most Premier League appearances for each Big Six club.

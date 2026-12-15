@@ -55,7 +55,7 @@
     "api/puzzle-page.js":  { "includeFiles": "puzzles/**" },
     "api/sitemap.js":      { "includeFiles": "puzzles/**" },
     "api/blog-post.js":    { "includeFiles": "blog-src/**" },
-    "api/home-page.js":    { "includeFiles": "{puzzles/**,templates/index.html}" },
+    "api/home-page.js":    { "includeFiles": "{templates/index.html,blog/index.html}" },
     "api/archive-page.js": { "includeFiles": "{puzzles/**,templates/archive.html,blog/index.html}" },
     "api/club-page.js":    { "includeFiles": "{puzzles/**,templates/*.html}" }
   },
