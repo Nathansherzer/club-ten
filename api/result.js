@@ -95,7 +95,7 @@ export default async function handler(req, res) {
     const flat = out[out.length - 1] || [];
     return res.status(200).json({ available: true, ...summarise(flat, score) });
   } catch (e) {
-    console.error("[club-ten] result api:", e.message, e.cause && (e.cause.code || e.cause.message), "url:", String(URL_).replace(/\/\/[^@/]*@/, "//***@").slice(0, 40));
+    console.error("[club-ten] result api:", e.message);
     return res.status(200).json({ available: false });
   }
 }
