@@ -39,23 +39,23 @@ export const POSTS = {
 // section gaining source links) without re-parsing every post's HTML.
 // Equal to the publish date for any post that's never been revised.
 export const UPDATED = {
-  "everton-david-unsworth-top-scorers":   "2026-12-15",
-  "spurs-oldest-players-segers-wilson":       "2026-12-03",
-  "scott-parker-spurs-quiz":                  "2026-11-18",
-  "arsenal-ten-managers-history":             "2026-11-12",
-  "tottenham-manchester-city-penalty-misses": "2026-11-10",
-  "premier-league-points-deductions-history": "2026-10-01",
-  "brazilian-players-premier-league":      "2026-12-10",
-  "dutch-players-premier-league":          "2026-12-10",
-  "academy-graduates-premier-league":      "2026-11-10",
-  "club-captains-premier-league":          "2026-11-10",
-  "player-of-the-month-premier-league":      "2026-09-01",
-  "spurs-tottenham-trivia":                  "2026-09-02",
-  "arsenal-trivia":                          "2026-09-03",
-  "chelsea-trivia":                          "2026-09-04",
-  "liverpool-trivia":                        "2026-09-05",
-  "manchester-united-trivia":                "2026-09-06",
-  "manchester-city-trivia":                  "2026-09-07"
+  "everton-david-unsworth-top-scorers":   "2026-12-16",
+  "spurs-oldest-players-segers-wilson":       "2026-12-16",
+  "scott-parker-spurs-quiz":                  "2026-12-16",
+  "arsenal-ten-managers-history":             "2026-12-16",
+  "tottenham-manchester-city-penalty-misses": "2026-12-16",
+  "premier-league-points-deductions-history": "2026-12-16",
+  "brazilian-players-premier-league":      "2026-12-16",
+  "dutch-players-premier-league":          "2026-12-16",
+  "academy-graduates-premier-league":      "2026-12-16",
+  "club-captains-premier-league":          "2026-12-16",
+  "player-of-the-month-premier-league":      "2026-12-16",
+  "spurs-tottenham-trivia":                  "2026-12-16",
+  "arsenal-trivia":                          "2026-12-16",
+  "chelsea-trivia":                          "2026-12-16",
+  "liverpool-trivia":                        "2026-12-16",
+  "manchester-united-trivia":                "2026-12-16",
+  "manchester-city-trivia":                  "2026-12-16"
 };
 
 function londonToday() {
