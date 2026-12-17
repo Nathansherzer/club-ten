@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-18",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the last 10 different opponents that Chelsea came from behind to beat in the Premier League",
+  "note": "Must have trailed at any point before winning · Premier League only · Different opponents · Most recent first · As of 16 December 2026",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Crystal Palace",
+      "detail": "2-1 (H) · Dec 2, 2026",
+      "accept": [
+        "crystal palace",
+        "palace",
+        "cpfc",
+        "eagles"
+      ]
+    },
+    {
+      "display": "Aston Villa",
+      "detail": "4-1 (A) · Mar 4, 2026",
+      "accept": [
+        "aston villa",
+        "villa"
+      ]
+    },
+    {
+      "display": "West Ham United",
+      "detail": "3-2 (H) · Jan 31, 2026",
+      "accept": [
+        "west ham united",
+        "west ham",
+        "hammers"
+      ]
+    },
+    {
+      "display": "Fulham",
+      "detail": "2-1 (A) · Apr 20, 2025",
+      "accept": [
+        "fulham"
+      ]
+    },
+    {
+      "display": "Tottenham Hotspur",
+      "detail": "4-3 (A) · Dec 8, 2024",
+      "accept": [
+        "tottenham hotspur",
+        "tottenham",
+        "spurs",
+        "thfc"
+      ]
+    },
+    {
+      "display": "Brighton & Hove Albion",
+      "detail": "4-2 (H) · Sep 28, 2024",
+      "accept": [
+        "brighton & hove albion",
+        "brighton and hove albion",
+        "brighton hove albion",
+        "brighton",
+        "seagulls"
+      ]
+    },
+    {
+      "display": "Nottingham Forest",
+      "detail": "3-2 (A) · May 11, 2024",
+      "accept": [
+        "nottingham forest",
+        "forest",
+        "nottm forest",
+        "nffc"
+      ]
+    },
+    {
+      "display": "Manchester United",
+      "detail": "4-3 (H) · Apr 4, 2024",
+      "accept": [
+        "manchester united",
+        "man united",
+        "man utd",
+        "mufc"
+      ]
+    },
+    {
+      "display": "Burnley",
+      "detail": "4-1 (A) · Oct 7, 2023",
+      "accept": [
+        "burnley",
+        "clarets"
+      ]
+    },
+    {
+      "display": "Leeds United",
+      "detail": "3-2 (H) · Dec 11, 2021",
+      "accept": [
+        "leeds united",
+        "leeds",
+        "leeds utd"
+      ]
+    }
+  ],
+  "editorial": {
+    "scope": "Comeback victories: the club must have trailed at any point and then won, Premier League since 1992/93, different opponents, most recent first, cutoff 16 December 2026. Scores are shown club first.",
+    "eleventhForQAOnly": {
+      "opponent": "Manchester City",
+      "date": "2021-05-08",
+      "venue": "Away",
+      "score": "2-1"
+    },
+    "method": "Score progressions rebuilt from every goal, penalty and own-goal event (1992/93 to 2025/26 from PL-History-Dashboard matches.csv + match_events.csv, 0 of 13,166 matches disagreed with the recorded final score; 2026/27 from Wikipedia club season pages, goals checked against final scores). A win counts only if the club's score was below the opponent's at some point. Same-minute goals by both sides were checked; none changed an answer.",
+    "ranking": [
+      {
+        "rank": 1,
+        "opponent": "Crystal Palace",
+        "date": "2026-12-02",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 2,
+        "opponent": "Aston Villa",
+        "date": "2026-03-04",
+        "venue": "Away",
+        "score": "4-1"
+      },
+      {
+        "rank": 3,
+        "opponent": "West Ham United",
+        "date": "2026-01-31",
+        "venue": "Home",
+        "score": "3-2"
+      },
+      {
+        "rank": 4,
+        "opponent": "Fulham",
+        "date": "2025-04-20",
+        "venue": "Away",
+        "score": "2-1"
+      },
+      {
+        "rank": 5,
+        "opponent": "Tottenham Hotspur",
+        "date": "2024-12-08",
+        "venue": "Away",
+        "score": "4-3"
+      },
+      {
+        "rank": 6,
+        "opponent": "Brighton & Hove Albion",
+        "date": "2024-09-28",
+        "venue": "Home",
+        "score": "4-2"
+      },
+      {
+        "rank": 7,
+        "opponent": "Nottingham Forest",
+        "date": "2024-05-11",
+        "venue": "Away",
+        "score": "3-2"
+      },
+      {
+        "rank": 8,
+        "opponent": "Manchester United",
+        "date": "2024-04-04",
+        "venue": "Home",
+        "score": "4-3"
+      },
+      {
+        "rank": 9,
+        "opponent": "Burnley",
+        "date": "2023-10-07",
+        "venue": "Away",
+        "score": "4-1"
+      },
+      {
+        "rank": 10,
+        "opponent": "Leeds United",
+        "date": "2021-12-11",
+        "venue": "Home",
+        "score": "3-2"
+      }
+    ]
+  }
+}
