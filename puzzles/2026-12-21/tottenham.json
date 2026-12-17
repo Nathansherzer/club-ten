@@ -3,10 +3,18 @@
   "club": "tottenham",
   "clubLabel": "Spurs:",
   "clubShort": "Spurs",
-  "question": "name the 10 players in Tottenham Hotspur's current Premier League squad with the most career Premier League goals, for any club",
-  "note": "Career PL goals across all clubs · Current registered squad and eligible U21 players · Ties by career PL appearances · As of 16 December 2026",
+  "question": "name the 10 players in Tottenham Hotspur's current squad with the most career Premier League goals, for any club",
+  "note": "Career PL goals across all clubs · Current squad, players loaned out excluded · Ties by career PL appearances · As of 16 December 2026",
   "placeholder": "Type a player's name…",
   "answers": [
+    {
+      "display": "Richarlison",
+      "detail": "75 career PL goals",
+      "accept": [
+        "richarlison",
+        "richarlison de andrade"
+      ]
+    },
     {
       "display": "James Maddison",
       "detail": "59 career PL goals",
@@ -79,17 +87,9 @@
         "pedro porro",
         "porro"
       ]
-    },
-    {
-      "display": "Rodrigo Bentancur",
-      "detail": "9 career PL goals",
-      "accept": [
-        "rodrigo bentancur",
-        "bentancur"
-      ]
     }
   ],
   "editorial": {
-    "note": "Richarlison (75 career PL goals) excluded: not on the Premier League 2026/27 registered 25-man squad or U21 list published 3 Sep 2026. Robertson ahead of Davies on career apps; Porro ahead of Bentancur."
+    "note": "Richarlison (75 career PL goals) is in Spurs' squad but not on the PL registered 25-man list or U21 list published 3 Sep 2026; included at Nathan's call, wording changed to 'current squad'. Bentancur (9 goals) drops to 11th. Robertson ahead of Davies and Porro ahead of Bentancur on career apps."
   }
 }

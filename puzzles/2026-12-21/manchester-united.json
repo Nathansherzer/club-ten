@@ -3,8 +3,8 @@
   "club": "manchester-united",
   "clubLabel": "Man United:",
   "clubShort": "Man United",
-  "question": "name the 10 players in Manchester United's current Premier League squad with the most career Premier League goals, for any club",
-  "note": "Career PL goals across all clubs · Current registered squad and eligible U21 players · Ties by career PL appearances · As of 16 December 2026",
+  "question": "name the 10 players in Manchester United's current squad with the most career Premier League goals, for any club",
+  "note": "Career PL goals across all clubs · Current squad, players loaned out excluded · Ties by career PL appearances · As of 16 December 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
