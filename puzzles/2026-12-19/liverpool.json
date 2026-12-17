@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-19",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players who scored the most Premier League goals for Liverpool in the 2000s",
+  "note": "January 1, 2000 to December 31, 2009 · Premier League goals only · Ties by most appearances during the period",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Steven Gerrard",
+      "detail": "75 PL goals",
+      "accept": [
+        "steven gerrard",
+        "steve gerrard",
+        "gerrard"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "74 PL goals",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Fernando Torres",
+      "detail": "50 PL goals",
+      "accept": [
+        "fernando torres",
+        "torres"
+      ]
+    },
+    {
+      "display": "Emile Heskey",
+      "detail": "39 PL goals",
+      "accept": [
+        "emile heskey",
+        "heskey"
+      ]
+    },
+    {
+      "display": "Dirk Kuyt",
+      "detail": "32 PL goals",
+      "accept": [
+        "dirk kuyt",
+        "dirk kuijt",
+        "kuyt",
+        "kuijt"
+      ]
+    },
+    {
+      "display": "Danny Murphy",
+      "detail": "23 PL goals",
+      "accept": [
+        "danny murphy"
+      ]
+    },
+    {
+      "display": "Peter Crouch",
+      "detail": "22 PL goals",
+      "accept": [
+        "peter crouch",
+        "crouch"
+      ]
+    },
+    {
+      "display": "John Arne Riise",
+      "detail": "21 PL goals",
+      "accept": [
+        "john arne riise",
+        "riise"
+      ]
+    },
+    {
+      "display": "Sami Hyypiä",
+      "detail": "20 PL goals",
+      "accept": [
+        "sami hyypia",
+        "sami hyypiä",
+        "hyypia",
+        "hyypiä"
+      ]
+    },
+    {
+      "display": "Robbie Fowler",
+      "detail": "19 PL goals",
+      "accept": [
+        "robbie fowler",
+        "fowler"
+      ]
+    }
+  ]
+}

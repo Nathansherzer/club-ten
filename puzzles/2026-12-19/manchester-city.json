@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-19",
+  "club": "manchester-city",
+  "clubLabel": "Manchester City:",
+  "clubShort": "Manchester City",
+  "question": "name the 10 players who scored the most Premier League goals for Manchester City in the 2000s",
+  "note": "January 1, 2000 to December 31, 2009 · Premier League goals only · Ties by most appearances during the period",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Nicolas Anelka",
+      "detail": "37 PL goals",
+      "accept": [
+        "nicolas anelka",
+        "anelka"
+      ]
+    },
+    {
+      "display": "Shaun Wright-Phillips",
+      "detail": "26 PL goals",
+      "accept": [
+        "shaun wright-phillips",
+        "shaun wright phillips",
+        "wright-phillips",
+        "wright phillips",
+        "swp"
+      ]
+    },
+    {
+      "display": "Robbie Fowler",
+      "detail": "21 PL goals",
+      "accept": [
+        "robbie fowler",
+        "fowler"
+      ]
+    },
+    {
+      "display": "Darius Vassell",
+      "detail": "17 PL goals",
+      "accept": [
+        "darius vassell",
+        "vassell"
+      ]
+    },
+    {
+      "display": "Stephen Ireland",
+      "detail": "16 PL goals",
+      "accept": [
+        "stephen ireland",
+        "ireland"
+      ]
+    },
+    {
+      "display": "Joey Barton",
+      "detail": "15 PL goals",
+      "accept": [
+        "joey barton",
+        "barton"
+      ]
+    },
+    {
+      "display": "Paulo Wanchope",
+      "detail": "15 PL goals",
+      "accept": [
+        "paulo wanchope",
+        "wanchope"
+      ]
+    },
+    {
+      "display": "Elano",
+      "detail": "14 PL goals",
+      "accept": [
+        "elano",
+        "elano blumer"
+      ]
+    },
+    {
+      "display": "Robinho",
+      "detail": "14 PL goals",
+      "accept": [
+        "robinho",
+        "robson de souza"
+      ]
+    },
+    {
+      "display": "Shaun Goater",
+      "detail": "13 PL goals",
+      "accept": [
+        "shaun goater",
+        "goater"
+      ]
+    }
+  ]
+}

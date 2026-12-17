@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-19",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players who scored the most Premier League goals for Tottenham Hotspur in the 2000s",
+  "note": "January 1, 2000 to December 31, 2009 · Premier League goals only · Ties by most appearances during the period",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Robbie Keane",
+      "detail": "91 PL goals",
+      "accept": [
+        "robbie keane",
+        "robert keane",
+        "keane"
+      ]
+    },
+    {
+      "display": "Jermain Defoe",
+      "detail": "60 PL goals",
+      "accept": [
+        "jermain defoe",
+        "defoe"
+      ]
+    },
+    {
+      "display": "Dimitar Berbatov",
+      "detail": "27 PL goals",
+      "accept": [
+        "dimitar berbatov",
+        "berbatov"
+      ]
+    },
+    {
+      "display": "Teddy Sheringham",
+      "detail": "22 PL goals",
+      "accept": [
+        "teddy sheringham",
+        "sheringham"
+      ]
+    },
+    {
+      "display": "Jermaine Jenas",
+      "detail": "21 PL goals",
+      "accept": [
+        "jermaine jenas",
+        "jenas"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "21 PL goals",
+      "accept": [
+        "les ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Gus Poyet",
+      "detail": "18 PL goals",
+      "accept": [
+        "gus poyet",
+        "gustavo poyet",
+        "poyet"
+      ]
+    },
+    {
+      "display": "Darren Bent",
+      "detail": "18 PL goals",
+      "accept": [
+        "darren bent",
+        "bent"
+      ]
+    },
+    {
+      "display": "Aaron Lennon",
+      "detail": "15 PL goals",
+      "accept": [
+        "aaron lennon",
+        "lennon"
+      ]
+    },
+    {
+      "display": "Frédéric Kanouté",
+      "detail": "14 PL goals",
+      "accept": [
+        "frederic kanoute",
+        "frédéric kanouté",
+        "kanoute",
+        "kanouté"
+      ]
+    }
+  ],
+  "editorial": {
+    "note": "Kanouté (60 apps) ranks ahead of Mido (48) on 14 goals each."
+  }
+}

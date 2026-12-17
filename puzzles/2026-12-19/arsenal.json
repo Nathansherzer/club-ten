@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-19",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players who scored the most Premier League goals for Arsenal in the 2000s",
+  "note": "January 1, 2000 to December 31, 2009 · Premier League goals only · Ties by most appearances during the period",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Thierry Henry",
+      "detail": "169 PL goals",
+      "accept": [
+        "thierry henry",
+        "henry"
+      ]
+    },
+    {
+      "display": "Robert Pirès",
+      "detail": "62 PL goals",
+      "accept": [
+        "robert pires",
+        "robert pirès",
+        "pires",
+        "pirès"
+      ]
+    },
+    {
+      "display": "Robin van Persie",
+      "detail": "46 PL goals",
+      "accept": [
+        "robin van persie",
+        "van persie",
+        "rvp",
+        "persie"
+      ]
+    },
+    {
+      "display": "Emmanuel Adebayor",
+      "detail": "46 PL goals",
+      "accept": [
+        "emmanuel adebayor",
+        "adebayor"
+      ]
+    },
+    {
+      "display": "Freddie Ljungberg",
+      "detail": "42 PL goals",
+      "accept": [
+        "freddie ljungberg",
+        "fredrik ljungberg",
+        "ljungberg"
+      ]
+    },
+    {
+      "display": "Dennis Bergkamp",
+      "detail": "32 PL goals",
+      "accept": [
+        "dennis bergkamp",
+        "bergkamp"
+      ]
+    },
+    {
+      "display": "Sylvain Wiltord",
+      "detail": "31 PL goals",
+      "accept": [
+        "sylvain wiltord",
+        "wiltord"
+      ]
+    },
+    {
+      "display": "Cesc Fàbregas",
+      "detail": "26 PL goals",
+      "accept": [
+        "cesc fabregas",
+        "cesc fàbregas",
+        "fabregas",
+        "fàbregas",
+        "cesc"
+      ]
+    },
+    {
+      "display": "Patrick Vieira",
+      "detail": "19 PL goals",
+      "accept": [
+        "patrick vieira",
+        "vieira"
+      ]
+    },
+    {
+      "display": "Gilberto Silva",
+      "detail": "17 PL goals",
+      "accept": [
+        "gilberto silva",
+        "gilberto"
+      ]
+    }
+  ]
+}

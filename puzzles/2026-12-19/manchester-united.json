@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-19",
+  "club": "manchester-united",
+  "clubLabel": "Manchester United:",
+  "clubShort": "Manchester United",
+  "question": "name the 10 players who scored the most Premier League goals for Manchester United in the 2000s",
+  "note": "January 1, 2000 to December 31, 2009 · Premier League goals only · Ties by most appearances during the period",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ruud van Nistelrooy",
+      "detail": "95 PL goals",
+      "accept": [
+        "ruud van nistelrooy",
+        "ruud van nistelrooij",
+        "van nistelrooy",
+        "van nistelrooij",
+        "nistelrooy",
+        "nistelrooij"
+      ]
+    },
+    {
+      "display": "Cristiano Ronaldo",
+      "detail": "84 PL goals",
+      "accept": [
+        "cristiano ronaldo",
+        "ronaldo",
+        "cr7"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "79 PL goals",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Paul Scholes",
+      "detail": "64 PL goals",
+      "accept": [
+        "paul scholes",
+        "scholes"
+      ]
+    },
+    {
+      "display": "Ole Gunnar Solskjær",
+      "detail": "50 PL goals",
+      "accept": [
+        "ole gunnar solskjaer",
+        "ole gunnar solskjær",
+        "solskjaer",
+        "solskjær",
+        "ole"
+      ]
+    },
+    {
+      "display": "Ryan Giggs",
+      "detail": "48 PL goals",
+      "accept": [
+        "ryan giggs",
+        "giggs"
+      ]
+    },
+    {
+      "display": "David Beckham",
+      "detail": "32 PL goals",
+      "accept": [
+        "david beckham",
+        "beckham"
+      ]
+    },
+    {
+      "display": "Louis Saha",
+      "detail": "28 PL goals",
+      "accept": [
+        "louis saha",
+        "saha"
+      ]
+    },
+    {
+      "display": "Carlos Tévez",
+      "detail": "19 PL goals",
+      "accept": [
+        "carlos tevez",
+        "carlos tévez",
+        "tevez",
+        "tévez"
+      ]
+    },
+    {
+      "display": "Dwight Yorke",
+      "detail": "19 PL goals",
+      "accept": [
+        "dwight yorke",
+        "yorke"
+      ]
+    }
+  ],
+  "editorial": {
+    "note": "Four players scored 19 goals; Tévez (63 apps) and Yorke (46) rank ahead of Sheringham (44) and Cole (42) on appearances."
+  }
+}

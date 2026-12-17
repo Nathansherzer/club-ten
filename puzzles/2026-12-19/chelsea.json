@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-19",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 players who scored the most Premier League goals for Chelsea in the 2000s",
+  "note": "January 1, 2000 to December 31, 2009 · Premier League goals only · Ties by most appearances during the period",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Frank Lampard",
+      "detail": "89 PL goals",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "Didier Drogba",
+      "detail": "69 PL goals",
+      "accept": [
+        "didier drogba",
+        "drogba"
+      ]
+    },
+    {
+      "display": "Jimmy Floyd Hasselbaink",
+      "detail": "69 PL goals",
+      "accept": [
+        "jimmy floyd hasselbaink",
+        "hasselbaink",
+        "jimmy hasselbaink"
+      ]
+    },
+    {
+      "display": "Eiður Guðjohnsen",
+      "detail": "54 PL goals",
+      "accept": [
+        "eidur gudjohnsen",
+        "eiður guðjohnsen",
+        "gudjohnsen",
+        "guðjohnsen",
+        "eidur"
+      ]
+    },
+    {
+      "display": "Gianfranco Zola",
+      "detail": "29 PL goals",
+      "accept": [
+        "gianfranco zola",
+        "zola"
+      ]
+    },
+    {
+      "display": "Joe Cole",
+      "detail": "26 PL goals",
+      "accept": [
+        "joe cole"
+      ]
+    },
+    {
+      "display": "Nicolas Anelka",
+      "detail": "25 PL goals",
+      "accept": [
+        "nicolas anelka",
+        "anelka"
+      ]
+    },
+    {
+      "display": "Salomon Kalou",
+      "detail": "20 PL goals",
+      "accept": [
+        "salomon kalou",
+        "kalou"
+      ]
+    },
+    {
+      "display": "Hernán Crespo",
+      "detail": "20 PL goals",
+      "accept": [
+        "hernan crespo",
+        "hernán crespo",
+        "crespo"
+      ]
+    },
+    {
+      "display": "John Terry",
+      "detail": "18 PL goals",
+      "accept": [
+        "john terry",
+        "terry"
+      ]
+    }
+  ]
+}
