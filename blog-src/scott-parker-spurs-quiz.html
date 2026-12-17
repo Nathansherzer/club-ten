@@ -70,14 +70,9 @@
       margin-top: 8px;
       text-align: left;
     }
-    /* Always reserve the box before the image loads, so nothing shifts.
-       The hero carries deliberate empty space on its left; on narrow screens
-       that space crowds out the subject, so the box gets taller there and the
-       visible crop shifts toward the figure. */
-    .post-figure--hero img { aspect-ratio: 1672 / 941; object-fit: cover; object-position: center; }
-    @media (max-width: 619px) {
-      .post-figure--hero img { aspect-ratio: 5 / 4; object-position: 74% 50%; }
-    }
+    /* Small portrait photo, centred, so the low-resolution original is never stretched. */
+    .post-figure--portrait { max-width: 260px; margin-left: auto; margin-right: auto; }
+    .post-figure--portrait figcaption a { color: inherit; text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -101,11 +96,11 @@
 
     <p>There is an extra twist to the timing. On <strong>4 November 2026</strong>, one day before the puzzle's date, West Ham United appointed Parker as head coach. A player many of our recorded starters did not find was suddenly making football headlines again.</p>
 
-    <figure class="post-figure post-figure--hero">
-      <img src="/assets/blog/scott-parker/scott-parker-editorial-hero.webp"
-           width="1672" height="941" loading="lazy" decoding="async"
-           alt="AI-generated editorial illustration inspired by Scott Parker in a white-and-navy football kit on a textured football-pitch background.">
-      <figcaption>AI-generated editorial illustration inspired by Scott Parker. Not a historical photograph or an official club image.</figcaption>
+    <figure class="post-figure post-figure--portrait">
+      <img src="/assets/blog/scott-parker/scott-parker-england-2012.jpg"
+           width="434" height="638" loading="lazy" decoding="async"
+           alt="Scott Parker in an England training top at Euro 2012.">
+      <figcaption>Scott Parker with England, 11 June 2012. Photo: Stanislav Vedmid / <a href="https://commons.wikimedia.org/wiki/File:Scott_Parker_2012-06-11.jpg" target="_blank" rel="noopener">Football.ua</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
     </figure>
 
     <h2>What was Spurs Puzzle #114 asking?</h2>
