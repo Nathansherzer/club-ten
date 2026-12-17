@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-20",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 most expensive players in Manchester United's current squad",
+  "note": "Transfer fee paid, per Transfermarkt · Players loaned out are excluded · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Harry Maguire",
+      "detail": "€87m",
+      "accept": [
+        "harry maguire",
+        "maguire"
+      ]
+    },
+    {
+      "display": "Benjamin Šeško",
+      "detail": "€76.5m",
+      "accept": [
+        "benjamin sesko",
+        "benjamin šeško",
+        "sesko",
+        "šeško"
+      ]
+    },
+    {
+      "display": "Carlos Baleba",
+      "detail": "€75.9m",
+      "accept": [
+        "carlos baleba",
+        "baleba"
+      ]
+    },
+    {
+      "display": "Bryan Mbeumo",
+      "detail": "€75m",
+      "accept": [
+        "bryan mbeumo",
+        "mbeumo"
+      ]
+    },
+    {
+      "display": "Matheus Cunha",
+      "detail": "€74.2m",
+      "accept": [
+        "matheus cunha",
+        "cunha"
+      ]
+    },
+    {
+      "display": "Mason Mount",
+      "detail": "€67.7m",
+      "accept": [
+        "mason mount",
+        "mount"
+      ]
+    },
+    {
+      "display": "Bruno Fernandes",
+      "detail": "€65m",
+      "accept": [
+        "bruno fernandes",
+        "fernandes",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Leny Yoro",
+      "detail": "€62m",
+      "accept": [
+        "leny yoro",
+        "yoro"
+      ]
+    },
+    {
+      "display": "Lisandro Martínez",
+      "detail": "€57.37m",
+      "accept": [
+        "lisandro martinez",
+        "lisandro martínez",
+        "lisandro",
+        "martinez",
+        "martínez"
+      ]
+    },
+    {
+      "display": "Andrey Santos",
+      "detail": "€56.3m",
+      "accept": [
+        "andrey santos"
+      ]
+    }
+  ]
+}

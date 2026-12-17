@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-20",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 most expensive players in Tottenham Hotspur's current squad",
+  "note": "Transfer fee paid, per Transfermarkt · Players loaned out are excluded · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Sandro Tonali",
+      "detail": "€108m",
+      "accept": [
+        "sandro tonali",
+        "tonali"
+      ]
+    },
+    {
+      "display": "Mateus Fernandes",
+      "detail": "€99m",
+      "accept": [
+        "mateus fernandes"
+      ]
+    },
+    {
+      "display": "Sávio",
+      "detail": "€87.7m",
+      "accept": [
+        "savio",
+        "sávio"
+      ]
+    },
+    {
+      "display": "Xavi Simons",
+      "detail": "€65m",
+      "accept": [
+        "xavi simons",
+        "simons",
+        "xavi"
+      ]
+    },
+    {
+      "display": "Dominic Solanke",
+      "detail": "€64.3m",
+      "accept": [
+        "dominic solanke",
+        "solanke"
+      ]
+    },
+    {
+      "display": "Mohammed Kudus",
+      "detail": "€63.8m",
+      "accept": [
+        "mohammed kudus",
+        "kudus"
+      ]
+    },
+    {
+      "display": "Jan Paul van Hecke",
+      "detail": "€60m",
+      "accept": [
+        "jan paul van hecke",
+        "van hecke",
+        "jan paul"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "€58m",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
+      "display": "James Maddison",
+      "detail": "€46.3m",
+      "accept": [
+        "james maddison",
+        "maddison"
+      ]
+    },
+    {
+      "display": "Archie Gray",
+      "detail": "€41.25m",
+      "accept": [
+        "archie gray"
+      ]
+    }
+  ]
+}

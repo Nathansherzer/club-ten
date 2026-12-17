@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-20",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 most expensive players in Arsenal's current squad",
+  "note": "Transfer fee paid, per Transfermarkt · Players loaned out are excluded · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Declan Rice",
+      "detail": "€116.6m",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Bruno Guimarães",
+      "detail": "€87.5m",
+      "accept": [
+        "bruno guimaraes",
+        "bruno guimarães",
+        "guimaraes",
+        "guimarães",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Kai Havertz",
+      "detail": "€75m",
+      "accept": [
+        "kai havertz",
+        "havertz"
+      ]
+    },
+    {
+      "display": "Martín Zubimendi",
+      "detail": "€70m",
+      "accept": [
+        "martin zubimendi",
+        "martín zubimendi",
+        "zubimendi"
+      ]
+    },
+    {
+      "display": "Viktor Gyökeres",
+      "detail": "€69.87m",
+      "accept": [
+        "viktor gyokeres",
+        "viktor gyökeres",
+        "gyokeres",
+        "gyökeres"
+      ]
+    },
+    {
+      "display": "Eberechi Eze",
+      "detail": "€69.3m",
+      "accept": [
+        "eberechi eze",
+        "eze"
+      ]
+    },
+    {
+      "display": "Ezri Konsa",
+      "detail": "€59.6m",
+      "accept": [
+        "ezri konsa",
+        "konsa"
+      ]
+    },
+    {
+      "display": "Ben White",
+      "detail": "€58.5m",
+      "accept": [
+        "ben white"
+      ]
+    },
+    {
+      "display": "Noni Madueke",
+      "detail": "€56m",
+      "accept": [
+        "noni madueke",
+        "madueke"
+      ]
+    },
+    {
+      "display": "Riccardo Calafiori",
+      "detail": "€43.7m",
+      "accept": [
+        "riccardo calafiori",
+        "calafiori"
+      ]
+    }
+  ]
+}

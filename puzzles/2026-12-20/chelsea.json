@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-20",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 most expensive players in Chelsea's current squad",
+  "note": "Transfer fee paid, per Transfermarkt · Players loaned out are excluded · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Morgan Rogers",
+      "detail": "€138m",
+      "accept": [
+        "morgan rogers"
+      ]
+    },
+    {
+      "display": "Moisés Caicedo",
+      "detail": "€116m",
+      "accept": [
+        "moises caicedo",
+        "moisés caicedo",
+        "caicedo"
+      ]
+    },
+    {
+      "display": "Wesley Fofana",
+      "detail": "€80.4m",
+      "accept": [
+        "wesley fofana",
+        "fofana"
+      ]
+    },
+    {
+      "display": "João Pedro",
+      "detail": "€63.7m",
+      "accept": [
+        "joao pedro",
+        "joão pedro"
+      ]
+    },
+    {
+      "display": "Roméo Lavia",
+      "detail": "€62.1m",
+      "accept": [
+        "romeo lavia",
+        "roméo lavia",
+        "lavia"
+      ]
+    },
+    {
+      "display": "Maxence Lacroix",
+      "detail": "€60.7m",
+      "accept": [
+        "maxence lacroix",
+        "lacroix"
+      ]
+    },
+    {
+      "display": "Pedro Neto",
+      "detail": "€60m",
+      "accept": [
+        "pedro neto",
+        "neto"
+      ]
+    },
+    {
+      "display": "Marco Palestra",
+      "detail": "€57m",
+      "accept": [
+        "marco palestra",
+        "palestra"
+      ]
+    },
+    {
+      "display": "Jamie Gittens",
+      "detail": "€56m",
+      "accept": [
+        "jamie gittens",
+        "gittens"
+      ]
+    },
+    {
+      "display": "Geovany Quenda",
+      "detail": "€50.78m",
+      "accept": [
+        "geovany quenda",
+        "quenda"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-20",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 most expensive players in Liverpool's current squad",
+  "note": "Transfer fee paid, per Transfermarkt · Players loaned out are excluded · Ties by PL apps · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alexander Isak",
+      "detail": "€145m",
+      "accept": [
+        "alexander isak",
+        "isak"
+      ]
+    },
+    {
+      "display": "Florian Wirtz",
+      "detail": "€125m",
+      "accept": [
+        "florian wirtz",
+        "wirtz"
+      ]
+    },
+    {
+      "display": "Bradley Barcola",
+      "detail": "€125m",
+      "accept": [
+        "bradley barcola",
+        "barcola"
+      ]
+    },
+    {
+      "display": "Hugo Ekitiké",
+      "detail": "€95m",
+      "accept": [
+        "hugo ekitike",
+        "hugo ekitiké",
+        "ekitike",
+        "ekitiké"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "€84.65m",
+      "accept": [
+        "virgil van dijk",
+        "van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Alisson",
+      "detail": "€72.5m",
+      "accept": [
+        "alisson",
+        "alisson becker"
+      ]
+    },
+    {
+      "display": "Dominik Szoboszlai",
+      "detail": "€70m",
+      "accept": [
+        "dominik szoboszlai",
+        "szoboszlai"
+      ]
+    },
+    {
+      "display": "Jérémy Jacquet",
+      "detail": "€63.6m",
+      "accept": [
+        "jeremy jacquet",
+        "jérémy jacquet",
+        "jacquet"
+      ]
+    },
+    {
+      "display": "Milos Kerkez",
+      "detail": "€46.9m",
+      "accept": [
+        "milos kerkez",
+        "kerkez"
+      ]
+    },
+    {
+      "display": "Cody Gakpo",
+      "detail": "€42m",
+      "accept": [
+        "cody gakpo",
+        "gakpo"
+      ]
+    }
+  ],
+  "editorial": {
+    "note": "Gakpo and Mac Allister tie at €42m; Gakpo ranks 10th on more Liverpool PL appearances (127 vs 105 through 2025/26). Frimpong €40m is 12th."
+  }
+}

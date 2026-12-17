@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-20",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 most expensive players in Manchester City's current squad",
+  "note": "Transfer fee paid, per Transfermarkt · Players loaned out are excluded · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Enzo Fernández",
+      "detail": "€145m",
+      "accept": [
+        "enzo fernandez",
+        "enzo fernández",
+        "enzo"
+      ]
+    },
+    {
+      "display": "Elliot Anderson",
+      "detail": "€135m",
+      "accept": [
+        "elliot anderson"
+      ]
+    },
+    {
+      "display": "Ayyoub Bouaddi",
+      "detail": "€95m",
+      "accept": [
+        "ayyoub bouaddi",
+        "bouaddi"
+      ]
+    },
+    {
+      "display": "Joško Gvardiol",
+      "detail": "€90m",
+      "accept": [
+        "josko gvardiol",
+        "joško gvardiol",
+        "gvardiol"
+      ]
+    },
+    {
+      "display": "Antoine Semenyo",
+      "detail": "€72m",
+      "accept": [
+        "antoine semenyo",
+        "semenyo"
+      ]
+    },
+    {
+      "display": "Rúben Dias",
+      "detail": "€71.6m",
+      "accept": [
+        "ruben dias",
+        "rúben dias",
+        "dias"
+      ]
+    },
+    {
+      "display": "Iliman Ndiaye",
+      "detail": "€70m",
+      "accept": [
+        "iliman ndiaye",
+        "ndiaye"
+      ]
+    },
+    {
+      "display": "Matheus Nunes",
+      "detail": "€62m",
+      "accept": [
+        "matheus nunes",
+        "nunes"
+      ]
+    },
+    {
+      "display": "Jérémy Doku",
+      "detail": "€60m",
+      "accept": [
+        "jeremy doku",
+        "jérémy doku",
+        "doku"
+      ]
+    },
+    {
+      "display": "Erling Haaland",
+      "detail": "€60m",
+      "accept": [
+        "erling haaland",
+        "haaland",
+        "erling"
+      ]
+    }
+  ]
+}
