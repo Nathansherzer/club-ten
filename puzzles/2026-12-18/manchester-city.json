@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-18",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the last 10 different opponents that Man City came from behind to beat in the Premier League",
+  "note": "Must have trailed at any point before winning · Premier League only · Different opponents · Most recent first · As of 16 December 2026",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Bournemouth",
+      "detail": "2-1 (H) · Aug 23, 2026",
+      "accept": [
+        "bournemouth",
+        "afc bournemouth",
+        "cherries"
+      ]
+    },
+    {
+      "display": "Liverpool",
+      "detail": "2-1 (A) · Feb 8, 2026",
+      "accept": [
+        "liverpool"
+      ]
+    },
+    {
+      "display": "Crystal Palace",
+      "detail": "5-2 (H) · Apr 12, 2025",
+      "accept": [
+        "crystal palace",
+        "palace",
+        "cpfc",
+        "eagles"
+      ]
+    },
+    {
+      "display": "Chelsea",
+      "detail": "3-1 (H) · Jan 25, 2025",
+      "accept": [
+        "chelsea"
+      ]
+    },
+    {
+      "display": "Wolverhampton Wanderers",
+      "detail": "2-1 (A) · Oct 20, 2024",
+      "accept": [
+        "wolverhampton wanderers",
+        "wolves",
+        "wolverhampton"
+      ]
+    },
+    {
+      "display": "Fulham",
+      "detail": "3-2 (H) · Oct 5, 2024",
+      "accept": [
+        "fulham"
+      ]
+    },
+    {
+      "display": "Brentford",
+      "detail": "2-1 (H) · Sep 14, 2024",
+      "accept": [
+        "brentford",
+        "bees"
+      ]
+    },
+    {
+      "display": "Ipswich Town",
+      "detail": "4-1 (H) · Aug 24, 2024",
+      "accept": [
+        "ipswich town",
+        "ipswich"
+      ]
+    },
+    {
+      "display": "Manchester United",
+      "detail": "3-1 (H) · Mar 3, 2024",
+      "accept": [
+        "manchester united",
+        "man united",
+        "man utd",
+        "mufc"
+      ]
+    },
+    {
+      "display": "Newcastle United",
+      "detail": "3-2 (A) · Jan 13, 2024",
+      "accept": [
+        "newcastle united",
+        "newcastle",
+        "nufc",
+        "toon"
+      ]
+    }
+  ],
+  "editorial": {
+    "scope": "Comeback victories: the club must have trailed at any point and then won, Premier League since 1992/93, different opponents, most recent first, cutoff 16 December 2026. Scores are shown club first.",
+    "eleventhForQAOnly": {
+      "opponent": "Everton",
+      "date": "2023-12-27",
+      "venue": "Away",
+      "score": "3-1"
+    },
+    "method": "Score progressions rebuilt from every goal, penalty and own-goal event (1992/93 to 2025/26 from PL-History-Dashboard matches.csv + match_events.csv, 0 of 13,166 matches disagreed with the recorded final score; 2026/27 from Wikipedia club season pages, goals checked against final scores). A win counts only if the club's score was below the opponent's at some point. Same-minute goals by both sides were checked; none changed an answer.",
+    "ranking": [
+      {
+        "rank": 1,
+        "opponent": "Bournemouth",
+        "date": "2026-08-23",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 2,
+        "opponent": "Liverpool",
+        "date": "2026-02-08",
+        "venue": "Away",
+        "score": "2-1"
+      },
+      {
+        "rank": 3,
+        "opponent": "Crystal Palace",
+        "date": "2025-04-12",
+        "venue": "Home",
+        "score": "5-2"
+      },
+      {
+        "rank": 4,
+        "opponent": "Chelsea",
+        "date": "2025-01-25",
+        "venue": "Home",
+        "score": "3-1"
+      },
+      {
+        "rank": 5,
+        "opponent": "Wolverhampton Wanderers",
+        "date": "2024-10-20",
+        "venue": "Away",
+        "score": "2-1"
+      },
+      {
+        "rank": 6,
+        "opponent": "Fulham",
+        "date": "2024-10-05",
+        "venue": "Home",
+        "score": "3-2"
+      },
+      {
+        "rank": 7,
+        "opponent": "Brentford",
+        "date": "2024-09-14",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 8,
+        "opponent": "Ipswich Town",
+        "date": "2024-08-24",
+        "venue": "Home",
+        "score": "4-1"
+      },
+      {
+        "rank": 9,
+        "opponent": "Manchester United",
+        "date": "2024-03-03",
+        "venue": "Home",
+        "score": "3-1"
+      },
+      {
+        "rank": 10,
+        "opponent": "Newcastle United",
+        "date": "2024-01-13",
+        "venue": "Away",
+        "score": "3-2"
+      }
+    ]
+  }
+}

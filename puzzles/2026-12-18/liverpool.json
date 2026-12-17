@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-18",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the last 10 different opponents that Liverpool came from behind to beat in the Premier League",
+  "note": "Must have trailed at any point before winning · Premier League only · Different opponents · Most recent first · As of 16 December 2026",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Brentford",
+      "detail": "2-1 (A) · Oct 17, 2026",
+      "accept": [
+        "brentford",
+        "bees"
+      ]
+    },
+    {
+      "display": "Newcastle United",
+      "detail": "4-1 (H) · Jan 31, 2026",
+      "accept": [
+        "newcastle united",
+        "newcastle",
+        "nufc",
+        "toon"
+      ]
+    },
+    {
+      "display": "Tottenham Hotspur",
+      "detail": "5-1 (H) · Apr 27, 2025",
+      "accept": [
+        "tottenham hotspur",
+        "tottenham",
+        "spurs",
+        "thfc"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "3-1 (H) · Mar 8, 2025",
+      "accept": [
+        "southampton",
+        "saints"
+      ]
+    },
+    {
+      "display": "Leicester City",
+      "detail": "3-1 (H) · Dec 26, 2024",
+      "accept": [
+        "leicester city",
+        "leicester",
+        "foxes",
+        "lcfc"
+      ]
+    },
+    {
+      "display": "Brighton & Hove Albion",
+      "detail": "2-1 (H) · Nov 2, 2024",
+      "accept": [
+        "brighton & hove albion",
+        "brighton and hove albion",
+        "brighton hove albion",
+        "brighton",
+        "seagulls"
+      ]
+    },
+    {
+      "display": "Luton Town",
+      "detail": "4-1 (H) · Feb 21, 2024",
+      "accept": [
+        "luton town",
+        "luton"
+      ]
+    },
+    {
+      "display": "Crystal Palace",
+      "detail": "2-1 (A) · Dec 9, 2023",
+      "accept": [
+        "crystal palace",
+        "palace",
+        "cpfc",
+        "eagles"
+      ]
+    },
+    {
+      "display": "Fulham",
+      "detail": "4-3 (H) · Dec 3, 2023",
+      "accept": [
+        "fulham"
+      ]
+    },
+    {
+      "display": "Wolverhampton Wanderers",
+      "detail": "3-1 (A) · Sep 16, 2023",
+      "accept": [
+        "wolverhampton wanderers",
+        "wolves",
+        "wolverhampton"
+      ]
+    }
+  ],
+  "editorial": {
+    "scope": "Comeback victories: the club must have trailed at any point and then won, Premier League since 1992/93, different opponents, most recent first, cutoff 16 December 2026. Scores are shown club first.",
+    "eleventhForQAOnly": {
+      "opponent": "Bournemouth",
+      "date": "2023-08-19",
+      "venue": "Home",
+      "score": "3-1"
+    },
+    "method": "Score progressions rebuilt from every goal, penalty and own-goal event (1992/93 to 2025/26 from PL-History-Dashboard matches.csv + match_events.csv, 0 of 13,166 matches disagreed with the recorded final score; 2026/27 from Wikipedia club season pages, goals checked against final scores). A win counts only if the club's score was below the opponent's at some point. Same-minute goals by both sides were checked; none changed an answer.",
+    "ranking": [
+      {
+        "rank": 1,
+        "opponent": "Brentford",
+        "date": "2026-10-17",
+        "venue": "Away",
+        "score": "2-1"
+      },
+      {
+        "rank": 2,
+        "opponent": "Newcastle United",
+        "date": "2026-01-31",
+        "venue": "Home",
+        "score": "4-1"
+      },
+      {
+        "rank": 3,
+        "opponent": "Tottenham Hotspur",
+        "date": "2025-04-27",
+        "venue": "Home",
+        "score": "5-1"
+      },
+      {
+        "rank": 4,
+        "opponent": "Southampton",
+        "date": "2025-03-08",
+        "venue": "Home",
+        "score": "3-1"
+      },
+      {
+        "rank": 5,
+        "opponent": "Leicester City",
+        "date": "2024-12-26",
+        "venue": "Home",
+        "score": "3-1"
+      },
+      {
+        "rank": 6,
+        "opponent": "Brighton & Hove Albion",
+        "date": "2024-11-02",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 7,
+        "opponent": "Luton Town",
+        "date": "2024-02-21",
+        "venue": "Home",
+        "score": "4-1"
+      },
+      {
+        "rank": 8,
+        "opponent": "Crystal Palace",
+        "date": "2023-12-09",
+        "venue": "Away",
+        "score": "2-1"
+      },
+      {
+        "rank": 9,
+        "opponent": "Fulham",
+        "date": "2023-12-03",
+        "venue": "Home",
+        "score": "4-3"
+      },
+      {
+        "rank": 10,
+        "opponent": "Wolverhampton Wanderers",
+        "date": "2023-09-16",
+        "venue": "Away",
+        "score": "3-1"
+      }
+    ]
+  }
+}

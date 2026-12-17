@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-18",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the last 10 different opponents that Arsenal came from behind to beat in the Premier League",
+  "note": "Must have trailed at any point before winning · Premier League only · Different opponents · Most recent first · As of 16 December 2026",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Leeds United",
+      "detail": "2-1 (H) · Oct 10, 2026",
+      "accept": [
+        "leeds united",
+        "leeds",
+        "leeds utd"
+      ]
+    },
+    {
+      "display": "Chelsea",
+      "detail": "2-1 (H) · Sep 6, 2026",
+      "accept": [
+        "chelsea"
+      ]
+    },
+    {
+      "display": "Bournemouth",
+      "detail": "3-2 (A) · Jan 3, 2026",
+      "accept": [
+        "bournemouth",
+        "afc bournemouth",
+        "cherries"
+      ]
+    },
+    {
+      "display": "Newcastle United",
+      "detail": "2-1 (A) · Sep 28, 2025",
+      "accept": [
+        "newcastle united",
+        "newcastle",
+        "nufc",
+        "toon"
+      ]
+    },
+    {
+      "display": "Tottenham Hotspur",
+      "detail": "2-1 (H) · Jan 15, 2025",
+      "accept": [
+        "tottenham hotspur",
+        "tottenham",
+        "spurs",
+        "thfc"
+      ]
+    },
+    {
+      "display": "Brentford",
+      "detail": "3-1 (A) · Jan 1, 2025",
+      "accept": [
+        "brentford",
+        "bees"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "3-1 (H) · Oct 5, 2024",
+      "accept": [
+        "southampton",
+        "saints"
+      ]
+    },
+    {
+      "display": "Everton",
+      "detail": "2-1 (H) · May 19, 2024",
+      "accept": [
+        "everton",
+        "toffees"
+      ]
+    },
+    {
+      "display": "Luton Town",
+      "detail": "4-3 (A) · Dec 5, 2023",
+      "accept": [
+        "luton town",
+        "luton"
+      ]
+    },
+    {
+      "display": "Manchester United",
+      "detail": "3-1 (H) · Sep 3, 2023",
+      "accept": [
+        "manchester united",
+        "man united",
+        "man utd",
+        "mufc"
+      ]
+    }
+  ],
+  "editorial": {
+    "scope": "Comeback victories: the club must have trailed at any point and then won, Premier League since 1992/93, different opponents, most recent first, cutoff 16 December 2026. Scores are shown club first.",
+    "eleventhForQAOnly": {
+      "opponent": "Aston Villa",
+      "date": "2023-02-18",
+      "venue": "Away",
+      "score": "4-2"
+    },
+    "method": "Score progressions rebuilt from every goal, penalty and own-goal event (1992/93 to 2025/26 from PL-History-Dashboard matches.csv + match_events.csv, 0 of 13,166 matches disagreed with the recorded final score; 2026/27 from Wikipedia club season pages, goals checked against final scores). A win counts only if the club's score was below the opponent's at some point. Same-minute goals by both sides were checked; none changed an answer.",
+    "ranking": [
+      {
+        "rank": 1,
+        "opponent": "Leeds United",
+        "date": "2026-10-10",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 2,
+        "opponent": "Chelsea",
+        "date": "2026-09-06",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 3,
+        "opponent": "Bournemouth",
+        "date": "2026-01-03",
+        "venue": "Away",
+        "score": "3-2"
+      },
+      {
+        "rank": 4,
+        "opponent": "Newcastle United",
+        "date": "2025-09-28",
+        "venue": "Away",
+        "score": "2-1"
+      },
+      {
+        "rank": 5,
+        "opponent": "Tottenham Hotspur",
+        "date": "2025-01-15",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 6,
+        "opponent": "Brentford",
+        "date": "2025-01-01",
+        "venue": "Away",
+        "score": "3-1"
+      },
+      {
+        "rank": 7,
+        "opponent": "Southampton",
+        "date": "2024-10-05",
+        "venue": "Home",
+        "score": "3-1"
+      },
+      {
+        "rank": 8,
+        "opponent": "Everton",
+        "date": "2024-05-19",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 9,
+        "opponent": "Luton Town",
+        "date": "2023-12-05",
+        "venue": "Away",
+        "score": "4-3"
+      },
+      {
+        "rank": 10,
+        "opponent": "Manchester United",
+        "date": "2023-09-03",
+        "venue": "Home",
+        "score": "3-1"
+      }
+    ]
+  }
+}

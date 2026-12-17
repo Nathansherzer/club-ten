@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-18",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the last 10 different opponents that Man United came from behind to beat in the Premier League",
+  "note": "Must have trailed at any point before winning · Premier League only · Different opponents · Most recent first · As of 16 December 2026",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Ipswich Town",
+      "detail": "5-2 (H) · Aug 30, 2026",
+      "accept": [
+        "ipswich town",
+        "ipswich"
+      ]
+    },
+    {
+      "display": "Crystal Palace",
+      "detail": "2-1 (H) · Mar 1, 2026",
+      "accept": [
+        "crystal palace",
+        "palace",
+        "cpfc",
+        "eagles"
+      ]
+    },
+    {
+      "display": "Arsenal",
+      "detail": "3-2 (A) · Jan 25, 2026",
+      "accept": [
+        "arsenal",
+        "gunners"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "3-1 (H) · Jan 16, 2025",
+      "accept": [
+        "southampton",
+        "saints"
+      ]
+    },
+    {
+      "display": "Manchester City",
+      "detail": "2-1 (A) · Dec 15, 2024",
+      "accept": [
+        "manchester city",
+        "man city",
+        "mcfc"
+      ]
+    },
+    {
+      "display": "Sheffield United",
+      "detail": "4-2 (H) · Apr 24, 2024",
+      "accept": [
+        "sheffield united",
+        "sheffield utd",
+        "sheff utd",
+        "sheff united",
+        "blades"
+      ]
+    },
+    {
+      "display": "Aston Villa",
+      "detail": "3-2 (H) · Dec 26, 2023",
+      "accept": [
+        "aston villa",
+        "villa"
+      ]
+    },
+    {
+      "display": "Brentford",
+      "detail": "2-1 (H) · Oct 7, 2023",
+      "accept": [
+        "brentford",
+        "bees"
+      ]
+    },
+    {
+      "display": "Nottingham Forest",
+      "detail": "3-2 (H) · Aug 26, 2023",
+      "accept": [
+        "nottingham forest",
+        "forest",
+        "nottm forest",
+        "nffc"
+      ]
+    },
+    {
+      "display": "Fulham",
+      "detail": "2-1 (H) · May 28, 2023",
+      "accept": [
+        "fulham"
+      ]
+    }
+  ],
+  "editorial": {
+    "scope": "Comeback victories: the club must have trailed at any point and then won, Premier League since 1992/93, different opponents, most recent first, cutoff 16 December 2026. Scores are shown club first.",
+    "eleventhForQAOnly": {
+      "opponent": "Everton",
+      "date": "2022-10-09",
+      "venue": "Away",
+      "score": "2-1"
+    },
+    "method": "Score progressions rebuilt from every goal, penalty and own-goal event (1992/93 to 2025/26 from PL-History-Dashboard matches.csv + match_events.csv, 0 of 13,166 matches disagreed with the recorded final score; 2026/27 from Wikipedia club season pages, goals checked against final scores). A win counts only if the club's score was below the opponent's at some point. Same-minute goals by both sides were checked; none changed an answer.",
+    "ranking": [
+      {
+        "rank": 1,
+        "opponent": "Ipswich Town",
+        "date": "2026-08-30",
+        "venue": "Home",
+        "score": "5-2"
+      },
+      {
+        "rank": 2,
+        "opponent": "Crystal Palace",
+        "date": "2026-03-01",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 3,
+        "opponent": "Arsenal",
+        "date": "2026-01-25",
+        "venue": "Away",
+        "score": "3-2"
+      },
+      {
+        "rank": 4,
+        "opponent": "Southampton",
+        "date": "2025-01-16",
+        "venue": "Home",
+        "score": "3-1"
+      },
+      {
+        "rank": 5,
+        "opponent": "Manchester City",
+        "date": "2024-12-15",
+        "venue": "Away",
+        "score": "2-1"
+      },
+      {
+        "rank": 6,
+        "opponent": "Sheffield United",
+        "date": "2024-04-24",
+        "venue": "Home",
+        "score": "4-2"
+      },
+      {
+        "rank": 7,
+        "opponent": "Aston Villa",
+        "date": "2023-12-26",
+        "venue": "Home",
+        "score": "3-2"
+      },
+      {
+        "rank": 8,
+        "opponent": "Brentford",
+        "date": "2023-10-07",
+        "venue": "Home",
+        "score": "2-1"
+      },
+      {
+        "rank": 9,
+        "opponent": "Nottingham Forest",
+        "date": "2023-08-26",
+        "venue": "Home",
+        "score": "3-2"
+      },
+      {
+        "rank": 10,
+        "opponent": "Fulham",
+        "date": "2023-05-28",
+        "venue": "Home",
+        "score": "2-1"
+      }
+    ],
+    "note": "2026/27 wins checked: Ipswich 30 Aug 5-2 (trailed 0-1, qualifies); Coventry 5 Dec 3-1 (led from the 8th minute, does not qualify)."
+  }
+}
