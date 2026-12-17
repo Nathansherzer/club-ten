@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-21",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 players in Chelsea's current Premier League squad with the most career Premier League goals, for any club",
+  "note": "Career PL goals across all clubs · Current registered squad and eligible U21 players · Ties by career PL appearances · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Danny Welbeck",
+      "detail": "90 career PL goals",
+      "accept": [
+        "danny welbeck",
+        "welbeck"
+      ]
+    },
+    {
+      "display": "Cole Palmer",
+      "detail": "51 career PL goals",
+      "accept": [
+        "cole palmer",
+        "palmer"
+      ]
+    },
+    {
+      "display": "João Pedro",
+      "detail": "42 career PL goals",
+      "accept": [
+        "joao pedro",
+        "joão pedro"
+      ]
+    },
+    {
+      "display": "Jordan Henderson",
+      "detail": "36 career PL goals",
+      "accept": [
+        "jordan henderson",
+        "henderson"
+      ]
+    },
+    {
+      "display": "Morgan Rogers",
+      "detail": "27 career PL goals",
+      "accept": [
+        "morgan rogers"
+      ]
+    },
+    {
+      "display": "Pedro Neto",
+      "detail": "23 career PL goals",
+      "accept": [
+        "pedro neto",
+        "neto"
+      ]
+    },
+    {
+      "display": "Reece James",
+      "detail": "10 career PL goals",
+      "accept": [
+        "reece james"
+      ]
+    },
+    {
+      "display": "Moisés Caicedo",
+      "detail": "8 career PL goals",
+      "accept": [
+        "moises caicedo",
+        "moisés caicedo",
+        "caicedo"
+      ]
+    },
+    {
+      "display": "Levi Colwill",
+      "detail": "5 career PL goals",
+      "accept": [
+        "levi colwill",
+        "colwill"
+      ]
+    },
+    {
+      "display": "Estêvão",
+      "detail": "4 career PL goals",
+      "accept": [
+        "estevao",
+        "estêvão",
+        "estevao willian"
+      ]
+    }
+  ],
+  "editorial": {
+    "note": "10th: Estêvão and Emegha tie on 4; Estêvão ahead on career PL apps (34 v 6). Brief says Emegha is 11th."
+  }
+}

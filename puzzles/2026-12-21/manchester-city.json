@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-21",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players in Manchester City's current Premier League squad with the most career Premier League goals, for any club",
+  "note": "Career PL goals across all clubs · Current registered squad and eligible U21 players · Ties by career PL appearances · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Erling Haaland",
+      "detail": "125 career PL goals",
+      "accept": [
+        "erling haaland",
+        "haaland",
+        "erling"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "69 career PL goals",
+      "accept": [
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "Antoine Semenyo",
+      "detail": "39 career PL goals",
+      "accept": [
+        "antoine semenyo",
+        "semenyo"
+      ]
+    },
+    {
+      "display": "Enzo Fernández",
+      "detail": "22 career PL goals",
+      "accept": [
+        "enzo fernandez",
+        "enzo fernández",
+        "enzo"
+      ]
+    },
+    {
+      "display": "Iliman Ndiaye",
+      "detail": "16 career PL goals",
+      "accept": [
+        "iliman ndiaye",
+        "ndiaye"
+      ]
+    },
+    {
+      "display": "Jérémy Doku",
+      "detail": "12 career PL goals",
+      "accept": [
+        "jeremy doku",
+        "jérémy doku",
+        "doku"
+      ]
+    },
+    {
+      "display": "Joško Gvardiol",
+      "detail": "12 career PL goals",
+      "accept": [
+        "josko gvardiol",
+        "joško gvardiol",
+        "gvardiol"
+      ]
+    },
+    {
+      "display": "Mateo Kovačić",
+      "detail": "11 career PL goals",
+      "accept": [
+        "mateo kovacic",
+        "mateo kovačić",
+        "kovacic",
+        "kovačić"
+      ]
+    },
+    {
+      "display": "Marc Guéhi",
+      "detail": "10 career PL goals",
+      "accept": [
+        "marc guehi",
+        "marc guéhi",
+        "guehi",
+        "guéhi"
+      ]
+    },
+    {
+      "display": "Rayan Aït-Nouri",
+      "detail": "9 career PL goals",
+      "accept": [
+        "rayan ait nouri",
+        "rayan aït-nouri",
+        "ait nouri",
+        "aït-nouri",
+        "ait-nouri"
+      ]
+    }
+  ],
+  "editorial": {
+    "note": "Doku and Gvardiol tie on 12 (both in). 10th: Aït-Nouri and Cherki tie on 9; Aït-Nouri ahead on career PL apps (about 149 v 48)."
+  }
+}

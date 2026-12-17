@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-21",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players in Arsenal's current Premier League squad with the most career Premier League goals, for any club",
+  "note": "Career PL goals across all clubs · Current registered squad and eligible U21 players · Ties by career PL appearances · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Bukayo Saka",
+      "detail": "63 career PL goals",
+      "accept": [
+        "bukayo saka",
+        "saka"
+      ]
+    },
+    {
+      "display": "Kai Havertz",
+      "detail": "48 career PL goals",
+      "accept": [
+        "kai havertz",
+        "havertz"
+      ]
+    },
+    {
+      "display": "Eberechi Eze",
+      "detail": "43 career PL goals",
+      "accept": [
+        "eberechi eze",
+        "eze"
+      ]
+    },
+    {
+      "display": "Martin Ødegaard",
+      "detail": "40 career PL goals",
+      "accept": [
+        "martin odegaard",
+        "martin ødegaard",
+        "odegaard",
+        "ødegaard"
+      ]
+    },
+    {
+      "display": "Bruno Guimarães",
+      "detail": "33 career PL goals",
+      "accept": [
+        "bruno guimaraes",
+        "bruno guimarães",
+        "guimaraes",
+        "guimarães",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "25 career PL goals",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Gabriel Magalhães",
+      "detail": "22 career PL goals",
+      "accept": [
+        "gabriel magalhaes",
+        "gabriel magalhães",
+        "gabriel",
+        "magalhaes",
+        "magalhães"
+      ]
+    },
+    {
+      "display": "Noni Madueke",
+      "detail": "18 career PL goals",
+      "accept": [
+        "noni madueke",
+        "madueke"
+      ]
+    },
+    {
+      "display": "Viktor Gyökeres",
+      "detail": "14 career PL goals",
+      "accept": [
+        "viktor gyokeres",
+        "viktor gyökeres",
+        "gyokeres",
+        "gyökeres"
+      ]
+    },
+    {
+      "display": "Mikel Merino",
+      "detail": "12 career PL goals",
+      "accept": [
+        "mikel merino",
+        "merino"
+      ]
+    }
+  ]
+}

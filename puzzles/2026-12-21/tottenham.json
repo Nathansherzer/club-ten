@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-21",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players in Tottenham Hotspur's current Premier League squad with the most career Premier League goals, for any club",
+  "note": "Career PL goals across all clubs · Current registered squad and eligible U21 players · Ties by career PL appearances · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "James Maddison",
+      "detail": "59 career PL goals",
+      "accept": [
+        "james maddison",
+        "maddison"
+      ]
+    },
+    {
+      "display": "Dominic Solanke",
+      "detail": "43 career PL goals",
+      "accept": [
+        "dominic solanke",
+        "solanke"
+      ]
+    },
+    {
+      "display": "Dejan Kulusevski",
+      "detail": "22 career PL goals",
+      "accept": [
+        "dejan kulusevski",
+        "kulusevski"
+      ]
+    },
+    {
+      "display": "Conor Gallagher",
+      "detail": "20 career PL goals",
+      "accept": [
+        "conor gallagher",
+        "gallagher"
+      ]
+    },
+    {
+      "display": "Mohammed Kudus",
+      "detail": "16 career PL goals",
+      "accept": [
+        "mohammed kudus",
+        "mohamed kudus",
+        "kudus"
+      ]
+    },
+    {
+      "display": "Andy Robertson",
+      "detail": "12 career PL goals",
+      "accept": [
+        "andy robertson",
+        "andrew robertson",
+        "robertson"
+      ]
+    },
+    {
+      "display": "Ben Davies",
+      "detail": "12 career PL goals",
+      "accept": [
+        "ben davies"
+      ]
+    },
+    {
+      "display": "Omar Marmoush",
+      "detail": "11 career PL goals",
+      "accept": [
+        "omar marmoush",
+        "marmoush"
+      ]
+    },
+    {
+      "display": "Pedro Porro",
+      "detail": "9 career PL goals",
+      "accept": [
+        "pedro porro",
+        "porro"
+      ]
+    },
+    {
+      "display": "Rodrigo Bentancur",
+      "detail": "9 career PL goals",
+      "accept": [
+        "rodrigo bentancur",
+        "bentancur"
+      ]
+    }
+  ],
+  "editorial": {
+    "note": "Richarlison (75 career PL goals) excluded: not on the Premier League 2026/27 registered 25-man squad or U21 list published 3 Sep 2026. Robertson ahead of Davies on career apps; Porro ahead of Bentancur."
+  }
+}

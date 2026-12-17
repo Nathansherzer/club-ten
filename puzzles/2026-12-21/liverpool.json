@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players in Liverpool's current Premier League squad with the most career Premier League goals, for any club",
+  "note": "Career PL goals across all clubs · Current registered squad and eligible U21 players · Ties by career PL appearances · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alexander Isak",
+      "detail": "64 career PL goals",
+      "accept": [
+        "alexander isak",
+        "isak"
+      ]
+    },
+    {
+      "display": "Cody Gakpo",
+      "detail": "33 career PL goals",
+      "accept": [
+        "cody gakpo",
+        "gakpo"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "31 career PL goals",
+      "accept": [
+        "virgil van dijk",
+        "van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Alexis Mac Allister",
+      "detail": "29 career PL goals",
+      "accept": [
+        "alexis mac allister",
+        "mac allister",
+        "macallister"
+      ]
+    },
+    {
+      "display": "Dominik Szoboszlai",
+      "detail": "18 career PL goals",
+      "accept": [
+        "dominik szoboszlai",
+        "szoboszlai"
+      ]
+    },
+    {
+      "display": "Hugo Ekitiké",
+      "detail": "11 career PL goals",
+      "accept": [
+        "hugo ekitike",
+        "hugo ekitiké",
+        "ekitike",
+        "ekitiké"
+      ]
+    },
+    {
+      "display": "Florian Wirtz",
+      "detail": "8 career PL goals",
+      "accept": [
+        "florian wirtz",
+        "wirtz"
+      ]
+    },
+    {
+      "display": "Ryan Gravenberch",
+      "detail": "6 career PL goals",
+      "accept": [
+        "ryan gravenberch",
+        "gravenberch"
+      ]
+    },
+    {
+      "display": "Milos Kerkez",
+      "detail": "4 career PL goals",
+      "accept": [
+        "milos kerkez",
+        "kerkez"
+      ]
+    },
+    {
+      "display": "Rio Ngumoha",
+      "detail": "3 career PL goals",
+      "accept": [
+        "rio ngumoha",
+        "ngumoha"
+      ]
+    }
+  ],
+  "editorial": {
+    "note": "10th: Ngumoha and Víctor Muñoz tie on 3; Ngumoha ahead on career PL apps (about 31-32 v 14)."
+  }
+}

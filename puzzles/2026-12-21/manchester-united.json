@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-21",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 players in Manchester United's current Premier League squad with the most career Premier League goals, for any club",
+  "note": "Career PL goals across all clubs · Current registered squad and eligible U21 players · Ties by career PL appearances · As of 16 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Marcus Rashford",
+      "detail": "89 career PL goals",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "Bruno Fernandes",
+      "detail": "76 career PL goals",
+      "accept": [
+        "bruno fernandes",
+        "fernandes",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Bryan Mbeumo",
+      "detail": "58 career PL goals",
+      "accept": [
+        "bryan mbeumo",
+        "mbeumo"
+      ]
+    },
+    {
+      "display": "Matheus Cunha",
+      "detail": "42 career PL goals",
+      "accept": [
+        "matheus cunha",
+        "cunha"
+      ]
+    },
+    {
+      "display": "Mason Mount",
+      "detail": "32 career PL goals",
+      "accept": [
+        "mason mount",
+        "mount"
+      ]
+    },
+    {
+      "display": "Youri Tielemans",
+      "detail": "27 career PL goals",
+      "accept": [
+        "youri tielemans",
+        "tielemans"
+      ]
+    },
+    {
+      "display": "Harry Maguire",
+      "detail": "15 career PL goals",
+      "accept": [
+        "harry maguire",
+        "maguire"
+      ]
+    },
+    {
+      "display": "Benjamin Šeško",
+      "detail": "12 career PL goals",
+      "accept": [
+        "benjamin sesko",
+        "benjamin šeško",
+        "sesko",
+        "šeško"
+      ]
+    },
+    {
+      "display": "Amad Diallo",
+      "detail": "11 career PL goals",
+      "accept": [
+        "amad diallo",
+        "amad",
+        "diallo"
+      ]
+    },
+    {
+      "display": "Joshua Zirkzee",
+      "detail": "6 career PL goals",
+      "accept": [
+        "joshua zirkzee",
+        "zirkzee"
+      ]
+    }
+  ]
+}
