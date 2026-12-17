@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-22",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 Nordic players with the most Premier League appearances for Manchester United",
+  "note": "Nordic = Denmark, Sweden, Norway, Finland, Iceland · Premier League appearances for the club only, starts and substitute appearances · Primary nationality per Transfermarkt · As of 17 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Peter Schmeichel",
+      "detail": "252 PL apps",
+      "accept": [
+        "peter schmeichel",
+        "schmeichel"
+      ]
+    },
+    {
+      "display": "Ole Gunnar Solskjær",
+      "detail": "235 PL apps",
+      "accept": [
+        "ole gunnar solskjaer",
+        "ole gunnar solskjær",
+        "solskjaer",
+        "solskjær",
+        "ole"
+      ]
+    },
+    {
+      "display": "Victor Lindelöf",
+      "detail": "194 PL apps",
+      "accept": [
+        "victor lindelof",
+        "victor lindelöf",
+        "lindelof",
+        "lindelöf"
+      ]
+    },
+    {
+      "display": "Ronny Johnsen",
+      "detail": "99 PL apps",
+      "accept": [
+        "ronny johnsen",
+        "johnsen"
+      ]
+    },
+    {
+      "display": "Christian Eriksen",
+      "detail": "73 PL apps",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "Henning Berg",
+      "detail": "66 PL apps",
+      "accept": [
+        "henning berg",
+        "berg"
+      ]
+    },
+    {
+      "display": "Rasmus Højlund",
+      "detail": "62 PL apps",
+      "accept": [
+        "rasmus hojlund",
+        "rasmus højlund",
+        "hojlund",
+        "højlund"
+      ]
+    },
+    {
+      "display": "Patrick Dorgu",
+      "detail": "49 PL apps",
+      "accept": [
+        "patrick dorgu",
+        "dorgu"
+      ]
+    },
+    {
+      "display": "Anthony Elanga",
+      "detail": "39 PL apps",
+      "accept": [
+        "anthony elanga",
+        "elanga"
+      ]
+    },
+    {
+      "display": "Zlatan Ibrahimović",
+      "detail": "33 PL apps",
+      "accept": [
+        "zlatan ibrahimovic",
+        "zlatan ibrahimović",
+        "ibrahimovic",
+        "ibrahimović",
+        "zlatan"
+      ]
+    }
+  ]
+}

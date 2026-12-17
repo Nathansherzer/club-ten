@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-22",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 German players with the most Premier League appearances for Manchester City",
+  "note": "Primary nationality per Transfermarkt · Premier League appearances for the club only, starts and substitute appearances · As of 17 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "İlkay Gündoğan",
+      "detail": "221 PL apps",
+      "accept": [
+        "ilkay gundogan",
+        "ilkay gündoğan",
+        "ilkay",
+        "gundogan",
+        "gündoğan"
+      ]
+    },
+    {
+      "display": "Leroy Sané",
+      "detail": "90 PL apps",
+      "accept": [
+        "leroy sane",
+        "leroy sané",
+        "sane",
+        "sané"
+      ]
+    },
+    {
+      "display": "Uwe Rösler",
+      "detail": "79 PL apps",
+      "accept": [
+        "uwe rosler",
+        "uwe rösler",
+        "rosler",
+        "rösler"
+      ]
+    },
+    {
+      "display": "Dietmar Hamann",
+      "detail": "54 PL apps",
+      "accept": [
+        "dietmar hamann",
+        "didi hamann",
+        "hamann"
+      ]
+    },
+    {
+      "display": "Eike Immel",
+      "detail": "38 PL apps",
+      "accept": [
+        "eike immel",
+        "immel"
+      ]
+    },
+    {
+      "display": "Michael Tarnat",
+      "detail": "32 PL apps",
+      "accept": [
+        "michael tarnat",
+        "tarnat"
+      ]
+    },
+    {
+      "display": "Stefan Ortega",
+      "detail": "25 PL apps",
+      "accept": [
+        "stefan ortega",
+        "ortega"
+      ]
+    },
+    {
+      "display": "Maurizio Gaudino",
+      "detail": "20 PL apps",
+      "accept": [
+        "maurizio gaudino",
+        "gaudino"
+      ]
+    },
+    {
+      "display": "Jérôme Boateng",
+      "detail": "16 PL apps",
+      "accept": [
+        "jerome boateng",
+        "jérôme boateng",
+        "boateng"
+      ]
+    },
+    {
+      "display": "Michael Frontzeck",
+      "detail": "12 PL apps",
+      "accept": [
+        "michael frontzeck",
+        "frontzeck"
+      ]
+    }
+  ]
+}

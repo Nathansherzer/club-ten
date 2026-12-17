@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-22",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 Spanish players with the most Premier League appearances for Liverpool",
+  "note": "Primary nationality per Transfermarkt · Premier League appearances for the club only, starts and substitute appearances · As of 17 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Pepe Reina",
+      "detail": "285 PL apps",
+      "accept": [
+        "pepe reina",
+        "jose reina",
+        "josé reina",
+        "reina"
+      ]
+    },
+    {
+      "display": "Xabi Alonso",
+      "detail": "143 PL apps",
+      "accept": [
+        "xabi alonso",
+        "alonso"
+      ]
+    },
+    {
+      "display": "Fernando Torres",
+      "detail": "102 PL apps",
+      "accept": [
+        "fernando torres",
+        "torres"
+      ]
+    },
+    {
+      "display": "Alberto Moreno",
+      "detail": "90 PL apps",
+      "accept": [
+        "alberto moreno",
+        "moreno"
+      ]
+    },
+    {
+      "display": "Luis García",
+      "detail": "77 PL apps",
+      "accept": [
+        "luis garcia",
+        "luis garcía",
+        "garcia",
+        "garcía"
+      ]
+    },
+    {
+      "display": "José Enrique",
+      "detail": "76 PL apps",
+      "accept": [
+        "jose enrique",
+        "josé enrique",
+        "enrique"
+      ]
+    },
+    {
+      "display": "Thiago Alcântara",
+      "detail": "68 PL apps",
+      "accept": [
+        "thiago alcantara",
+        "thiago alcántara",
+        "thiago alcântara",
+        "thiago",
+        "alcantara"
+      ]
+    },
+    {
+      "display": "Álvaro Arbeloa",
+      "detail": "66 PL apps",
+      "accept": [
+        "alvaro arbeloa",
+        "álvaro arbeloa",
+        "arbeloa"
+      ]
+    },
+    {
+      "display": "Fernando Morientes",
+      "detail": "41 PL apps",
+      "accept": [
+        "fernando morientes",
+        "morientes"
+      ]
+    },
+    {
+      "display": "Albert Riera",
+      "detail": "40 PL apps",
+      "accept": [
+        "albert riera",
+        "riera"
+      ]
+    }
+  ]
+}

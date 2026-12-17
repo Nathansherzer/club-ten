@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-22",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 Spanish players with the most Premier League appearances for Arsenal",
+  "note": "Primary nationality per Transfermarkt · Premier League appearances for the club only, starts and substitute appearances · As of 17 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Cesc Fàbregas",
+      "detail": "212 PL apps",
+      "accept": [
+        "cesc fabregas",
+        "cesc fàbregas",
+        "fabregas",
+        "fàbregas",
+        "cesc"
+      ]
+    },
+    {
+      "display": "Nacho Monreal",
+      "detail": "187 PL apps",
+      "accept": [
+        "nacho monreal",
+        "monreal"
+      ]
+    },
+    {
+      "display": "Héctor Bellerín",
+      "detail": "183 PL apps",
+      "accept": [
+        "hector bellerin",
+        "héctor bellerín",
+        "bellerin",
+        "bellerín"
+      ]
+    },
+    {
+      "display": "Santi Cazorla",
+      "detail": "129 PL apps",
+      "accept": [
+        "santi cazorla",
+        "santiago cazorla",
+        "cazorla",
+        "santi"
+      ]
+    },
+    {
+      "display": "David Raya",
+      "detail": "122 PL apps",
+      "accept": [
+        "david raya",
+        "raya"
+      ]
+    },
+    {
+      "display": "Mikel Arteta",
+      "detail": "110 PL apps",
+      "accept": [
+        "mikel arteta",
+        "arteta"
+      ]
+    },
+    {
+      "display": "Manuel Almunia",
+      "detail": "109 PL apps",
+      "accept": [
+        "manuel almunia",
+        "almunia"
+      ]
+    },
+    {
+      "display": "José Antonio Reyes",
+      "detail": "69 PL apps",
+      "accept": [
+        "jose antonio reyes",
+        "josé antonio reyes",
+        "reyes"
+      ]
+    },
+    {
+      "display": "Mikel Merino",
+      "detail": "64 PL apps",
+      "accept": [
+        "mikel merino",
+        "merino"
+      ]
+    },
+    {
+      "display": "Dani Ceballos",
+      "detail": "49 PL apps",
+      "accept": [
+        "dani ceballos",
+        "daniel ceballos",
+        "ceballos"
+      ]
+    }
+  ],
+  "editorial": {
+    "note": "10th: Ceballos 49; Zubimendi (active) is 11th on 45 and will pass him within weeks. Published as of 17 Dec 2026 by choice."
+  }
+}

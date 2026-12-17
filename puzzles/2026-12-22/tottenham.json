@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-22",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 Nordic players with the most Premier League appearances for Tottenham",
+  "note": "Nordic = Denmark, Sweden, Norway, Finland, Iceland · Premier League appearances for the club only, starts and substitute appearances · Primary nationality per Transfermarkt · As of 17 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Christian Eriksen",
+      "detail": "226 PL apps",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "Pierre-Emile Højbjerg",
+      "detail": "145 PL apps",
+      "accept": [
+        "pierre-emile hojbjerg",
+        "pierre emile hojbjerg",
+        "pierre-emile højbjerg",
+        "hojbjerg",
+        "højbjerg"
+      ]
+    },
+    {
+      "display": "Steffen Iversen",
+      "detail": "143 PL apps",
+      "accept": [
+        "steffen iversen",
+        "iversen"
+      ]
+    },
+    {
+      "display": "Dejan Kulusevski",
+      "detail": "124 PL apps",
+      "accept": [
+        "dejan kulusevski",
+        "kulusevski"
+      ]
+    },
+    {
+      "display": "Allan Nielsen",
+      "detail": "87 PL apps",
+      "accept": [
+        "allan nielsen",
+        "nielsen"
+      ]
+    },
+    {
+      "display": "Teemu Tainio",
+      "detail": "61 PL apps",
+      "accept": [
+        "teemu tainio",
+        "tainio"
+      ]
+    },
+    {
+      "display": "Erik Thorstvedt",
+      "detail": "60 PL apps",
+      "accept": [
+        "erik thorstvedt",
+        "thorstvedt"
+      ]
+    },
+    {
+      "display": "Gylfi Sigurðsson",
+      "detail": "58 PL apps",
+      "accept": [
+        "gylfi sigurdsson",
+        "gylfi sigurðsson",
+        "sigurdsson",
+        "sigurðsson",
+        "gylfi"
+      ]
+    },
+    {
+      "display": "Lucas Bergvall",
+      "detail": "57 PL apps",
+      "accept": [
+        "lucas bergvall",
+        "bergvall"
+      ]
+    },
+    {
+      "display": "Øyvind Leonhardsen",
+      "detail": "54 PL apps",
+      "accept": [
+        "oyvind leonhardsen",
+        "øyvind leonhardsen",
+        "leonhardsen"
+      ]
+    }
+  ]
+}

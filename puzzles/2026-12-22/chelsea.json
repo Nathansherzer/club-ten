@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-22",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 Spanish players with the most Premier League appearances for Chelsea",
+  "note": "Primary nationality per Transfermarkt · Premier League appearances for the club only, starts and substitute appearances · As of 17 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "César Azpilicueta",
+      "detail": "349 PL apps",
+      "accept": [
+        "cesar azpilicueta",
+        "césar azpilicueta",
+        "azpilicueta",
+        "azpi"
+      ]
+    },
+    {
+      "display": "Marcos Alonso",
+      "detail": "154 PL apps",
+      "accept": [
+        "marcos alonso",
+        "alonso"
+      ]
+    },
+    {
+      "display": "Cesc Fàbregas",
+      "detail": "138 PL apps",
+      "accept": [
+        "cesc fabregas",
+        "cesc fàbregas",
+        "fabregas",
+        "fàbregas",
+        "cesc"
+      ]
+    },
+    {
+      "display": "Pedro",
+      "detail": "137 PL apps",
+      "accept": [
+        "pedro",
+        "pedro rodriguez",
+        "pedro rodríguez"
+      ]
+    },
+    {
+      "display": "Marc Cucurella",
+      "detail": "115 PL apps",
+      "accept": [
+        "marc cucurella",
+        "cucurella"
+      ]
+    },
+    {
+      "display": "Fernando Torres",
+      "detail": "110 PL apps",
+      "accept": [
+        "fernando torres",
+        "torres"
+      ]
+    },
+    {
+      "display": "Kepa Arrizabalaga",
+      "detail": "109 PL apps",
+      "accept": [
+        "kepa arrizabalaga",
+        "kepa",
+        "arrizabalaga"
+      ]
+    },
+    {
+      "display": "Diego Costa",
+      "detail": "89 PL apps",
+      "accept": [
+        "diego costa"
+      ]
+    },
+    {
+      "display": "Robert Sánchez",
+      "detail": "84 PL apps",
+      "accept": [
+        "robert sanchez",
+        "robert sánchez",
+        "sanchez",
+        "sánchez"
+      ]
+    },
+    {
+      "display": "Juan Mata",
+      "detail": "82 PL apps",
+      "accept": [
+        "juan mata",
+        "mata"
+      ]
+    }
+  ]
+}
