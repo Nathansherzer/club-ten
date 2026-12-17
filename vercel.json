@@ -34,6 +34,7 @@
     { "source": "/blog/oldest-premier-league-goalscorers", "destination": "/blog", "permanent": true },
     { "source": "/blog/most-expensive-premier-league-transfers", "destination": "/blog", "permanent": true },
     { "source": "/blog/tallest-outfield-players-premier-league", "destination": "/blog", "permanent": true },
+    { "source": "/blog/player-of-the-month-premier-league", "destination": "/blog", "permanent": true },
     { "source": "/arsenal-football-quiz",           "destination": "/arsenal",           "permanent": true },
     { "source": "/chelsea-football-quiz",           "destination": "/chelsea",           "permanent": true },
     { "source": "/liverpool-football-quiz",         "destination": "/liverpool",         "permanent": true },
