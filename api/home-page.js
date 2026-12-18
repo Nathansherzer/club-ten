@@ -22,7 +22,7 @@ import { fileURLToPath } from "url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
-const STORY_COUNT = 4;
+const STORY_COUNT = 5;
 
 // Newest stories, parsed from the blog index cards (newest first).
 async function renderStories() {
