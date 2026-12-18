@@ -61,6 +61,9 @@
     .post-figure { margin: 22px 0; }
     .post-figure img { display: block; width: 100%; height: auto; border-radius: 10px; background: var(--card); }
     .post-figure figcaption { color: var(--muted); font-size: 0.78rem; line-height: 1.5; margin-top: 8px; text-align: left; }
+    .post-figure figcaption a { color: inherit; text-decoration: underline; }
+    /* Small portrait so the modest-resolution photo is never stretched. */
+    .post-figure--portrait { max-width: 260px; margin-left: auto; margin-right: auto; }
     .blog-table td:last-child { white-space: nowrap; }
   </style>
 </head>
@@ -79,8 +82,9 @@
     </h1>
     <p class="blog-meta">By <a href="/author/nathan-sherzer">Nathan Sherzer</a> · Published 14 December 2026 · Data through end of 2025/26 season</p>
 
-    <figure class="post-figure">
-      <img src="/assets/blog/everton-unsworth/everton-penalty-editorial-illustration.webp" width="1672" height="941" decoding="async" alt="Illustration of an anonymous footballer in a blue shirt standing hands on hips over the ball at a penalty spot, facing a goalkeeper in the goal">
+    <figure class="post-figure post-figure--portrait">
+      <img src="/assets/blog/everton-unsworth/david-unsworth-2017.webp" width="645" height="746" decoding="async" alt="David Unsworth, then Everton caretaker manager, speaking at a press conference in October 2017">
+      <figcaption>David Unsworth as Everton caretaker manager, October 2017. Photo: Everton Football Club / <a href="https://commons.wikimedia.org/wiki/File:David_Unsworth_2017.png" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Still from a press-conference video; converted to WebP.</figcaption>
     </figure>
 
     <p>Ask an Everton fan for the club's all-time top Premier League goalscorers and the first few names come easily. Romelu Lukaku is the one you type before you've even finished reading the question. Then Duncan Ferguson, Tim Cahill, Dominic Calvert-Lewin. You can make a decent start without thinking too hard.</p>
