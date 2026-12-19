@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-23",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players who shared the most Premier League minutes on the pitch with Fernandinho at Manchester City",
+  "note": "Premier League only · both players on the pitch at the same time · ranked by shared minutes · all spells at the club · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "David Silva",
+      "detail": "11,835 shared minutes",
+      "accept": [
+        "david silva",
+        "silva"
+      ]
+    },
+    {
+      "display": "Sergio Agüero",
+      "detail": "11,456 shared minutes",
+      "accept": [
+        "sergio agüero",
+        "sergio aguero",
+        "aguero",
+        "kun aguero",
+        "kun"
+      ]
+    },
+    {
+      "display": "Raheem Sterling",
+      "detail": "10,988 shared minutes",
+      "accept": [
+        "raheem sterling",
+        "sterling"
+      ]
+    },
+    {
+      "display": "Kevin De Bruyne",
+      "detail": "10,251 shared minutes",
+      "accept": [
+        "kevin de bruyne",
+        "de bruyne",
+        "kdb",
+        "debruyne"
+      ]
+    },
+    {
+      "display": "Ederson",
+      "detail": "9,210 shared minutes",
+      "accept": [
+        "ederson"
+      ]
+    },
+    {
+      "display": "Nicolás Otamendi",
+      "detail": "8,732 shared minutes",
+      "accept": [
+        "nicolás otamendi",
+        "nicolas otamendi",
+        "otamendi"
+      ]
+    },
+    {
+      "display": "Yaya Touré",
+      "detail": "6,893 shared minutes",
+      "accept": [
+        "yaya touré",
+        "yaya toure",
+        "toure"
+      ]
+    },
+    {
+      "display": "Kyle Walker",
+      "detail": "6,848 shared minutes",
+      "accept": [
+        "kyle walker",
+        "walker"
+      ]
+    },
+    {
+      "display": "Vincent Kompany",
+      "detail": "6,690 shared minutes",
+      "accept": [
+        "vincent kompany",
+        "kompany"
+      ]
+    },
+    {
+      "display": "Joe Hart",
+      "detail": "6,627 shared minutes",
+      "accept": [
+        "joe hart",
+        "hart"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-23",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 players who shared the most Premier League minutes on the pitch with Rio Ferdinand at Manchester United",
+  "note": "Premier League only · both players on the pitch at the same time · ranked by shared minutes · all spells at the club · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Wayne Rooney",
+      "detail": "17,017 shared minutes",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Ryan Giggs",
+      "detail": "15,181 shared minutes",
+      "accept": [
+        "ryan giggs",
+        "giggs"
+      ]
+    },
+    {
+      "display": "Patrice Evra",
+      "detail": "14,396 shared minutes",
+      "accept": [
+        "patrice evra",
+        "evra"
+      ]
+    },
+    {
+      "display": "Paul Scholes",
+      "detail": "13,885 shared minutes",
+      "accept": [
+        "paul scholes",
+        "scholes"
+      ]
+    },
+    {
+      "display": "Edwin van der Sar",
+      "detail": "12,558 shared minutes",
+      "accept": [
+        "edwin van der sar",
+        "van der sar",
+        "vandersar"
+      ]
+    },
+    {
+      "display": "Michael Carrick",
+      "detail": "12,530 shared minutes",
+      "accept": [
+        "michael carrick",
+        "carrick"
+      ]
+    },
+    {
+      "display": "Nemanja Vidić",
+      "detail": "11,674 shared minutes",
+      "accept": [
+        "nemanja vidić",
+        "nemanja vidic",
+        "vidic"
+      ]
+    },
+    {
+      "display": "Cristiano Ronaldo",
+      "detail": "11,600 shared minutes",
+      "accept": [
+        "cristiano ronaldo",
+        "ronaldo",
+        "cr7"
+      ]
+    },
+    {
+      "display": "John O'Shea",
+      "detail": "10,517 shared minutes",
+      "accept": [
+        "john o'shea",
+        "o'shea",
+        "oshea"
+      ]
+    },
+    {
+      "display": "Gary Neville",
+      "detail": "9,469 shared minutes",
+      "accept": [
+        "gary neville",
+        "neville"
+      ]
+    }
+  ]
+}

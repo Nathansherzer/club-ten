@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-23",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players who shared the most Premier League minutes on the pitch with Robin van Persie at Arsenal",
+  "note": "Premier League only · both players on the pitch at the same time · ranked by shared minutes · all spells at the club · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Cesc Fàbregas",
+      "detail": "7,193 shared minutes",
+      "accept": [
+        "cesc fàbregas",
+        "cesc fabregas",
+        "fabregas",
+        "cesc"
+      ]
+    },
+    {
+      "display": "Alex Song",
+      "detail": "6,791 shared minutes",
+      "accept": [
+        "alex song",
+        "song",
+        "alexandre song"
+      ]
+    },
+    {
+      "display": "Bacary Sagna",
+      "detail": "6,709 shared minutes",
+      "accept": [
+        "bacary sagna",
+        "sagna"
+      ]
+    },
+    {
+      "display": "Gaël Clichy",
+      "detail": "6,634 shared minutes",
+      "accept": [
+        "gaël clichy",
+        "gael clichy",
+        "clichy"
+      ]
+    },
+    {
+      "display": "Kolo Touré",
+      "detail": "6,013 shared minutes",
+      "accept": [
+        "kolo touré",
+        "kolo toure",
+        "toure"
+      ]
+    },
+    {
+      "display": "Theo Walcott",
+      "detail": "5,482 shared minutes",
+      "accept": [
+        "theo walcott",
+        "walcott"
+      ]
+    },
+    {
+      "display": "Wojciech Szczęsny",
+      "detail": "4,416 shared minutes",
+      "accept": [
+        "wojciech szczęsny",
+        "wojciech szczesny",
+        "szczesny",
+        "szczęsny"
+      ]
+    },
+    {
+      "display": "Laurent Koscielny",
+      "detail": "4,318 shared minutes",
+      "accept": [
+        "laurent koscielny",
+        "koscielny"
+      ]
+    },
+    {
+      "display": "Johan Djourou",
+      "detail": "4,027 shared minutes",
+      "accept": [
+        "johan djourou",
+        "djourou"
+      ]
+    },
+    {
+      "display": "Manuel Almunia",
+      "detail": "3,866 shared minutes",
+      "accept": [
+        "manuel almunia",
+        "almunia"
+      ]
+    }
+  ]
+}

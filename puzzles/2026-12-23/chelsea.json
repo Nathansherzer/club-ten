@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-23",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 players who shared the most Premier League minutes on the pitch with N'Golo Kanté at Chelsea",
+  "note": "Premier League only · both players on the pitch at the same time · ranked by shared minutes · all spells at the club · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "César Azpilicueta",
+      "detail": "13,234 shared minutes",
+      "accept": [
+        "césar azpilicueta",
+        "cesar azpilicueta",
+        "azpilicueta",
+        "azpi"
+      ]
+    },
+    {
+      "display": "Marcos Alonso",
+      "detail": "9,421 shared minutes",
+      "accept": [
+        "marcos alonso",
+        "alonso"
+      ]
+    },
+    {
+      "display": "Antonio Rüdiger",
+      "detail": "8,057 shared minutes",
+      "accept": [
+        "antonio rüdiger",
+        "antonio rudiger",
+        "rudiger"
+      ]
+    },
+    {
+      "display": "Eden Hazard",
+      "detail": "7,565 shared minutes",
+      "accept": [
+        "eden hazard",
+        "hazard"
+      ]
+    },
+    {
+      "display": "Willian",
+      "detail": "6,517 shared minutes",
+      "accept": [
+        "willian"
+      ]
+    },
+    {
+      "display": "David Luiz",
+      "detail": "6,178 shared minutes",
+      "accept": [
+        "david luiz",
+        "luiz"
+      ]
+    },
+    {
+      "display": "Jorginho",
+      "detail": "6,015 shared minutes",
+      "accept": [
+        "jorginho"
+      ]
+    },
+    {
+      "display": "Thibaut Courtois",
+      "detail": "5,687 shared minutes",
+      "accept": [
+        "thibaut courtois",
+        "courtois"
+      ]
+    },
+    {
+      "display": "Kepa Arrizabalaga",
+      "detail": "5,512 shared minutes",
+      "accept": [
+        "kepa arrizabalaga",
+        "arrizabalaga",
+        "kepa"
+      ]
+    },
+    {
+      "display": "Andreas Christensen",
+      "detail": "4,983 shared minutes",
+      "accept": [
+        "andreas christensen",
+        "christensen"
+      ]
+    }
+  ]
+}

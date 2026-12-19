@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-23",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players who shared the most Premier League minutes on the pitch with Sadio Mané at Liverpool",
+  "note": "Premier League only · both players on the pitch at the same time · ranked by shared minutes · all spells at the club · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mohamed Salah",
+      "detail": "12,165 shared minutes",
+      "accept": [
+        "mohamed salah",
+        "salah"
+      ]
+    },
+    {
+      "display": "Andy Robertson",
+      "detail": "11,778 shared minutes",
+      "accept": [
+        "andy robertson",
+        "robertson",
+        "andrew robertson",
+        "robbo"
+      ]
+    },
+    {
+      "display": "Roberto Firmino",
+      "detail": "11,666 shared minutes",
+      "accept": [
+        "roberto firmino",
+        "firmino"
+      ]
+    },
+    {
+      "display": "Trent Alexander-Arnold",
+      "detail": "11,005 shared minutes",
+      "accept": [
+        "trent alexander-arnold",
+        "trent alexander arnold",
+        "arnold",
+        "trent",
+        "taa",
+        "alexander arnold"
+      ]
+    },
+    {
+      "display": "Georginio Wijnaldum",
+      "detail": "10,699 shared minutes",
+      "accept": [
+        "georginio wijnaldum",
+        "wijnaldum",
+        "gini"
+      ]
+    },
+    {
+      "display": "Alisson Becker",
+      "detail": "10,225 shared minutes",
+      "accept": [
+        "alisson becker",
+        "becker",
+        "alisson"
+      ]
+    },
+    {
+      "display": "Jordan Henderson",
+      "detail": "10,091 shared minutes",
+      "accept": [
+        "jordan henderson",
+        "henderson"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "9,672 shared minutes",
+      "accept": [
+        "virgil van dijk",
+        "dijk"
+      ]
+    },
+    {
+      "display": "Fabinho",
+      "detail": "7,826 shared minutes",
+      "accept": [
+        "fabinho"
+      ]
+    },
+    {
+      "display": "Joël Matip",
+      "detail": "7,798 shared minutes",
+      "accept": [
+        "joël matip",
+        "joel matip",
+        "matip"
+      ]
+    }
+  ]
+}

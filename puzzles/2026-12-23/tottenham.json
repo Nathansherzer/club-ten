@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-23",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players who shared the most Premier League minutes on the pitch with Gareth Bale at Tottenham",
+  "note": "Premier League only · both players on the pitch at the same time · ranked by shared minutes · all spells at the club · Source: Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Luka Modrić",
+      "detail": "7,317 shared minutes",
+      "accept": [
+        "luka modrić",
+        "luka modric",
+        "modric",
+        "luka"
+      ]
+    },
+    {
+      "display": "Benoît Assou-Ekotto",
+      "detail": "6,989 shared minutes",
+      "accept": [
+        "benoît assou-ekotto",
+        "benoit assou-ekotto",
+        "benoit assou ekotto",
+        "ekotto",
+        "assou ekotto",
+        "assou-ekotto",
+        "bae"
+      ]
+    },
+    {
+      "display": "Aaron Lennon",
+      "detail": "6,490 shared minutes",
+      "accept": [
+        "aaron lennon",
+        "lennon"
+      ]
+    },
+    {
+      "display": "Kyle Walker",
+      "detail": "5,902 shared minutes",
+      "accept": [
+        "kyle walker",
+        "walker"
+      ]
+    },
+    {
+      "display": "Michael Dawson",
+      "detail": "5,831 shared minutes",
+      "accept": [
+        "michael dawson",
+        "dawson"
+      ]
+    },
+    {
+      "display": "Jermain Defoe",
+      "detail": "5,715 shared minutes",
+      "accept": [
+        "jermain defoe",
+        "defoe"
+      ]
+    },
+    {
+      "display": "Younès Kaboul",
+      "detail": "5,525 shared minutes",
+      "accept": [
+        "younès kaboul",
+        "younes kaboul",
+        "kaboul"
+      ]
+    },
+    {
+      "display": "Heurelho Gomes",
+      "detail": "4,685 shared minutes",
+      "accept": [
+        "heurelho gomes",
+        "gomes"
+      ]
+    },
+    {
+      "display": "Brad Friedel",
+      "detail": "4,105 shared minutes",
+      "accept": [
+        "brad friedel",
+        "friedel"
+      ]
+    },
+    {
+      "display": "William Gallas",
+      "detail": "4,085 shared minutes",
+      "accept": [
+        "william gallas",
+        "gallas"
+      ]
+    }
+  ]
+}
