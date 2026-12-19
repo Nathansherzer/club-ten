@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players who played the most Premier League minutes for West Ham United during the 2025/26 season",
+  "note": "2025/26 Premier League only · ranked by minutes played · ties by more starts · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jarrod Bowen",
+      "detail": "3,403 minutes",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Mateus Fernandes",
+      "detail": "3,018 minutes",
+      "accept": [
+        "mateus fernandes",
+        "fernandes"
+      ]
+    },
+    {
+      "display": "El Hadji Malick Diouf",
+      "detail": "2,706 minutes",
+      "accept": [
+        "el hadji malick diouf",
+        "malick diouf",
+        "diouf"
+      ]
+    },
+    {
+      "display": "Konstantinos Mavropanos",
+      "detail": "2,534 minutes",
+      "accept": [
+        "konstantinos mavropanos",
+        "kostas mavropanos",
+        "mavropanos"
+      ]
+    },
+    {
+      "display": "Crysencio Summerville",
+      "detail": "2,471 minutes",
+      "accept": [
+        "crysencio summerville",
+        "summerville"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "2,200 minutes",
+      "accept": [
+        "tomáš souček",
+        "tomas soucek",
+        "soucek",
+        "souček"
+      ]
+    },
+    {
+      "display": "Aaron Wan-Bissaka",
+      "detail": "2,081 minutes",
+      "accept": [
+        "aaron wan-bissaka",
+        "aaron wan bissaka",
+        "wan-bissaka",
+        "wan bissaka",
+        "wanbissaka",
+        "bissaka"
+      ]
+    },
+    {
+      "display": "Jean-Clair Todibo",
+      "detail": "1,814 minutes",
+      "accept": [
+        "jean-clair todibo",
+        "jean clair todibo",
+        "todibo"
+      ]
+    },
+    {
+      "display": "Alphonse Areola",
+      "detail": "1,800 minutes",
+      "accept": [
+        "alphonse areola",
+        "areola"
+      ]
+    },
+    {
+      "display": "Mads Hermansen",
+      "detail": "1,620 minutes",
+      "accept": [
+        "mads hermansen",
+        "hermansen"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 31,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Ranks match match data; minutes from StatMuse as supplied."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-27",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players who played the most Premier League minutes for Aston Villa during the 2025/26 season",
+  "note": "2025/26 Premier League only · ranked by minutes played · ties by more starts · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Morgan Rogers",
+      "detail": "3,280 minutes",
+      "accept": [
+        "morgan rogers",
+        "rogers"
+      ]
+    },
+    {
+      "display": "Ezri Konsa",
+      "detail": "3,035 minutes",
+      "accept": [
+        "ezri konsa",
+        "konsa"
+      ]
+    },
+    {
+      "display": "Matty Cash",
+      "detail": "3,015 minutes",
+      "accept": [
+        "matty cash",
+        "cash"
+      ]
+    },
+    {
+      "display": "Ollie Watkins",
+      "detail": "2,838 minutes",
+      "accept": [
+        "ollie watkins",
+        "oliver watkins",
+        "watkins"
+      ]
+    },
+    {
+      "display": "Emiliano Martínez",
+      "detail": "2,835 minutes",
+      "accept": [
+        "emiliano martínez",
+        "emiliano martinez",
+        "martinez",
+        "martínez",
+        "emi martinez",
+        "dibu"
+      ]
+    },
+    {
+      "display": "John McGinn",
+      "detail": "2,137 minutes",
+      "accept": [
+        "john mcginn",
+        "mcginn"
+      ]
+    },
+    {
+      "display": "Youri Tielemans",
+      "detail": "1,861 minutes",
+      "accept": [
+        "youri tielemans",
+        "tielemans"
+      ]
+    },
+    {
+      "display": "Lucas Digne",
+      "detail": "1,852 minutes",
+      "accept": [
+        "lucas digne",
+        "digne"
+      ]
+    },
+    {
+      "display": "Amadou Onana",
+      "detail": "1,758 minutes",
+      "accept": [
+        "amadou onana",
+        "onana"
+      ]
+    },
+    {
+      "display": "Emiliano Buendía",
+      "detail": "1,755 minutes",
+      "accept": [
+        "emiliano buendía",
+        "emiliano buendia",
+        "buendia",
+        "buendía",
+        "emi buendia"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 31,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Ranks match match data; minutes from StatMuse as supplied."
+  }
+}

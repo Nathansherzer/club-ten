@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-02",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 most recent different players to appear in every Premier League match in a season for Everton",
+  "note": "Completed Premier League seasons only · named in the matchday squad (starting or on the bench) for all 38 matches (42 in the early seasons) · players do not need to play every minute · each player counted once, at their latest qualifying season · ties within a season by more starts, then more minutes · Through the end of 2025/26 · Source: historical Premier League season and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jordan Pickford",
+      "detail": "2025/26",
+      "accept": [
+        "jordan pickford",
+        "pickford"
+      ]
+    },
+    {
+      "display": "James Garner",
+      "detail": "2025/26",
+      "accept": [
+        "james garner",
+        "garner"
+      ]
+    },
+    {
+      "display": "Thierno Barry",
+      "detail": "2025/26",
+      "accept": [
+        "thierno barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "James Tarkowski",
+      "detail": "2023/24",
+      "accept": [
+        "james tarkowski",
+        "tarkowski"
+      ]
+    },
+    {
+      "display": "Alex Iwobi",
+      "detail": "2022/23",
+      "accept": [
+        "alex iwobi",
+        "iwobi"
+      ]
+    },
+    {
+      "display": "Gylfi Sigurðsson",
+      "detail": "2018/19",
+      "accept": [
+        "gylfi sigurðsson",
+        "gylfi sigurdsson",
+        "sigurdsson",
+        "sigurðsson",
+        "gylfi"
+      ]
+    },
+    {
+      "display": "Ross Barkley",
+      "detail": "2015/16",
+      "accept": [
+        "ross barkley",
+        "barkley"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "2013/14",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "Leighton Baines",
+      "detail": "2012/13",
+      "accept": [
+        "leighton baines",
+        "baines"
+      ]
+    },
+    {
+      "display": "Tim Howard",
+      "detail": "2011/12",
+      "accept": [
+        "tim howard",
+        "howard"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 39,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Bench appearances count (matchday squad) per Nathan."
+  }
+}

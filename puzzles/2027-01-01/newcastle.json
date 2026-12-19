@@ -1,0 +1,102 @@
+{
+  "date": "2027-01-01",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 youngest players to make their first Premier League appearance for Newcastle United",
+  "note": "Age at first Premier League appearance for the club · previous appearances for other clubs do not matter · ranked by youngest age in days · ties by most recent debut · As of 5 December 2026 · Sources: 11v11, Premier League, Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Lewis Miley",
+      "detail": "17y 27d · 28 May 2023",
+      "accept": [
+        "lewis miley",
+        "miley"
+      ]
+    },
+    {
+      "display": "Adam Armstrong",
+      "detail": "17y 33d · 15 Mar 2014",
+      "accept": [
+        "adam armstrong",
+        "armstrong"
+      ]
+    },
+    {
+      "display": "Kazenga LuaLua",
+      "detail": "17y 40d · 19 Jan 2008",
+      "accept": [
+        "kazenga lualua",
+        "kazenga lua lua",
+        "lualua",
+        "lua lua"
+      ]
+    },
+    {
+      "display": "Andy Carroll",
+      "detail": "18y 50d · 25 Feb 2007",
+      "accept": [
+        "andy carroll",
+        "andrew carroll",
+        "carroll"
+      ]
+    },
+    {
+      "display": "Aaron Hughes",
+      "detail": "18y 63d · 10 Jan 1998",
+      "accept": [
+        "aaron hughes",
+        "hughes"
+      ]
+    },
+    {
+      "display": "Steven Taylor",
+      "detail": "18y 65d · 28 Mar 2004",
+      "accept": [
+        "steven taylor",
+        "taylor"
+      ]
+    },
+    {
+      "display": "Adam Campbell",
+      "detail": "18y 68d · 10 Mar 2013",
+      "accept": [
+        "adam campbell",
+        "campbell"
+      ]
+    },
+    {
+      "display": "Elliot Anderson",
+      "detail": "18y 73d · 18 Jan 2021",
+      "accept": [
+        "elliot anderson",
+        "elliott anderson"
+      ]
+    },
+    {
+      "display": "Charles N'Zogbia",
+      "detail": "18y 106d · 11 Sep 2004",
+      "accept": [
+        "charles n'zogbia",
+        "charles nzogbia",
+        "nzogbia",
+        "n'zogbia"
+      ]
+    },
+    {
+      "display": "Chris Holland",
+      "detail": "18y 193d · 23 Mar 1994",
+      "accept": [
+        "chris holland",
+        "holland"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 38,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Third source (Wikipedia) confirms Armstrong 24 Aug 2024 and Nouble 15 Aug 2009 debuts."
+  }
+}

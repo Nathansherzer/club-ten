@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-28",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 outfield players with the fewest Premier League goals among those who made at least 100 Premier League appearances for Everton",
+  "note": "Minimum 100 PL appearances for the club · goalkeepers excluded · ranked by fewest goals · ties by more appearances, then more minutes · As of 5 December 2026 · Sources: StatBunker, StatMuse, historical match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Tony Hibbert",
+      "detail": "0 goals · 265 apps",
+      "accept": [
+        "tony hibbert",
+        "hibbert"
+      ]
+    },
+    {
+      "display": "Alessandro Pistone",
+      "detail": "1 goal · 103 apps",
+      "accept": [
+        "alessandro pistone",
+        "pistone"
+      ]
+    },
+    {
+      "display": "Sylvain Distin",
+      "detail": "2 goals · 174 apps",
+      "accept": [
+        "sylvain distin",
+        "distin"
+      ]
+    },
+    {
+      "display": "John Heitinga",
+      "detail": "2 goals · 115 apps",
+      "accept": [
+        "john heitinga",
+        "heitinga"
+      ]
+    },
+    {
+      "display": "André Gomes",
+      "detail": "2 goals · 100 apps",
+      "accept": [
+        "andré gomes",
+        "andre gomes",
+        "gomes"
+      ]
+    },
+    {
+      "display": "Mason Holgate",
+      "detail": "3 goals · 127 apps",
+      "accept": [
+        "mason holgate",
+        "holgate"
+      ]
+    },
+    {
+      "display": "James Garner",
+      "detail": "3 goals · 125 apps",
+      "accept": [
+        "james garner",
+        "garner"
+      ]
+    },
+    {
+      "display": "Barry Horne",
+      "detail": "3 goals · 123 apps",
+      "accept": [
+        "barry horne",
+        "horne"
+      ]
+    },
+    {
+      "display": "Matt Jackson",
+      "detail": "3 goals · 108 apps",
+      "accept": [
+        "matt jackson",
+        "jackson"
+      ]
+    },
+    {
+      "display": "Phil Neville",
+      "detail": "4 goals · 242 apps",
+      "accept": [
+        "phil neville",
+        "neville"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 32,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Checked against PL match data; 2026/27 changes checked against Wikipedia."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players who played the most Premier League minutes for Everton during the 2025/26 season",
+  "note": "2025/26 Premier League only · ranked by minutes played · ties by more starts · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jordan Pickford",
+      "detail": "3,420 minutes",
+      "accept": [
+        "jordan pickford",
+        "pickford"
+      ]
+    },
+    {
+      "display": "James Garner",
+      "detail": "3,413 minutes",
+      "accept": [
+        "james garner",
+        "garner"
+      ]
+    },
+    {
+      "display": "James Tarkowski",
+      "detail": "3,330 minutes",
+      "accept": [
+        "james tarkowski",
+        "tarkowski"
+      ]
+    },
+    {
+      "display": "Jake O'Brien",
+      "detail": "3,120 minutes",
+      "accept": [
+        "jake o'brien",
+        "jake obrien",
+        "o'brien",
+        "obrien"
+      ]
+    },
+    {
+      "display": "Vitaliy Mykolenko",
+      "detail": "2,958 minutes",
+      "accept": [
+        "vitaliy mykolenko",
+        "vitalii mykolenko",
+        "mykolenko"
+      ]
+    },
+    {
+      "display": "Iliman Ndiaye",
+      "detail": "2,779 minutes",
+      "accept": [
+        "iliman ndiaye",
+        "ndiaye"
+      ]
+    },
+    {
+      "display": "Kiernan Dewsbury-Hall",
+      "detail": "2,626 minutes",
+      "accept": [
+        "kiernan dewsbury-hall",
+        "kiernan dewsbury hall",
+        "dewsbury-hall",
+        "dewsbury hall",
+        "kdh"
+      ]
+    },
+    {
+      "display": "Michael Keane",
+      "detail": "2,591 minutes",
+      "accept": [
+        "michael keane",
+        "keane"
+      ]
+    },
+    {
+      "display": "Idrissa Gueye",
+      "detail": "2,093 minutes",
+      "accept": [
+        "idrissa gueye",
+        "idrissa gana gueye",
+        "gana gueye",
+        "gana",
+        "gueye"
+      ]
+    },
+    {
+      "display": "Thierno Barry",
+      "detail": "1,913 minutes",
+      "accept": [
+        "thierno barry",
+        "barry"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 31,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Ranks match match data; minutes from StatMuse as supplied."
+  }
+}

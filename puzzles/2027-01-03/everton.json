@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-03",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 most recent different players to finish a Premier League season as Everton's leading league goalscorer",
+  "note": "Premier League goals only · completed seasons through 2025/26 · joint top scorers included · each player counted once, at their latest qualifying season · ties within a season by more career PL goals for the club, then more career PL appearances · Sources: FBref, Premier League, NUFC.com, Evertonia, Goalometer, Planet Football",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Beto",
+      "detail": "2025/26 · 9 goals",
+      "accept": [
+        "beto"
+      ]
+    },
+    {
+      "display": "Iliman Ndiaye",
+      "detail": "2024/25 · 9 goals",
+      "accept": [
+        "iliman ndiaye",
+        "ndiaye"
+      ]
+    },
+    {
+      "display": "Dominic Calvert-Lewin",
+      "detail": "2023/24 · 7 goals",
+      "accept": [
+        "dominic calvert-lewin",
+        "lewin"
+      ]
+    },
+    {
+      "display": "Abdoulaye Doucouré",
+      "detail": "2023/24 · 7 goals",
+      "accept": [
+        "abdoulaye doucouré",
+        "abdoulaye doucoure",
+        "doucoure",
+        "doucouré"
+      ]
+    },
+    {
+      "display": "Dwight McNeil",
+      "detail": "2022/23 · 7 goals",
+      "accept": [
+        "dwight mcneil",
+        "mcneil"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "2021/22 · 10 goals",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
+      "display": "Gylfi Sigurðsson",
+      "detail": "2018/19 · 13 goals",
+      "accept": [
+        "gylfi sigurðsson",
+        "gylfi sigurdsson",
+        "sigurdsson",
+        "sigurðsson",
+        "gylfi"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "2017/18 · 10 goals",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "2016/17 · 25 goals",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Marouane Fellaini",
+      "detail": "2012/13 · 11 goals",
+      "accept": [
+        "marouane fellaini",
+        "fellaini"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 40,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Matches PL match data exactly."
+  }
+}

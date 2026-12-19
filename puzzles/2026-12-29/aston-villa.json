@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-29",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players with the most combined Premier League goals and assists for Aston Villa",
+  "note": "Premier League only · goals plus officially credited assists · ties by fewer appearances, then fewer minutes · As of 5 December 2026 · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ollie Watkins",
+      "detail": "128 goals + assists",
+      "accept": [
+        "ollie watkins",
+        "oliver watkins",
+        "watkins"
+      ]
+    },
+    {
+      "display": "Gabriel Agbonlahor",
+      "detail": "107 goals + assists",
+      "accept": [
+        "gabriel agbonlahor",
+        "agbonlahor"
+      ]
+    },
+    {
+      "display": "Dwight Yorke",
+      "detail": "87 goals + assists",
+      "accept": [
+        "dwight yorke",
+        "yorke"
+      ]
+    },
+    {
+      "display": "Gareth Barry",
+      "detail": "82 goals + assists",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Ashley Young",
+      "detail": "73 goals + assists",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Dion Dublin",
+      "detail": "64 goals + assists",
+      "accept": [
+        "dion dublin",
+        "dublin"
+      ]
+    },
+    {
+      "display": "Juan Pablo Ángel",
+      "detail": "58 goals + assists",
+      "accept": [
+        "juan pablo ángel",
+        "juan pablo angel",
+        "angel",
+        "ángel",
+        "jp angel"
+      ]
+    },
+    {
+      "display": "John McGinn",
+      "detail": "55 goals + assists",
+      "accept": [
+        "john mcginn",
+        "mcginn"
+      ]
+    },
+    {
+      "display": "Lee Hendrie",
+      "detail": "52 goals + assists",
+      "accept": [
+        "lee hendrie",
+        "hendrie"
+      ]
+    },
+    {
+      "display": "Julian Joachim",
+      "detail": "51 goals + assists",
+      "accept": [
+        "julian joachim",
+        "joachim"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 33,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Source: StatMuse as supplied; minor differences vs match data noted."
+  }
+}

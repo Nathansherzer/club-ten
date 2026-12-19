@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-02",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players who played the most minutes for Newcastle United in European competitions since the start of the Premier League era",
+  "note": "Since 1992/93 · Champions League, UEFA Cup, Europa League, Cup Winners' Cup and Intertoto Cup · qualifying rounds and extra time included · ties by more starts, then more appearances · As of 5 December 2026 · Sources: UEFA, Eigenrankings, 11v11, Eurofotbal",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Shay Given",
+      "detail": "5,550 minutes",
+      "accept": [
+        "shay given",
+        "given"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "4,370 minutes",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Aaron Hughes",
+      "detail": "3,630 minutes",
+      "accept": [
+        "aaron hughes",
+        "hughes"
+      ]
+    },
+    {
+      "display": "Gary Speed",
+      "detail": "3,484 minutes",
+      "accept": [
+        "gary speed",
+        "speed"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "3,338 minutes",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Titus Bramble",
+      "detail": "3,267 minutes",
+      "accept": [
+        "titus bramble",
+        "bramble"
+      ]
+    },
+    {
+      "display": "Shola Ameobi",
+      "detail": "3,114 minutes",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    },
+    {
+      "display": "Andy O'Brien",
+      "detail": "2,913 minutes",
+      "accept": [
+        "andy o'brien",
+        "o'brien"
+      ]
+    },
+    {
+      "display": "Laurent Robert",
+      "detail": "2,551 minutes",
+      "accept": [
+        "laurent robert",
+        "robert"
+      ]
+    },
+    {
+      "display": "Olivier Bernard",
+      "detail": "2,536 minutes",
+      "accept": [
+        "olivier bernard",
+        "bernard"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 39,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "European minutes as supplied; not verifiable from local data."
+  }
+}

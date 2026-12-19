@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-31",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players who made the most Premier League substitute appearances for Everton",
+  "note": "Premier League only · appearances off the bench, not unused substitutes · ties by more total PL appearances for the club · As of 5 December 2026 · Sources: StatBunker, historical match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Duncan Ferguson",
+      "detail": "77 sub appearances",
+      "accept": [
+        "duncan ferguson",
+        "ferguson"
+      ]
+    },
+    {
+      "display": "Victor Anichebe",
+      "detail": "73 sub appearances",
+      "accept": [
+        "victor anichebe",
+        "anichebe"
+      ]
+    },
+    {
+      "display": "James McFadden",
+      "detail": "61 sub appearances",
+      "accept": [
+        "james mcfadden",
+        "mcfadden"
+      ]
+    },
+    {
+      "display": "Dominic Calvert-Lewin",
+      "detail": "60 sub appearances",
+      "accept": [
+        "dominic calvert-lewin",
+        "lewin"
+      ]
+    },
+    {
+      "display": "Tom Davies",
+      "detail": "60 sub appearances",
+      "accept": [
+        "tom davies",
+        "davies"
+      ]
+    },
+    {
+      "display": "Beto",
+      "detail": "58 sub appearances",
+      "accept": [
+        "beto"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "57 sub appearances",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "Danny Cadamarteri",
+      "detail": "55 sub appearances",
+      "accept": [
+        "danny cadamarteri",
+        "cadamarteri"
+      ]
+    },
+    {
+      "display": "Steven Naismith",
+      "detail": "51 sub appearances",
+      "accept": [
+        "steven naismith",
+        "naismith"
+      ]
+    },
+    {
+      "display": "Séamus Coleman",
+      "detail": "47 sub appearances",
+      "accept": [
+        "séamus coleman",
+        "seamus coleman",
+        "coleman",
+        "shay coleman"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 35,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "StatBunker figures as supplied; third-source check not completed (Transfermarkt throttled); Nathan chose original."
+  }
+}

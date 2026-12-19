@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-27",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players who played the most Premier League minutes for Newcastle United during the 2025/26 season",
+  "note": "2025/26 Premier League only · ranked by minutes played · ties by more starts · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Malick Thiaw",
+      "detail": "2,965 minutes",
+      "accept": [
+        "malick thiaw",
+        "thiaw"
+      ]
+    },
+    {
+      "display": "Sandro Tonali",
+      "detail": "2,534 minutes",
+      "accept": [
+        "sandro tonali",
+        "tonali"
+      ]
+    },
+    {
+      "display": "Bruno Guimarães",
+      "detail": "2,453 minutes",
+      "accept": [
+        "bruno guimarães",
+        "bruno guimaraes",
+        "guimaraes",
+        "guimarães",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Nick Pope",
+      "detail": "2,416 minutes",
+      "accept": [
+        "nick pope",
+        "pope"
+      ]
+    },
+    {
+      "display": "Dan Burn",
+      "detail": "2,199 minutes",
+      "accept": [
+        "dan burn",
+        "burn"
+      ]
+    },
+    {
+      "display": "Lewis Hall",
+      "detail": "2,180 minutes",
+      "accept": [
+        "lewis hall",
+        "hall"
+      ]
+    },
+    {
+      "display": "Harvey Barnes",
+      "detail": "1,966 minutes",
+      "accept": [
+        "harvey barnes",
+        "barnes"
+      ]
+    },
+    {
+      "display": "Joelinton",
+      "detail": "1,951 minutes",
+      "accept": [
+        "joelinton"
+      ]
+    },
+    {
+      "display": "Nick Woltemade",
+      "detail": "1,903 minutes",
+      "accept": [
+        "nick woltemade",
+        "woltemade"
+      ]
+    },
+    {
+      "display": "Sven Botman",
+      "detail": "1,836 minutes",
+      "accept": [
+        "sven botman",
+        "botman"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 31,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Ranks match match data; minutes from StatMuse as supplied."
+  }
+}

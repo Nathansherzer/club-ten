@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-30",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 nationalities whose players have made the most combined Premier League appearances for Everton",
+  "note": "Premier League only · combined player appearances, not number of players · each player's latest declared football nationality (recorded nationality if uncapped) · each player counts for one nationality · ties by more combined club PL goals · As of 5 December 2026 · Sources: historical player and match records, FBref, Transfermarkt, 11v11",
+  "placeholder": "Type a nationality…",
+  "answers": [
+    {
+      "display": "England",
+      "detail": "8,179 appearances",
+      "accept": [
+        "england",
+        "english"
+      ]
+    },
+    {
+      "display": "Scotland",
+      "detail": "1,214 appearances",
+      "accept": [
+        "scotland",
+        "scottish",
+        "scots"
+      ]
+    },
+    {
+      "display": "Republic of Ireland",
+      "detail": "1,021 appearances",
+      "accept": [
+        "republic of ireland",
+        "ireland",
+        "irish",
+        "roi",
+        "eire"
+      ]
+    },
+    {
+      "display": "Wales",
+      "detail": "656 appearances",
+      "accept": [
+        "wales",
+        "welsh"
+      ]
+    },
+    {
+      "display": "France",
+      "detail": "652 appearances",
+      "accept": [
+        "france",
+        "french"
+      ]
+    },
+    {
+      "display": "Nigeria",
+      "detail": "635 appearances",
+      "accept": [
+        "nigeria",
+        "nigerian"
+      ]
+    },
+    {
+      "display": "Belgium",
+      "detail": "515 appearances",
+      "accept": [
+        "belgium",
+        "belgian"
+      ]
+    },
+    {
+      "display": "United States",
+      "detail": "477 appearances",
+      "accept": [
+        "united states",
+        "usa",
+        "us",
+        "america",
+        "american",
+        "united states of america"
+      ]
+    },
+    {
+      "display": "Senegal",
+      "detail": "343 appearances",
+      "accept": [
+        "senegal",
+        "senegalese"
+      ]
+    },
+    {
+      "display": "Brazil",
+      "detail": "292 appearances",
+      "accept": [
+        "brazil",
+        "brazilian"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 34,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Ranks match match data plus 2026/27 changes."
+  },
+  "type": "nationalities"
+}

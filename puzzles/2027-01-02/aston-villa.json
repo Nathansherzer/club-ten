@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-02",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 most recent different players to appear in every Premier League match in a season for Aston Villa",
+  "note": "Completed Premier League seasons only · named in the matchday squad (starting or on the bench) for all 38 matches (42 in the early seasons) · players do not need to play every minute · each player counted once, at their latest qualifying season · ties within a season by more starts, then more minutes · Through the end of 2025/26 · Source: historical Premier League season and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ollie Watkins",
+      "detail": "2024/25",
+      "accept": [
+        "ollie watkins",
+        "oliver watkins",
+        "watkins"
+      ]
+    },
+    {
+      "display": "Moussa Diaby",
+      "detail": "2023/24",
+      "accept": [
+        "moussa diaby",
+        "diaby"
+      ]
+    },
+    {
+      "display": "Ezri Konsa",
+      "detail": "2022/23",
+      "accept": [
+        "ezri konsa",
+        "konsa"
+      ]
+    },
+    {
+      "display": "Emiliano Buendía",
+      "detail": "2022/23",
+      "accept": [
+        "emiliano buendía",
+        "emiliano buendia",
+        "buendia",
+        "buendía",
+        "emi buendia"
+      ]
+    },
+    {
+      "display": "Matty Cash",
+      "detail": "2021/22",
+      "accept": [
+        "matty cash",
+        "cash"
+      ]
+    },
+    {
+      "display": "Emiliano Martínez",
+      "detail": "2020/21",
+      "accept": [
+        "emiliano martínez",
+        "emiliano martinez",
+        "martinez",
+        "martínez",
+        "emi martinez",
+        "dibu"
+      ]
+    },
+    {
+      "display": "Matt Targett",
+      "detail": "2020/21",
+      "accept": [
+        "matt targett",
+        "targett"
+      ]
+    },
+    {
+      "display": "Brad Guzan",
+      "detail": "2013/14",
+      "accept": [
+        "brad guzan",
+        "guzan"
+      ]
+    },
+    {
+      "display": "Brad Friedel",
+      "detail": "2010/11",
+      "accept": [
+        "brad friedel",
+        "friedel"
+      ]
+    },
+    {
+      "display": "Stewart Downing",
+      "detail": "2010/11",
+      "accept": [
+        "stewart downing",
+        "downing"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 39,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Bench appearances count (matchday squad) per Nathan."
+  }
+}

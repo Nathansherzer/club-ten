@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-29",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players with the most combined Premier League goals and assists for Everton",
+  "note": "Premier League only · goals plus officially credited assists · ties by fewer appearances, then fewer minutes · As of 5 December 2026 · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Romelu Lukaku",
+      "detail": "89 goals + assists",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Duncan Ferguson",
+      "detail": "83 goals + assists",
+      "accept": [
+        "duncan ferguson",
+        "ferguson"
+      ]
+    },
+    {
+      "display": "Leighton Baines",
+      "detail": "82 goals + assists",
+      "accept": [
+        "leighton baines",
+        "baines"
+      ]
+    },
+    {
+      "display": "Tim Cahill",
+      "detail": "78 goals + assists",
+      "accept": [
+        "tim cahill",
+        "cahill"
+      ]
+    },
+    {
+      "display": "Dominic Calvert-Lewin",
+      "detail": "72 goals + assists",
+      "accept": [
+        "dominic calvert-lewin",
+        "lewin"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "70 goals + assists",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "Mikel Arteta",
+      "detail": "63 goals + assists",
+      "accept": [
+        "mikel arteta",
+        "arteta"
+      ]
+    },
+    {
+      "display": "Kevin Campbell",
+      "detail": "60 goals + assists",
+      "accept": [
+        "kevin campbell",
+        "campbell"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "55 goals + assists",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
+      "display": "Steven Pienaar",
+      "detail": "51 goals + assists",
+      "accept": [
+        "steven pienaar",
+        "pienaar"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 33,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Source: StatMuse as supplied; minor differences vs match data noted."
+  }
+}

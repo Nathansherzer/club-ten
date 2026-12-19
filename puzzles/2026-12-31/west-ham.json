@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-31",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players who made the most Premier League substitute appearances for West Ham United",
+  "note": "Premier League only · appearances off the bench, not unused substitutes · ties by more total PL appearances for the club · As of 5 December 2026 · Sources: StatBunker, historical match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Carlton Cole",
+      "detail": "86 sub appearances",
+      "accept": [
+        "carlton cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Manuel Lanzini",
+      "detail": "54 sub appearances",
+      "accept": [
+        "manuel lanzini",
+        "lanzini"
+      ]
+    },
+    {
+      "display": "Andriy Yarmolenko",
+      "detail": "49 sub appearances",
+      "accept": [
+        "andriy yarmolenko",
+        "andrii yarmolenko",
+        "yarmolenko"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "48 sub appearances",
+      "accept": [
+        "michail antonio",
+        "michael antonio",
+        "antonio"
+      ]
+    },
+    {
+      "display": "John Moncur",
+      "detail": "44 sub appearances",
+      "accept": [
+        "john moncur",
+        "moncur"
+      ]
+    },
+    {
+      "display": "Pablo Fornals",
+      "detail": "44 sub appearances",
+      "accept": [
+        "pablo fornals",
+        "fornals"
+      ]
+    },
+    {
+      "display": "Saïd Benrahma",
+      "detail": "43 sub appearances",
+      "accept": [
+        "saïd benrahma",
+        "said benrahma",
+        "benrahma"
+      ]
+    },
+    {
+      "display": "Andy Carroll",
+      "detail": "42 sub appearances",
+      "accept": [
+        "andy carroll",
+        "andrew carroll",
+        "carroll"
+      ]
+    },
+    {
+      "display": "Mark Noble",
+      "detail": "41 sub appearances",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    },
+    {
+      "display": "Danny Ings",
+      "detail": "41 sub appearances",
+      "accept": [
+        "danny ings",
+        "ings"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 35,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "StatBunker figures as supplied; third-source check not completed (Transfermarkt throttled); Nathan chose original."
+  }
+}

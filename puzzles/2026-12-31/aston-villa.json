@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-31",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players who made the most Premier League substitute appearances for Aston Villa",
+  "note": "Premier League only · appearances off the bench, not unused substitutes · ties by more total PL appearances for the club · As of 5 December 2026 · Sources: StatBunker, historical match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Darius Vassell",
+      "detail": "55 sub appearances",
+      "accept": [
+        "darius vassell",
+        "vassell"
+      ]
+    },
+    {
+      "display": "Emiliano Buendía",
+      "detail": "54 sub appearances",
+      "accept": [
+        "emiliano buendía",
+        "emiliano buendia",
+        "buendia",
+        "buendía",
+        "emi buendia"
+      ]
+    },
+    {
+      "display": "Julian Joachim",
+      "detail": "51 sub appearances",
+      "accept": [
+        "julian joachim",
+        "joachim"
+      ]
+    },
+    {
+      "display": "Leon Bailey",
+      "detail": "51 sub appearances",
+      "accept": [
+        "leon bailey",
+        "bailey"
+      ]
+    },
+    {
+      "display": "Luke Moore",
+      "detail": "51 sub appearances",
+      "accept": [
+        "luke moore",
+        "moore"
+      ]
+    },
+    {
+      "display": "Lee Hendrie",
+      "detail": "49 sub appearances",
+      "accept": [
+        "lee hendrie",
+        "hendrie"
+      ]
+    },
+    {
+      "display": "Jhon Durán",
+      "detail": "48 sub appearances",
+      "accept": [
+        "jhon durán",
+        "jhon duran",
+        "duran",
+        "durán"
+      ]
+    },
+    {
+      "display": "Ross Barkley",
+      "detail": "46 sub appearances",
+      "accept": [
+        "ross barkley",
+        "barkley"
+      ]
+    },
+    {
+      "display": "Jacob Ramsey",
+      "detail": "43 sub appearances",
+      "accept": [
+        "jacob ramsey",
+        "ramsey"
+      ]
+    },
+    {
+      "display": "Juan Pablo Ángel",
+      "detail": "41 sub appearances",
+      "accept": [
+        "juan pablo ángel",
+        "juan pablo angel",
+        "angel",
+        "ángel",
+        "jp angel"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 35,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "StatBunker figures as supplied; third-source check not completed (Transfermarkt throttled); Nathan chose original."
+  }
+}

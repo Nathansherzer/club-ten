@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-28",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 outfield players with the fewest Premier League goals among those who made at least 100 Premier League appearances for Aston Villa",
+  "note": "Minimum 100 PL appearances for the club · goalkeepers excluded · ranked by fewest goals · ties by more appearances, then more minutes · As of 5 December 2026 · Sources: StatBunker, StatMuse, historical match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Earl Barrett",
+      "detail": "1 goal · 106 apps",
+      "accept": [
+        "earl barrett",
+        "barrett"
+      ]
+    },
+    {
+      "display": "Nigel Reo-Coker",
+      "detail": "1 goal · 102 apps",
+      "accept": [
+        "nigel reo-coker",
+        "coker"
+      ]
+    },
+    {
+      "display": "Jlloyd Samuel",
+      "detail": "2 goals · 169 apps",
+      "accept": [
+        "jlloyd samuel",
+        "samuel"
+      ]
+    },
+    {
+      "display": "Mark Delaney",
+      "detail": "2 goals · 158 apps",
+      "accept": [
+        "mark delaney",
+        "delaney"
+      ]
+    },
+    {
+      "display": "Lucas Digne",
+      "detail": "2 goals · 140 apps",
+      "accept": [
+        "lucas digne",
+        "digne"
+      ]
+    },
+    {
+      "display": "Shaun Teale",
+      "detail": "2 goals · 105 apps",
+      "accept": [
+        "shaun teale",
+        "teale"
+      ]
+    },
+    {
+      "display": "Boubacar Kamara",
+      "detail": "2 goals · 101 apps",
+      "accept": [
+        "boubacar kamara",
+        "kamara"
+      ]
+    },
+    {
+      "display": "Fabian Delph",
+      "detail": "3 goals · 112 apps",
+      "accept": [
+        "fabian delph",
+        "delph"
+      ]
+    },
+    {
+      "display": "Gavin McCann",
+      "detail": "3 goals · 110 apps",
+      "accept": [
+        "gavin mccann",
+        "mccann"
+      ]
+    },
+    {
+      "display": "George Boateng",
+      "detail": "4 goals · 103 apps",
+      "accept": [
+        "george boateng",
+        "boateng"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 32,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Checked against PL match data; 2026/27 changes checked against Wikipedia."
+  }
+}

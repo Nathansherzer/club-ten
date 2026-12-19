@@ -1,0 +1,108 @@
+{
+  "date": "2027-01-03",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 most recent different players to finish a Premier League season as Newcastle United's leading league goalscorer",
+  "note": "Premier League goals only · completed seasons through 2025/26 · joint top scorers included · each player counted once, at their latest qualifying season · ties within a season by more career PL goals for the club, then more career PL appearances · Sources: FBref, Premier League, NUFC.com, Evertonia, Goalometer, Planet Football",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Bruno Guimarães",
+      "detail": "2025/26 · 9 goals",
+      "accept": [
+        "bruno guimarães",
+        "bruno guimaraes",
+        "guimaraes",
+        "guimarães",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Alexander Isak",
+      "detail": "2024/25 · 23 goals",
+      "accept": [
+        "alexander isak",
+        "alex isak",
+        "isak"
+      ]
+    },
+    {
+      "display": "Callum Wilson",
+      "detail": "2022/23 · 18 goals",
+      "accept": [
+        "callum wilson",
+        "wilson"
+      ]
+    },
+    {
+      "display": "Jonjo Shelvey",
+      "detail": "2019/20 · 6 goals",
+      "accept": [
+        "jonjo shelvey",
+        "shelvey"
+      ]
+    },
+    {
+      "display": "Ayoze Pérez",
+      "detail": "2018/19 · 12 goals",
+      "accept": [
+        "ayoze pérez",
+        "ayoze perez",
+        "perez",
+        "pérez"
+      ]
+    },
+    {
+      "display": "Georginio Wijnaldum",
+      "detail": "2015/16 · 11 goals",
+      "accept": [
+        "georginio wijnaldum",
+        "wijnaldum",
+        "gini"
+      ]
+    },
+    {
+      "display": "Papiss Cissé",
+      "detail": "2014/15 · 11 goals",
+      "accept": [
+        "papiss cissé",
+        "papiss cisse",
+        "cisse",
+        "cissé",
+        "papiss demba cisse"
+      ]
+    },
+    {
+      "display": "Loïc Rémy",
+      "detail": "2013/14 · 14 goals",
+      "accept": [
+        "loïc rémy",
+        "loic remy",
+        "remy",
+        "rémy"
+      ]
+    },
+    {
+      "display": "Demba Ba",
+      "detail": "2012/13 · 13 goals",
+      "accept": [
+        "demba ba"
+      ]
+    },
+    {
+      "display": "Kevin Nolan",
+      "detail": "2010/11 · 12 goals",
+      "accept": [
+        "kevin nolan",
+        "nolan"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 40,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Matches PL match data exactly."
+  }
+}

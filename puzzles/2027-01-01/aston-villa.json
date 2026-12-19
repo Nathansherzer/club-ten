@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-01",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 youngest players to make their first Premier League appearance for Aston Villa",
+  "note": "Age at first Premier League appearance for the club · previous appearances for other clubs do not matter · ranked by youngest age in days · ties by most recent debut · As of 5 December 2026 · Sources: 11v11, Premier League, Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Rushian Hepburn-Murphy",
+      "detail": "16y 198d · 14 Mar 2015",
+      "accept": [
+        "rushian hepburn-murphy",
+        "rushian hepburn murphy",
+        "hepburn-murphy",
+        "hepburn murphy"
+      ]
+    },
+    {
+      "display": "Gareth Barry",
+      "detail": "17y 68d · 2 May 1998",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Bradley Burrowes",
+      "detail": "17y 180d · 31 Aug 2025",
+      "accept": [
+        "bradley burrowes",
+        "burrowes"
+      ]
+    },
+    {
+      "display": "Carney Chukwuemeka",
+      "detail": "17y 211d · 19 May 2021",
+      "accept": [
+        "carney chukwuemeka",
+        "chukwuemeka"
+      ]
+    },
+    {
+      "display": "Jon Bewers",
+      "detail": "17y 218d · 15 Apr 2000",
+      "accept": [
+        "jon bewers",
+        "jonathan bewers"
+      ]
+    },
+    {
+      "display": "Andre Green",
+      "detail": "17y 231d · 13 Mar 2016",
+      "accept": [
+        "andre green",
+        "andré green",
+        "green"
+      ]
+    },
+    {
+      "display": "Brian Madjo",
+      "detail": "17y 285d · 24 Oct 2026",
+      "accept": [
+        "brian madjo",
+        "madjo"
+      ]
+    },
+    {
+      "display": "Luke Moore",
+      "detail": "18y 9d · 22 Feb 2004",
+      "accept": [
+        "luke moore",
+        "moore"
+      ]
+    },
+    {
+      "display": "Nathan Delfouneso",
+      "detail": "18y 41d · 15 Mar 2009",
+      "accept": [
+        "nathan delfouneso",
+        "delfouneso"
+      ]
+    },
+    {
+      "display": "Darius Vassell",
+      "detail": "18y 71d · 23 Aug 1998",
+      "accept": [
+        "darius vassell",
+        "vassell"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 38,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Third source (Wikipedia) confirms Armstrong 24 Aug 2024 and Nouble 15 Aug 2009 debuts."
+  }
+}

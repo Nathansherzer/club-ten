@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 youngest players to make their first Premier League appearance for Everton",
+  "note": "Age at first Premier League appearance for the club · previous appearances for other clubs do not matter · ranked by youngest age in days · ties by most recent debut · As of 5 December 2026 · Sources: 11v11, Premier League, Transfermarkt",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Jose Baxter",
+      "detail": "16y 191d · 16 Aug 2008",
+      "accept": [
+        "jose baxter",
+        "josé baxter",
+        "baxter"
+      ]
+    },
+    {
+      "display": "James Vaughan",
+      "detail": "16y 270d · 10 Apr 2005",
+      "accept": [
+        "james vaughan",
+        "vaughan"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "16y 297d · 17 Aug 2002",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Francis Jeffers",
+      "detail": "16y 335d · 26 Dec 1997",
+      "accept": [
+        "francis jeffers",
+        "jeffers"
+      ]
+    },
+    {
+      "display": "Jack Rodwell",
+      "detail": "16y 364d · 9 Mar 2008",
+      "accept": [
+        "jack rodwell",
+        "rodwell"
+      ]
+    },
+    {
+      "display": "Richard Dunne",
+      "detail": "17y 112d · 11 Jan 1997",
+      "accept": [
+        "richard dunne",
+        "dunne"
+      ]
+    },
+    {
+      "display": "Michael Branch",
+      "detail": "17y 126d · 21 Feb 1996",
+      "accept": [
+        "michael branch",
+        "branch"
+      ]
+    },
+    {
+      "display": "Michael Ball",
+      "detail": "17y 192d · 12 Apr 1997",
+      "accept": [
+        "michael ball",
+        "ball"
+      ]
+    },
+    {
+      "display": "Danny Cadamarteri",
+      "detail": "17y 211d · 11 May 1997",
+      "accept": [
+        "danny cadamarteri",
+        "cadamarteri"
+      ]
+    },
+    {
+      "display": "Harrison Armstrong",
+      "detail": "17y 218d · 24 Aug 2024",
+      "accept": [
+        "harrison armstrong",
+        "armstrong"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 38,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Third source (Wikipedia) confirms Armstrong 24 Aug 2024 and Nouble 15 Aug 2009 debuts."
+  }
+}

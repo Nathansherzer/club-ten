@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-03",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 most recent different players to finish a Premier League season as Aston Villa's leading league goalscorer",
+  "note": "Premier League goals only · completed seasons through 2025/26 · joint top scorers included · each player counted once, at their latest qualifying season · ties within a season by more career PL goals for the club, then more career PL appearances · Sources: FBref, Premier League, NUFC.com, Evertonia, Goalometer, Planet Football",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ollie Watkins",
+      "detail": "2025/26 · 16 goals",
+      "accept": [
+        "ollie watkins",
+        "oliver watkins",
+        "watkins"
+      ]
+    },
+    {
+      "display": "Jack Grealish",
+      "detail": "2019/20 · 8 goals",
+      "accept": [
+        "jack grealish",
+        "grealish"
+      ]
+    },
+    {
+      "display": "Jordan Ayew",
+      "detail": "2015/16 · 7 goals",
+      "accept": [
+        "jordan ayew",
+        "ayew"
+      ]
+    },
+    {
+      "display": "Christian Benteke",
+      "detail": "2014/15 · 13 goals",
+      "accept": [
+        "christian benteke",
+        "benteke"
+      ]
+    },
+    {
+      "display": "Darren Bent",
+      "detail": "2011/12 · 9 goals",
+      "accept": [
+        "darren bent",
+        "bent"
+      ]
+    },
+    {
+      "display": "Gabriel Agbonlahor",
+      "detail": "2009/10 · 13 goals",
+      "accept": [
+        "gabriel agbonlahor",
+        "agbonlahor"
+      ]
+    },
+    {
+      "display": "John Carew",
+      "detail": "2007/08 · 13 goals",
+      "accept": [
+        "john carew",
+        "carew"
+      ]
+    },
+    {
+      "display": "Luke Moore",
+      "detail": "2005/06 · 8 goals",
+      "accept": [
+        "luke moore",
+        "moore"
+      ]
+    },
+    {
+      "display": "Milan Baroš",
+      "detail": "2005/06 · 8 goals",
+      "accept": [
+        "milan baroš",
+        "milan baros",
+        "baros",
+        "baroš"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "2004/05 · 8 goals",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 40,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Matches PL match data exactly."
+  }
+}

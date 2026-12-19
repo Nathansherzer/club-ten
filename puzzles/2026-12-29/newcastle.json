@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-29",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players with the most combined Premier League goals and assists for Newcastle United",
+  "note": "Premier League only · goals plus officially credited assists · ties by fewer appearances, then fewer minutes · As of 5 December 2026 · Source: StatMuse",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alan Shearer",
+      "detail": "184 goals + assists",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "91 goals + assists",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Peter Beardsley",
+      "detail": "72 goals + assists",
+      "accept": [
+        "peter beardsley",
+        "beardsley"
+      ]
+    },
+    {
+      "display": "Rob Lee",
+      "detail": "65 goals + assists",
+      "accept": [
+        "rob lee",
+        "robert lee"
+      ]
+    },
+    {
+      "display": "Alexander Isak",
+      "detail": "63 goals + assists",
+      "accept": [
+        "alexander isak",
+        "alex isak",
+        "isak"
+      ]
+    },
+    {
+      "display": "Shola Ameobi",
+      "detail": "63 goals + assists",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    },
+    {
+      "display": "Andy Cole",
+      "detail": "59 goals + assists",
+      "accept": [
+        "andy cole",
+        "andrew cole"
+      ]
+    },
+    {
+      "display": "Callum Wilson",
+      "detail": "58 goals + assists",
+      "accept": [
+        "callum wilson",
+        "wilson"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "55 goals + assists",
+      "accept": [
+        "les ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Bruno Guimarães",
+      "detail": "55 goals + assists",
+      "accept": [
+        "bruno guimarães",
+        "bruno guimaraes",
+        "guimaraes",
+        "guimarães",
+        "bruno"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 33,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Source: StatMuse as supplied; minor differences vs match data noted."
+  }
+}

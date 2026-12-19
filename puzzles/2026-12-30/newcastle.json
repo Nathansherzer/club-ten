@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-30",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 nationalities whose players have made the most combined Premier League appearances for Newcastle United",
+  "note": "Premier League only · combined player appearances, not number of players · each player's latest declared football nationality (recorded nationality if uncapped) · each player counts for one nationality · ties by more combined club PL goals · As of 5 December 2026 · Sources: historical player and match records, FBref, Transfermarkt, 11v11",
+  "placeholder": "Type a nationality…",
+  "answers": [
+    {
+      "display": "England",
+      "detail": "6,554 appearances",
+      "accept": [
+        "england",
+        "english"
+      ]
+    },
+    {
+      "display": "France",
+      "detail": "1,423 appearances",
+      "accept": [
+        "france",
+        "french"
+      ]
+    },
+    {
+      "display": "Republic of Ireland",
+      "detail": "825 appearances",
+      "accept": [
+        "republic of ireland",
+        "ireland",
+        "irish",
+        "roi",
+        "eire"
+      ]
+    },
+    {
+      "display": "Wales",
+      "detail": "549 appearances",
+      "accept": [
+        "wales",
+        "welsh"
+      ]
+    },
+    {
+      "display": "Argentina",
+      "detail": "488 appearances",
+      "accept": [
+        "argentina",
+        "argentinian",
+        "argentinean",
+        "argentine"
+      ]
+    },
+    {
+      "display": "Spain",
+      "detail": "450 appearances",
+      "accept": [
+        "spain",
+        "spanish"
+      ]
+    },
+    {
+      "display": "Netherlands",
+      "detail": "448 appearances",
+      "accept": [
+        "netherlands",
+        "holland",
+        "dutch",
+        "the netherlands"
+      ]
+    },
+    {
+      "display": "Brazil",
+      "detail": "437 appearances",
+      "accept": [
+        "brazil",
+        "brazilian"
+      ]
+    },
+    {
+      "display": "Nigeria",
+      "detail": "429 appearances",
+      "accept": [
+        "nigeria",
+        "nigerian"
+      ]
+    },
+    {
+      "display": "Scotland",
+      "detail": "392 appearances",
+      "accept": [
+        "scotland",
+        "scottish",
+        "scots"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 34,
+    "status": "approved_by_nathan_19_dec_2026",
+    "cutoff": "2026-12-05",
+    "verified": "Ranks match match data plus 2026/27 changes."
+  },
+  "type": "nationalities"
+}
