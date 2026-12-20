@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" role="img" aria-labelledby="t d">
+<title id="t">Four Spurs comeback answers, recorded starts</title><desc id="d">Aston Villa 42%, West Ham 36%, Bournemouth 25%, Luton 13%. Approximate percentage of recorded starts containing correct guess events.</desc>
+<rect width="960" height="380" fill="#0b0c0e"/>
+<text x="38" y="47" font-size="27" font-weight="600" fill="#f7f7f7" font-family="Arial,sans-serif">The Spurs answers people remembered</text>
+<text x="38" y="72" font-size="16" fill="#adb5bf" font-family="Arial,sans-serif">Correct guesses per recorded start on Puzzle #157</text>
+<g font-family="Arial,sans-serif" font-size="20" fill="#f4f4f4">
+<text x="38" y="130">Aston Villa</text><text x="38" y="189">West Ham</text><text x="38" y="248">Bournemouth</text><text x="38" y="307">Luton</text></g>
+<g fill="#23272b"><rect x="214" y="105" width="624" height="25" rx="3"/><rect x="214" y="164" width="624" height="25" rx="3"/><rect x="214" y="223" width="624" height="25" rx="3"/><rect x="214" y="282" width="624" height="25" rx="3"/></g>
+<g fill="#e9ebee"><rect x="214" y="105" width="524" height="25" rx="3"/><rect x="214" y="164" width="449" height="25" rx="3"/><rect x="214" y="223" width="312" height="25" rx="3"/><rect x="214" y="282" width="162" height="25" rx="3"/></g>
+<g fill="#f6f7f8" font-family="Arial,sans-serif" font-size="21" font-weight="700"><text x="757" y="126">42%</text><text x="682" y="185">36%</text><text x="545" y="244">25%</text><text x="395" y="303">13%</text></g>
+<text x="38" y="359" font-size="14" fill="#929ba7" font-family="Arial,sans-serif">Rounded. Starts may include archive replays. Not unique-user percentages.</text>
+</svg>
