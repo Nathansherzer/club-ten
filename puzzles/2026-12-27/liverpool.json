@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-27",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players with the highest single-season FPL points totals for Liverpool from 2016/17 to 2025/26",
+  "note": "Highest single FPL season per player · this club only · 2016/17 to 2025/26 · ties broken by more PL goals that season · incomplete 2026/27 season excluded",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mohamed Salah",
+      "detail": "344 pts (2024/25)",
+      "accept": [
+        "mohamed salah",
+        "mo salah",
+        "salah",
+        "mohammed salah"
+      ]
+    },
+    {
+      "display": "Sadio Mané",
+      "detail": "231 pts (2018/19)",
+      "accept": [
+        "sadio mané",
+        "sadio mane",
+        "mane",
+        "mané"
+      ]
+    },
+    {
+      "display": "Andy Robertson",
+      "detail": "213 pts (2019/20)",
+      "accept": [
+        "andy robertson",
+        "andrew robertson",
+        "robertson"
+      ]
+    },
+    {
+      "display": "Trent Alexander-Arnold",
+      "detail": "210 pts (2019/20)",
+      "accept": [
+        "trent alexander-arnold",
+        "trent alexander arnold",
+        "trent",
+        "taa",
+        "alexander arnold",
+        "alexander-arnold"
+      ]
+    },
+    {
+      "display": "Virgil van Dijk",
+      "detail": "208 pts (2018/19)",
+      "accept": [
+        "virgil van dijk",
+        "van dijk",
+        "vvd"
+      ]
+    },
+    {
+      "display": "Luis Díaz",
+      "detail": "183 pts (2024/25)",
+      "accept": [
+        "luis díaz",
+        "luis diaz",
+        "diaz",
+        "díaz",
+        "lucho"
+      ]
+    },
+    {
+      "display": "Roberto Firmino",
+      "detail": "181 pts (2017/18)",
+      "accept": [
+        "roberto firmino",
+        "firmino",
+        "bobby firmino"
+      ]
+    },
+    {
+      "display": "Alisson",
+      "detail": "176 pts (2021/22)",
+      "accept": [
+        "alisson",
+        "alisson becker"
+      ]
+    },
+    {
+      "display": "Diogo Jota",
+      "detail": "175 pts (2021/22)",
+      "accept": [
+        "diogo jota",
+        "jota"
+      ]
+    },
+    {
+      "display": "Philippe Coutinho",
+      "detail": "171 pts (2016/17)",
+      "accept": [
+        "philippe coutinho",
+        "coutinho"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 28,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

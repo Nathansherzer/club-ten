@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-30",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 non-English players who made the most Premier League appearances for Manchester City",
+  "note": "PL era · excludes English players · includes Scotland, Wales and Northern Ireland · ties broken by more club PL starts · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "David Silva",
+      "detail": "Spain · 309 appearances",
+      "accept": [
+        "david silva"
+      ]
+    },
+    {
+      "display": "Bernardo Silva",
+      "detail": "Portugal · 304 appearances",
+      "accept": [
+        "bernardo silva",
+        "bernardo"
+      ]
+    },
+    {
+      "display": "Kevin De Bruyne",
+      "detail": "Belgium · 285 appearances",
+      "accept": [
+        "kevin de bruyne",
+        "de bruyne",
+        "kdb",
+        "debruyne"
+      ]
+    },
+    {
+      "display": "Ederson",
+      "detail": "Brazil · 276 appearances",
+      "accept": [
+        "ederson"
+      ]
+    },
+    {
+      "display": "Sergio Agüero",
+      "detail": "Argentina · 275 appearances",
+      "accept": [
+        "sergio agüero",
+        "sergio aguero",
+        "aguero",
+        "agüero",
+        "kun aguero",
+        "kun"
+      ]
+    },
+    {
+      "display": "Vincent Kompany",
+      "detail": "Belgium · 265 appearances",
+      "accept": [
+        "vincent kompany",
+        "kompany"
+      ]
+    },
+    {
+      "display": "Fernandinho",
+      "detail": "Brazil · 264 appearances",
+      "accept": [
+        "fernandinho",
+        "fernando"
+      ]
+    },
+    {
+      "display": "Richard Dunne",
+      "detail": "Republic of Ireland · 253 appearances",
+      "accept": [
+        "richard dunne",
+        "dunne"
+      ]
+    },
+    {
+      "display": "Yaya Touré",
+      "detail": "Ivory Coast · 230 appearances",
+      "accept": [
+        "yaya touré",
+        "yaya toure",
+        "yaya",
+        "toure",
+        "touré"
+      ]
+    },
+    {
+      "display": "Pablo Zabaleta",
+      "detail": "Argentina · 229 appearances",
+      "accept": [
+        "pablo zabaleta",
+        "zabaleta"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 33,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

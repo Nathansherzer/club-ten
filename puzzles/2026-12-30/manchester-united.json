@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-30",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 non-English players who made the most Premier League appearances for Manchester United",
+  "note": "PL era · excludes English players · includes Scotland, Wales and Northern Ireland · ties broken by more club PL starts · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ryan Giggs",
+      "detail": "Wales · 632 appearances",
+      "accept": [
+        "ryan giggs",
+        "giggs"
+      ]
+    },
+    {
+      "display": "David de Gea",
+      "detail": "Spain · 415 appearances",
+      "accept": [
+        "david de gea",
+        "de gea",
+        "degea"
+      ]
+    },
+    {
+      "display": "Roy Keane",
+      "detail": "Republic of Ireland · 326 appearances",
+      "accept": [
+        "roy keane",
+        "keane"
+      ]
+    },
+    {
+      "display": "Denis Irwin",
+      "detail": "Republic of Ireland · 296 appearances",
+      "accept": [
+        "denis irwin",
+        "irwin"
+      ]
+    },
+    {
+      "display": "Patrice Evra",
+      "detail": "France · 273 appearances",
+      "accept": [
+        "patrice evra",
+        "evra"
+      ]
+    },
+    {
+      "display": "John O'Shea",
+      "detail": "Republic of Ireland · 256 appearances",
+      "accept": [
+        "john o'shea",
+        "john oshea",
+        "o'shea",
+        "oshea"
+      ]
+    },
+    {
+      "display": "Peter Schmeichel",
+      "detail": "Denmark · 252 appearances",
+      "accept": [
+        "peter schmeichel",
+        "schmeichel"
+      ]
+    },
+    {
+      "display": "Mikaël Silvestre",
+      "detail": "France · 249 appearances",
+      "accept": [
+        "mikaël silvestre",
+        "mikael silvestre",
+        "silvestre"
+      ]
+    },
+    {
+      "display": "Bruno Fernandes",
+      "detail": "Portugal · 244 appearances",
+      "accept": [
+        "bruno fernandes",
+        "fernandes",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Antonio Valencia",
+      "detail": "Ecuador · 241 appearances",
+      "accept": [
+        "antonio valencia",
+        "valencia"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 33,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

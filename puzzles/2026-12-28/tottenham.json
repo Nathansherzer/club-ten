@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-28",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players who scored the most headed Premier League goals for Tottenham Hotspur since 2006/07",
+  "note": "Headed PL goals since 2006/07 · ties broken by fewer club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Harry Kane",
+      "detail": "40 headed goals",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "10 headed goals",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
+      "display": "Peter Crouch",
+      "detail": "9 headed goals",
+      "accept": [
+        "peter crouch",
+        "crouch"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "9 headed goals",
+      "accept": [
+        "dele alli",
+        "deli alli",
+        "alli"
+      ]
+    },
+    {
+      "display": "Cristian Romero",
+      "detail": "7 headed goals",
+      "accept": [
+        "cristian romero",
+        "cuti romero",
+        "romero"
+      ]
+    },
+    {
+      "display": "Emmanuel Adebayor",
+      "detail": "6 headed goals",
+      "accept": [
+        "emmanuel adebayor",
+        "adebayor"
+      ]
+    },
+    {
+      "display": "Gareth Bale",
+      "detail": "6 headed goals",
+      "accept": [
+        "gareth bale",
+        "bale"
+      ]
+    },
+    {
+      "display": "Michael Dawson",
+      "detail": "6 headed goals",
+      "accept": [
+        "michael dawson",
+        "dawson"
+      ]
+    },
+    {
+      "display": "Eric Dier",
+      "detail": "6 headed goals",
+      "accept": [
+        "eric dier",
+        "dier"
+      ]
+    },
+    {
+      "display": "Toby Alderweireld",
+      "detail": "5 headed goals",
+      "accept": [
+        "toby alderweireld",
+        "alderweireld"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 29,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

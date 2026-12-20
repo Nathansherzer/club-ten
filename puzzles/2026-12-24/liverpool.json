@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-24",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players who hit the woodwork most often for Liverpool in the Premier League since 2006/07",
+  "note": "PL only · since 2006/07 · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mohamed Salah",
+      "detail": "27 woodwork hits",
+      "accept": [
+        "mohamed salah",
+        "mo salah",
+        "salah",
+        "mohammed salah"
+      ]
+    },
+    {
+      "display": "Steven Gerrard",
+      "detail": "26 woodwork hits",
+      "accept": [
+        "steven gerrard",
+        "steve gerrard",
+        "gerrard"
+      ]
+    },
+    {
+      "display": "Luis Suárez",
+      "detail": "26 woodwork hits",
+      "accept": [
+        "luis suárez",
+        "luis suarez",
+        "suarez",
+        "suárez"
+      ]
+    },
+    {
+      "display": "Sadio Mané",
+      "detail": "15 woodwork hits",
+      "accept": [
+        "sadio mané",
+        "sadio mane",
+        "mane",
+        "mané"
+      ]
+    },
+    {
+      "display": "Fernando Torres",
+      "detail": "15 woodwork hits",
+      "accept": [
+        "fernando torres",
+        "torres",
+        "el nino"
+      ]
+    },
+    {
+      "display": "Daniel Sturridge",
+      "detail": "14 woodwork hits",
+      "accept": [
+        "daniel sturridge",
+        "sturridge"
+      ]
+    },
+    {
+      "display": "Darwin Núñez",
+      "detail": "14 woodwork hits",
+      "accept": [
+        "darwin núñez",
+        "darwin nunez",
+        "nunez",
+        "núñez"
+      ]
+    },
+    {
+      "display": "Roberto Firmino",
+      "detail": "13 woodwork hits",
+      "accept": [
+        "roberto firmino",
+        "firmino",
+        "bobby firmino"
+      ]
+    },
+    {
+      "display": "Dirk Kuyt",
+      "detail": "13 woodwork hits",
+      "accept": [
+        "dirk kuyt",
+        "dirk kuijt",
+        "kuyt",
+        "kuijt"
+      ]
+    },
+    {
+      "display": "Trent Alexander-Arnold",
+      "detail": "12 woodwork hits",
+      "accept": [
+        "trent alexander-arnold",
+        "trent alexander arnold",
+        "trent",
+        "taa",
+        "alexander arnold",
+        "alexander-arnold"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 23,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

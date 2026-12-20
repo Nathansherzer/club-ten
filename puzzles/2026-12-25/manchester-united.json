@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-25",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Manchester United",
+  "note": "PL only · combined appearances by nationality (player's senior international cap used) · includes substitutes · data through 19 Dec 2026",
+  "placeholder": "Type a nationality…",
+  "answers": [
+    {
+      "display": "England",
+      "detail": "6,420 appearances",
+      "accept": [
+        "england",
+        "english"
+      ]
+    },
+    {
+      "display": "France",
+      "detail": "1,461 appearances",
+      "accept": [
+        "france",
+        "french"
+      ]
+    },
+    {
+      "display": "Republic of Ireland",
+      "detail": "920 appearances",
+      "accept": [
+        "republic of ireland",
+        "ireland",
+        "irish",
+        "roi",
+        "eire",
+        "rep of ireland"
+      ]
+    },
+    {
+      "display": "Netherlands",
+      "detail": "916 appearances",
+      "accept": [
+        "netherlands",
+        "holland",
+        "dutch",
+        "the netherlands"
+      ]
+    },
+    {
+      "display": "Wales",
+      "detail": "819 appearances",
+      "accept": [
+        "wales",
+        "welsh"
+      ]
+    },
+    {
+      "display": "Portugal",
+      "detail": "816 appearances",
+      "accept": [
+        "portugal",
+        "portuguese"
+      ]
+    },
+    {
+      "display": "Spain",
+      "detail": "767 appearances",
+      "accept": [
+        "spain",
+        "spanish"
+      ]
+    },
+    {
+      "display": "Brazil",
+      "detail": "700 appearances",
+      "accept": [
+        "brazil",
+        "brazilian"
+      ]
+    },
+    {
+      "display": "Scotland",
+      "detail": "602 appearances",
+      "accept": [
+        "scotland",
+        "scottish",
+        "scots"
+      ]
+    },
+    {
+      "display": "Denmark",
+      "detail": "462 appearances",
+      "accept": [
+        "denmark",
+        "danish",
+        "danes"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 24,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  },
+  "type": "nationalities"
+}

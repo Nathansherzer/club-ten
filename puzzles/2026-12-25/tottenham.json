@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-25",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Tottenham Hotspur",
+  "note": "PL only · combined appearances by nationality (player's senior international cap used) · includes substitutes · data through 19 Dec 2026",
+  "placeholder": "Type a nationality…",
+  "answers": [
+    {
+      "display": "England",
+      "detail": "7,494 appearances",
+      "accept": [
+        "england",
+        "english"
+      ]
+    },
+    {
+      "display": "France",
+      "detail": "1,209 appearances",
+      "accept": [
+        "france",
+        "french"
+      ]
+    },
+    {
+      "display": "Wales",
+      "detail": "689 appearances",
+      "accept": [
+        "wales",
+        "welsh"
+      ]
+    },
+    {
+      "display": "Belgium",
+      "detail": "677 appearances",
+      "accept": [
+        "belgium",
+        "belgian"
+      ]
+    },
+    {
+      "display": "Republic of Ireland",
+      "detail": "648 appearances",
+      "accept": [
+        "republic of ireland",
+        "ireland",
+        "irish",
+        "roi",
+        "eire",
+        "rep of ireland"
+      ]
+    },
+    {
+      "display": "Brazil",
+      "detail": "580 appearances",
+      "accept": [
+        "brazil",
+        "brazilian"
+      ]
+    },
+    {
+      "display": "Argentina",
+      "detail": "578 appearances",
+      "accept": [
+        "argentina",
+        "argentinian",
+        "argentinean",
+        "argentine"
+      ]
+    },
+    {
+      "display": "Denmark",
+      "detail": "468 appearances",
+      "accept": [
+        "denmark",
+        "danish",
+        "danes"
+      ]
+    },
+    {
+      "display": "South Korea",
+      "detail": "403 appearances",
+      "accept": [
+        "south korea",
+        "korea republic",
+        "korea",
+        "republic of korea",
+        "south korean",
+        "korean",
+        "s korea"
+      ]
+    },
+    {
+      "display": "Netherlands",
+      "detail": "372 appearances",
+      "accept": [
+        "netherlands",
+        "holland",
+        "dutch",
+        "the netherlands"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 24,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  },
+  "type": "nationalities"
+}

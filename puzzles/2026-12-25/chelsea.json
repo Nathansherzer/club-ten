@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-25",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Chelsea",
+  "note": "PL only · combined appearances by nationality (player's senior international cap used) · includes substitutes · data through 19 Dec 2026",
+  "placeholder": "Type a nationality…",
+  "answers": [
+    {
+      "display": "England",
+      "detail": "5,025 appearances",
+      "accept": [
+        "england",
+        "english"
+      ]
+    },
+    {
+      "display": "France",
+      "detail": "1,762 appearances",
+      "accept": [
+        "france",
+        "french"
+      ]
+    },
+    {
+      "display": "Spain",
+      "detail": "1,596 appearances",
+      "accept": [
+        "spain",
+        "spanish"
+      ]
+    },
+    {
+      "display": "Brazil",
+      "detail": "1,097 appearances",
+      "accept": [
+        "brazil",
+        "brazilian"
+      ]
+    },
+    {
+      "display": "Italy",
+      "detail": "870 appearances",
+      "accept": [
+        "italy",
+        "italian"
+      ]
+    },
+    {
+      "display": "Portugal",
+      "detail": "644 appearances",
+      "accept": [
+        "portugal",
+        "portuguese"
+      ]
+    },
+    {
+      "display": "Netherlands",
+      "detail": "631 appearances",
+      "accept": [
+        "netherlands",
+        "holland",
+        "dutch",
+        "the netherlands"
+      ]
+    },
+    {
+      "display": "Belgium",
+      "detail": "507 appearances",
+      "accept": [
+        "belgium",
+        "belgian"
+      ]
+    },
+    {
+      "display": "Scotland",
+      "detail": "485 appearances",
+      "accept": [
+        "scotland",
+        "scottish",
+        "scots"
+      ]
+    },
+    {
+      "display": "Germany",
+      "detail": "477 appearances",
+      "accept": [
+        "germany",
+        "german"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 24,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  },
+  "type": "nationalities"
+}

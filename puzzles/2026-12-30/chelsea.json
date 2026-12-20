@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-30",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 non-English players who made the most Premier League appearances for Chelsea",
+  "note": "PL era · excludes English players · includes Scotland, Wales and Northern Ireland · ties broken by more club PL starts · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "César Azpilicueta",
+      "detail": "Spain · 349 appearances",
+      "accept": [
+        "césar azpilicueta",
+        "cesar azpilicueta",
+        "azpilicueta",
+        "azpi"
+      ]
+    },
+    {
+      "display": "Petr Čech",
+      "detail": "Czech Republic · 333 appearances",
+      "accept": [
+        "petr čech",
+        "petr cech",
+        "cech",
+        "čech"
+      ]
+    },
+    {
+      "display": "Branislav Ivanović",
+      "detail": "Serbia · 261 appearances",
+      "accept": [
+        "branislav ivanović",
+        "branislav ivanovic",
+        "ivanovic",
+        "ivanović",
+        "bane"
+      ]
+    },
+    {
+      "display": "Didier Drogba",
+      "detail": "Ivory Coast · 254 appearances",
+      "accept": [
+        "didier drogba",
+        "drogba"
+      ]
+    },
+    {
+      "display": "John Obi Mikel",
+      "detail": "Nigeria · 249 appearances",
+      "accept": [
+        "john obi mikel",
+        "mikel",
+        "obi mikel",
+        "mikel john obi"
+      ]
+    },
+    {
+      "display": "Eden Hazard",
+      "detail": "Belgium · 245 appearances",
+      "accept": [
+        "eden hazard",
+        "hazard"
+      ]
+    },
+    {
+      "display": "Willian",
+      "detail": "Brazil · 234 appearances",
+      "accept": [
+        "willian"
+      ]
+    },
+    {
+      "display": "Gianfranco Zola",
+      "detail": "Italy · 229 appearances",
+      "accept": [
+        "gianfranco zola",
+        "zola"
+      ]
+    },
+    {
+      "display": "N'Golo Kanté",
+      "detail": "France · 190 appearances",
+      "accept": [
+        "n'golo kanté",
+        "n'golo kante",
+        "ngolo kante",
+        "kante",
+        "kanté"
+      ]
+    },
+    {
+      "display": "Eiður Guðjohnsen",
+      "detail": "Iceland · 186 appearances",
+      "accept": [
+        "eiður guðjohnsen",
+        "eidur gudjohnsen",
+        "gudjohnsen",
+        "guðjohnsen"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 33,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}
