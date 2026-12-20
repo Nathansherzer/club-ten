@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-29",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Liverpool",
+  "note": "PL only · combined appearances by football nationality · includes substitutes · data through 19 Dec 2026",
+  "placeholder": "Type a nationality…",
+  "answers": [
+    {
+      "display": "England",
+      "detail": "6,552 appearances",
+      "accept": [
+        "england",
+        "english"
+      ]
+    },
+    {
+      "display": "Netherlands",
+      "detail": "1,174 appearances",
+      "accept": [
+        "netherlands",
+        "holland",
+        "dutch",
+        "the netherlands"
+      ]
+    },
+    {
+      "display": "Brazil",
+      "detail": "1,168 appearances",
+      "accept": [
+        "brazil",
+        "brazilian"
+      ]
+    },
+    {
+      "display": "Spain",
+      "detail": "1,127 appearances",
+      "accept": [
+        "spain",
+        "spanish"
+      ]
+    },
+    {
+      "display": "Scotland",
+      "detail": "599 appearances",
+      "accept": [
+        "scotland",
+        "scottish",
+        "scots"
+      ]
+    },
+    {
+      "display": "Republic of Ireland",
+      "detail": "519 appearances",
+      "accept": [
+        "republic of ireland",
+        "ireland",
+        "irish",
+        "roi",
+        "eire",
+        "rep of ireland"
+      ]
+    },
+    {
+      "display": "Norway",
+      "detail": "509 appearances",
+      "accept": [
+        "norway",
+        "norwegian"
+      ]
+    },
+    {
+      "display": "Germany",
+      "detail": "502 appearances",
+      "accept": [
+        "germany",
+        "german"
+      ]
+    },
+    {
+      "display": "France",
+      "detail": "485 appearances",
+      "accept": [
+        "france",
+        "french"
+      ]
+    },
+    {
+      "display": "Finland",
+      "detail": "344 appearances",
+      "accept": [
+        "finland",
+        "finnish"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 24,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  },
+  "type": "nationalities"
+}

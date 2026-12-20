@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-29",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Arsenal",
+  "note": "PL only · combined appearances by football nationality · includes substitutes · data through 19 Dec 2026",
+  "placeholder": "Type a nationality…",
+  "answers": [
+    {
+      "display": "England",
+      "detail": "5,528 appearances",
+      "accept": [
+        "england",
+        "english"
+      ]
+    },
+    {
+      "display": "France",
+      "detail": "3,067 appearances",
+      "accept": [
+        "france",
+        "french"
+      ]
+    },
+    {
+      "display": "Spain",
+      "detail": "1,343 appearances",
+      "accept": [
+        "spain",
+        "spanish"
+      ]
+    },
+    {
+      "display": "Brazil",
+      "detail": "1,067 appearances",
+      "accept": [
+        "brazil",
+        "brazilian"
+      ]
+    },
+    {
+      "display": "Germany",
+      "detail": "858 appearances",
+      "accept": [
+        "germany",
+        "german"
+      ]
+    },
+    {
+      "display": "Netherlands",
+      "detail": "761 appearances",
+      "accept": [
+        "netherlands",
+        "holland",
+        "dutch",
+        "the netherlands"
+      ]
+    },
+    {
+      "display": "Ivory Coast",
+      "detail": "483 appearances",
+      "accept": [
+        "ivory coast",
+        "cote d'ivoire",
+        "côte d'ivoire",
+        "cote divoire",
+        "cote d ivoire",
+        "ivorian"
+      ]
+    },
+    {
+      "display": "Switzerland",
+      "detail": "389 appearances",
+      "accept": [
+        "switzerland",
+        "swiss"
+      ]
+    },
+    {
+      "display": "Sweden",
+      "detail": "340 appearances",
+      "accept": [
+        "sweden",
+        "swedish"
+      ]
+    },
+    {
+      "display": "Wales",
+      "detail": "315 appearances",
+      "accept": [
+        "wales",
+        "welsh"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 24,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  },
+  "type": "nationalities"
+}

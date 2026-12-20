@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-31",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players with the highest single-season FPL points totals for Arsenal from 2016/17 to 2025/26",
+  "note": "Highest single FPL season per player · this club only · 2016/17 to 2025/26 · ties broken by more PL goals that season · incomplete 2026/27 season excluded",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alexis Sánchez",
+      "detail": "264 pts (2016/17)",
+      "accept": [
+        "alexis sánchez",
+        "alexis sanchez",
+        "alexis",
+        "sanchez"
+      ]
+    },
+    {
+      "display": "Bukayo Saka",
+      "detail": "226 pts (2023/24)",
+      "accept": [
+        "bukayo saka",
+        "saka"
+      ]
+    },
+    {
+      "display": "Martin Ødegaard",
+      "detail": "212 pts (2022/23)",
+      "accept": [
+        "martin ødegaard",
+        "martin odegaard",
+        "odegaard",
+        "ødegaard"
+      ]
+    },
+    {
+      "display": "Gabriel Magalhães",
+      "detail": "209 pts (2025/26)",
+      "accept": [
+        "gabriel magalhães",
+        "gabriel magalhaes",
+        "magalhaes",
+        "magalhães"
+      ]
+    },
+    {
+      "display": "Pierre-Emerick Aubameyang",
+      "detail": "205 pts (2019/20)",
+      "accept": [
+        "pierre-emerick aubameyang",
+        "pierre emerick aubameyang",
+        "aubameyang",
+        "auba"
+      ]
+    },
+    {
+      "display": "Gabriel Martinelli",
+      "detail": "198 pts (2022/23)",
+      "accept": [
+        "gabriel martinelli",
+        "martinelli",
+        "gabi martinelli"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "184 pts (2025/26)",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "Ben White",
+      "detail": "182 pts (2023/24)",
+      "accept": [
+        "ben white",
+        "white"
+      ]
+    },
+    {
+      "display": "Kai Havertz",
+      "detail": "180 pts (2023/24)",
+      "accept": [
+        "kai havertz",
+        "havertz"
+      ]
+    },
+    {
+      "display": "Mesut Özil",
+      "detail": "167 pts (2016/17)",
+      "accept": [
+        "mesut özil",
+        "mesut ozil",
+        "ozil",
+        "özil"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 28,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

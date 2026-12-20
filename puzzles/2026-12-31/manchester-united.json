@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-31",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 players with the highest single-season FPL points totals for Manchester United from 2016/17 to 2025/26",
+  "note": "Highest single FPL season per player · this club only · 2016/17 to 2025/26 · ties broken by more PL goals that season · incomplete 2026/27 season excluded",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Bruno Fernandes",
+      "detail": "244 pts (2020/21)",
+      "accept": [
+        "bruno fernandes",
+        "fernandes",
+        "bruno"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "205 pts (2022/23)",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "Anthony Martial",
+      "detail": "200 pts (2019/20)",
+      "accept": [
+        "anthony martial",
+        "martial"
+      ]
+    },
+    {
+      "display": "Paul Pogba",
+      "detail": "179 pts (2018/19)",
+      "accept": [
+        "paul pogba",
+        "pogba"
+      ]
+    },
+    {
+      "display": "David de Gea",
+      "detail": "172 pts (2017/18)",
+      "accept": [
+        "david de gea",
+        "de gea",
+        "degea"
+      ]
+    },
+    {
+      "display": "Casemiro",
+      "detail": "165 pts (2025/26)",
+      "accept": [
+        "casemiro"
+      ]
+    },
+    {
+      "display": "Zlatan Ibrahimović",
+      "detail": "163 pts (2016/17)",
+      "accept": [
+        "zlatan ibrahimović",
+        "zlatan ibrahimovic",
+        "ibrahimovic",
+        "ibrahimović",
+        "zlatan"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "162 pts (2017/18)",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "Cristiano Ronaldo",
+      "detail": "159 pts (2021/22)",
+      "accept": [
+        "cristiano ronaldo",
+        "ronaldo",
+        "cr7"
+      ]
+    },
+    {
+      "display": "Bryan Mbeumo",
+      "detail": "148 pts (2025/26)",
+      "accept": [
+        "bryan mbeumo",
+        "mbeumo"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 28,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

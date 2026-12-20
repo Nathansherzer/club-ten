@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-29",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Manchester City",
+  "note": "PL only · combined appearances by football nationality · includes substitutes · data through 19 Dec 2026",
+  "placeholder": "Type a nationality…",
+  "answers": [
+    {
+      "display": "England",
+      "detail": "4,793 appearances",
+      "accept": [
+        "england",
+        "english"
+      ]
+    },
+    {
+      "display": "Spain",
+      "detail": "1,032 appearances",
+      "accept": [
+        "spain",
+        "spanish"
+      ]
+    },
+    {
+      "display": "Brazil",
+      "detail": "1,020 appearances",
+      "accept": [
+        "brazil",
+        "brazilian"
+      ]
+    },
+    {
+      "display": "France",
+      "detail": "944 appearances",
+      "accept": [
+        "france",
+        "french"
+      ]
+    },
+    {
+      "display": "Argentina",
+      "detail": "936 appearances",
+      "accept": [
+        "argentina",
+        "argentinian",
+        "argentinean",
+        "argentine"
+      ]
+    },
+    {
+      "display": "Republic of Ireland",
+      "detail": "801 appearances",
+      "accept": [
+        "republic of ireland",
+        "ireland",
+        "irish",
+        "roi",
+        "eire",
+        "rep of ireland"
+      ]
+    },
+    {
+      "display": "Belgium",
+      "detail": "693 appearances",
+      "accept": [
+        "belgium",
+        "belgian"
+      ]
+    },
+    {
+      "display": "Portugal",
+      "detail": "674 appearances",
+      "accept": [
+        "portugal",
+        "portuguese"
+      ]
+    },
+    {
+      "display": "Germany",
+      "detail": "595 appearances",
+      "accept": [
+        "germany",
+        "german"
+      ]
+    },
+    {
+      "display": "Netherlands",
+      "detail": "465 appearances",
+      "accept": [
+        "netherlands",
+        "holland",
+        "dutch",
+        "the netherlands"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 24,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  },
+  "type": "nationalities"
+}

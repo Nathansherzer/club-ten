@@ -1,0 +1,108 @@
+{
+  "date": "2027-01-02",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players who scored the most Premier League away goals for Manchester City",
+  "note": "PL away goals only · since 1992/93 · ties broken by fewer away PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Sergio Agüero",
+      "detail": "78 away goals",
+      "accept": [
+        "sergio agüero",
+        "sergio aguero",
+        "aguero",
+        "agüero",
+        "kun aguero",
+        "kun"
+      ]
+    },
+    {
+      "display": "Erling Haaland",
+      "detail": "56 away goals",
+      "accept": [
+        "erling haaland",
+        "haaland",
+        "erling"
+      ]
+    },
+    {
+      "display": "Raheem Sterling",
+      "detail": "40 away goals",
+      "accept": [
+        "raheem sterling",
+        "sterling"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "34 away goals",
+      "accept": [
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "Edin Džeko",
+      "detail": "32 away goals",
+      "accept": [
+        "edin džeko",
+        "edin dzeko",
+        "dzeko",
+        "džeko"
+      ]
+    },
+    {
+      "display": "Yaya Touré",
+      "detail": "32 away goals",
+      "accept": [
+        "yaya touré",
+        "yaya toure",
+        "yaya",
+        "toure",
+        "touré"
+      ]
+    },
+    {
+      "display": "Gabriel Jesus",
+      "detail": "26 away goals",
+      "accept": [
+        "gabriel jesus",
+        "jesus"
+      ]
+    },
+    {
+      "display": "Kevin De Bruyne",
+      "detail": "25 away goals",
+      "accept": [
+        "kevin de bruyne",
+        "de bruyne",
+        "kdb",
+        "debruyne"
+      ]
+    },
+    {
+      "display": "David Silva",
+      "detail": "24 away goals",
+      "accept": [
+        "david silva"
+      ]
+    },
+    {
+      "display": "Bernardo Silva",
+      "detail": "23 away goals",
+      "accept": [
+        "bernardo silva",
+        "bernardo"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 32,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

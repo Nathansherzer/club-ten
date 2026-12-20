@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-30",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 English players who scored the most Premier League goals for Chelsea",
+  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Frank Lampard",
+      "detail": "147 goals",
+      "accept": [
+        "frank lampard",
+        "lampard"
+      ]
+    },
+    {
+      "display": "Cole Palmer",
+      "detail": "51 goals",
+      "accept": [
+        "cole palmer",
+        "palmer"
+      ]
+    },
+    {
+      "display": "John Terry",
+      "detail": "41 goals",
+      "accept": [
+        "john terry",
+        "terry"
+      ]
+    },
+    {
+      "display": "Dennis Wise",
+      "detail": "33 goals",
+      "accept": [
+        "dennis wise",
+        "wise"
+      ]
+    },
+    {
+      "display": "Joe Cole",
+      "detail": "27 goals",
+      "accept": [
+        "joe cole"
+      ]
+    },
+    {
+      "display": "Mason Mount",
+      "detail": "27 goals",
+      "accept": [
+        "mason mount",
+        "mount"
+      ]
+    },
+    {
+      "display": "Tammy Abraham",
+      "detail": "21 goals",
+      "accept": [
+        "tammy abraham",
+        "abraham"
+      ]
+    },
+    {
+      "display": "Mark Stein",
+      "detail": "21 goals",
+      "accept": [
+        "mark stein",
+        "stein"
+      ]
+    },
+    {
+      "display": "Gavin Peacock",
+      "detail": "17 goals",
+      "accept": [
+        "gavin peacock",
+        "peacock"
+      ]
+    },
+    {
+      "display": "Raheem Sterling",
+      "detail": "14 goals",
+      "accept": [
+        "raheem sterling",
+        "sterling"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 26,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

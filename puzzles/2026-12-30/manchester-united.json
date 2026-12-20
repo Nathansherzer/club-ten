@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-30",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 English players who scored the most Premier League goals for Manchester United",
+  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Wayne Rooney",
+      "detail": "183 goals",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Paul Scholes",
+      "detail": "107 goals",
+      "accept": [
+        "paul scholes",
+        "scholes"
+      ]
+    },
+    {
+      "display": "Andy Cole",
+      "detail": "93 goals",
+      "accept": [
+        "andy cole",
+        "andrew cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "87 goals",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "David Beckham",
+      "detail": "62 goals",
+      "accept": [
+        "david beckham",
+        "beckham"
+      ]
+    },
+    {
+      "display": "Teddy Sheringham",
+      "detail": "31 goals",
+      "accept": [
+        "teddy sheringham",
+        "sheringham"
+      ]
+    },
+    {
+      "display": "Mason Greenwood",
+      "detail": "22 goals",
+      "accept": [
+        "mason greenwood",
+        "greenwood"
+      ]
+    },
+    {
+      "display": "Nicky Butt",
+      "detail": "21 goals",
+      "accept": [
+        "nicky butt",
+        "butt"
+      ]
+    },
+    {
+      "display": "Jesse Lingard",
+      "detail": "20 goals",
+      "accept": [
+        "jesse lingard",
+        "lingard"
+      ]
+    },
+    {
+      "display": "Danny Welbeck",
+      "detail": "20 goals",
+      "accept": [
+        "danny welbeck",
+        "welbeck"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 26,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

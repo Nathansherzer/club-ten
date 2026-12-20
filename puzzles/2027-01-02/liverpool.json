@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-02",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players who scored the most Premier League away goals for Liverpool",
+  "note": "PL away goals only · since 1992/93 · ties broken by fewer away PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mohamed Salah",
+      "detail": "83 away goals",
+      "accept": [
+        "mohamed salah",
+        "mo salah",
+        "salah",
+        "mohammed salah"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "55 away goals",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Steven Gerrard",
+      "detail": "51 away goals",
+      "accept": [
+        "steven gerrard",
+        "steve gerrard",
+        "gerrard"
+      ]
+    },
+    {
+      "display": "Robbie Fowler",
+      "detail": "43 away goals",
+      "accept": [
+        "robbie fowler",
+        "fowler"
+      ]
+    },
+    {
+      "display": "Roberto Firmino",
+      "detail": "42 away goals",
+      "accept": [
+        "roberto firmino",
+        "firmino",
+        "bobby firmino"
+      ]
+    },
+    {
+      "display": "Luis Suárez",
+      "detail": "34 away goals",
+      "accept": [
+        "luis suárez",
+        "luis suarez",
+        "suarez",
+        "suárez"
+      ]
+    },
+    {
+      "display": "Sadio Mané",
+      "detail": "30 away goals",
+      "accept": [
+        "sadio mané",
+        "sadio mane",
+        "mane",
+        "mané"
+      ]
+    },
+    {
+      "display": "Diogo Jota",
+      "detail": "24 away goals",
+      "accept": [
+        "diogo jota",
+        "jota"
+      ]
+    },
+    {
+      "display": "Steve McManaman",
+      "detail": "23 away goals",
+      "accept": [
+        "steve mcmanaman",
+        "mcmanaman",
+        "macca"
+      ]
+    },
+    {
+      "display": "Daniel Sturridge",
+      "detail": "22 away goals",
+      "accept": [
+        "daniel sturridge",
+        "sturridge"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 32,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

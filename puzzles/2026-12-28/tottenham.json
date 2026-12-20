@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-28",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players who hit the woodwork most often for Tottenham Hotspur in the Premier League since 2006/07",
+  "note": "PL only · since 2006/07 · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Harry Kane",
+      "detail": "36 woodwork hits",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Son Heung-min",
+      "detail": "31 woodwork hits",
+      "accept": [
+        "son heung-min",
+        "son heung min",
+        "son heungmin",
+        "heung-min son",
+        "heung min son",
+        "son",
+        "sonny"
+      ]
+    },
+    {
+      "display": "Christian Eriksen",
+      "detail": "18 woodwork hits",
+      "accept": [
+        "christian eriksen",
+        "eriksen"
+      ]
+    },
+    {
+      "display": "Gareth Bale",
+      "detail": "18 woodwork hits",
+      "accept": [
+        "gareth bale",
+        "bale"
+      ]
+    },
+    {
+      "display": "Jermain Defoe",
+      "detail": "15 woodwork hits",
+      "accept": [
+        "jermain defoe",
+        "defoe"
+      ]
+    },
+    {
+      "display": "Erik Lamela",
+      "detail": "10 woodwork hits",
+      "accept": [
+        "erik lamela",
+        "érik lamela",
+        "lamela"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "8 woodwork hits",
+      "accept": [
+        "dele alli",
+        "deli alli",
+        "alli"
+      ]
+    },
+    {
+      "display": "Pedro Porro",
+      "detail": "8 woodwork hits",
+      "accept": [
+        "pedro porro",
+        "porro"
+      ]
+    },
+    {
+      "display": "Aaron Lennon",
+      "detail": "6 woodwork hits",
+      "accept": [
+        "aaron lennon",
+        "lennon"
+      ]
+    },
+    {
+      "display": "Brennan Johnson",
+      "detail": "6 woodwork hits",
+      "accept": [
+        "brennan johnson",
+        "johnson"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 23,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

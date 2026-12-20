@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-30",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 English players who scored the most Premier League goals for Arsenal",
+  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ian Wright",
+      "detail": "104 goals",
+      "accept": [
+        "ian wright",
+        "wright"
+      ]
+    },
+    {
+      "display": "Theo Walcott",
+      "detail": "65 goals",
+      "accept": [
+        "theo walcott",
+        "walcott"
+      ]
+    },
+    {
+      "display": "Bukayo Saka",
+      "detail": "63 goals",
+      "accept": [
+        "bukayo saka",
+        "saka"
+      ]
+    },
+    {
+      "display": "Paul Merson",
+      "detail": "28 goals",
+      "accept": [
+        "paul merson",
+        "merson"
+      ]
+    },
+    {
+      "display": "Kevin Campbell",
+      "detail": "23 goals",
+      "accept": [
+        "kevin campbell",
+        "campbell"
+      ]
+    },
+    {
+      "display": "Ray Parlour",
+      "detail": "20 goals",
+      "accept": [
+        "ray parlour",
+        "parlour"
+      ]
+    },
+    {
+      "display": "Eddie Nketiah",
+      "detail": "19 goals",
+      "accept": [
+        "eddie nketiah",
+        "nketiah"
+      ]
+    },
+    {
+      "display": "Danny Welbeck",
+      "detail": "16 goals",
+      "accept": [
+        "danny welbeck",
+        "welbeck"
+      ]
+    },
+    {
+      "display": "Declan Rice",
+      "detail": "15 goals",
+      "accept": [
+        "declan rice",
+        "rice"
+      ]
+    },
+    {
+      "display": "David Platt",
+      "detail": "13 goals",
+      "accept": [
+        "david platt",
+        "platt"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 26,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

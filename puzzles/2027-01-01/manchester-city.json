@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-01",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players who scored the most headed Premier League goals for Manchester City since 2006/07",
+  "note": "Headed PL goals since 2006/07 · ties broken by fewer club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Erling Haaland",
+      "detail": "23 headed goals",
+      "accept": [
+        "erling haaland",
+        "haaland",
+        "erling"
+      ]
+    },
+    {
+      "display": "Sergio Agüero",
+      "detail": "19 headed goals",
+      "accept": [
+        "sergio agüero",
+        "sergio aguero",
+        "aguero",
+        "agüero",
+        "kun aguero",
+        "kun"
+      ]
+    },
+    {
+      "display": "Raheem Sterling",
+      "detail": "11 headed goals",
+      "accept": [
+        "raheem sterling",
+        "sterling"
+      ]
+    },
+    {
+      "display": "Edin Džeko",
+      "detail": "10 headed goals",
+      "accept": [
+        "edin džeko",
+        "edin dzeko",
+        "dzeko",
+        "džeko"
+      ]
+    },
+    {
+      "display": "Gabriel Jesus",
+      "detail": "10 headed goals",
+      "accept": [
+        "gabriel jesus",
+        "jesus"
+      ]
+    },
+    {
+      "display": "Vincent Kompany",
+      "detail": "10 headed goals",
+      "accept": [
+        "vincent kompany",
+        "kompany"
+      ]
+    },
+    {
+      "display": "Aymeric Laporte",
+      "detail": "6 headed goals",
+      "accept": [
+        "aymeric laporte",
+        "laporte"
+      ]
+    },
+    {
+      "display": "Rodri",
+      "detail": "6 headed goals",
+      "accept": [
+        "rodri"
+      ]
+    },
+    {
+      "display": "Nathan Aké",
+      "detail": "5 headed goals",
+      "accept": [
+        "nathan aké",
+        "nathan ake",
+        "ake",
+        "aké"
+      ]
+    },
+    {
+      "display": "Nicolás Otamendi",
+      "detail": "5 headed goals",
+      "accept": [
+        "nicolás otamendi",
+        "nicolas otamendi",
+        "otamendi"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 29,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}
