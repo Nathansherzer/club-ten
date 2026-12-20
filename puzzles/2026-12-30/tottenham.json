@@ -3,95 +3,103 @@
   "club": "tottenham",
   "clubLabel": "Spurs:",
   "clubShort": "Spurs",
-  "question": "name the 10 English players who scored the most Premier League goals for Tottenham Hotspur",
-  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "question": "name the 10 non-English players who made the most Premier League appearances for Tottenham Hotspur",
+  "note": "PL era · excludes English players · includes Scotland, Wales and Northern Ireland · ties broken by more club PL starts · data through 19 Dec 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Harry Kane",
-      "detail": "213 goals",
+      "display": "Hugo Lloris",
+      "detail": "France · 361 appearances",
       "accept": [
-        "harry kane",
-        "kane"
+        "hugo lloris",
+        "lloris"
       ]
     },
     {
-      "display": "Teddy Sheringham",
-      "detail": "97 goals",
+      "display": "Son Heung-min",
+      "detail": "South Korea · 333 appearances",
       "accept": [
-        "teddy sheringham",
-        "sheringham"
+        "son heung-min",
+        "son heung min",
+        "son heungmin",
+        "heung-min son",
+        "heung min son",
+        "son",
+        "sonny"
       ]
     },
     {
-      "display": "Jermain Defoe",
-      "detail": "91 goals",
+      "display": "Ben Davies",
+      "detail": "Wales · 247 appearances",
       "accept": [
-        "jermain defoe",
-        "defoe"
+        "ben davies",
+        "davies"
       ]
     },
     {
-      "display": "Dele Alli",
-      "detail": "51 goals",
+      "display": "Robbie Keane",
+      "detail": "Republic of Ireland · 238 appearances",
       "accept": [
-        "dele alli",
-        "deli alli",
-        "alli"
+        "robbie keane",
+        "robert keane",
+        "keane"
       ]
     },
     {
-      "display": "Chris Armstrong",
-      "detail": "48 goals",
+      "display": "Jan Vertonghen",
+      "detail": "Belgium · 232 appearances",
       "accept": [
-        "chris armstrong",
-        "armstrong"
+        "jan vertonghen",
+        "vertonghen"
       ]
     },
     {
-      "display": "Darren Anderton",
-      "detail": "34 goals",
+      "display": "Stephen Carr",
+      "detail": "Republic of Ireland · 226 appearances",
       "accept": [
-        "darren anderton",
-        "anderton"
+        "stephen carr",
+        "carr"
       ]
     },
     {
-      "display": "Les Ferdinand",
-      "detail": "33 goals",
+      "display": "Christian Eriksen",
+      "detail": "Denmark · 226 appearances",
       "accept": [
-        "les ferdinand",
-        "ferdinand"
+        "christian eriksen",
+        "eriksen"
       ]
     },
     {
-      "display": "Aaron Lennon",
-      "detail": "26 goals",
+      "display": "Mousa Dembélé",
+      "detail": "Belgium · 181 appearances",
       "accept": [
-        "aaron lennon",
-        "lennon"
+        "mousa dembélé",
+        "mousa dembele",
+        "dembele",
+        "dembélé"
       ]
     },
     {
-      "display": "Jermaine Jenas",
-      "detail": "21 goals",
+      "display": "Erik Lamela",
+      "detail": "Argentina · 177 appearances",
       "accept": [
-        "jermaine jenas",
-        "jenas"
+        "erik lamela",
+        "érik lamela",
+        "lamela"
       ]
     },
     {
-      "display": "Nick Barmby",
-      "detail": "20 goals",
+      "display": "Toby Alderweireld",
+      "detail": "Belgium · 174 appearances",
       "accept": [
-        "nick barmby",
-        "barmby"
+        "toby alderweireld",
+        "alderweireld"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 26,
+    "updatedFromAugust": 33,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
   }

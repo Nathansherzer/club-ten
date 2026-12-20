@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-24",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players who hit the woodwork most often for Manchester City in the Premier League since 2006/07",
+  "note": "PL only · since 2006/07 · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Sergio Agüero",
+      "detail": "34 woodwork hits",
+      "accept": [
+        "sergio agüero",
+        "sergio aguero",
+        "aguero",
+        "agüero",
+        "kun aguero",
+        "kun"
+      ]
+    },
+    {
+      "display": "Kevin De Bruyne",
+      "detail": "33 woodwork hits",
+      "accept": [
+        "kevin de bruyne",
+        "de bruyne",
+        "kdb",
+        "debruyne"
+      ]
+    },
+    {
+      "display": "Raheem Sterling",
+      "detail": "17 woodwork hits",
+      "accept": [
+        "raheem sterling",
+        "sterling"
+      ]
+    },
+    {
+      "display": "Erling Haaland",
+      "detail": "17 woodwork hits",
+      "accept": [
+        "erling haaland",
+        "haaland",
+        "erling"
+      ]
+    },
+    {
+      "display": "David Silva",
+      "detail": "16 woodwork hits",
+      "accept": [
+        "david silva"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "11 woodwork hits",
+      "accept": [
+        "phil foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "İlkay Gündoğan",
+      "detail": "11 woodwork hits",
+      "accept": [
+        "i̇lkay gündoğan",
+        "ilkay gundogan",
+        "ilkay gündoğan",
+        "ilkay",
+        "gundogan",
+        "gündoğan"
+      ]
+    },
+    {
+      "display": "Gabriel Jesus",
+      "detail": "10 woodwork hits",
+      "accept": [
+        "gabriel jesus",
+        "jesus"
+      ]
+    },
+    {
+      "display": "Riyad Mahrez",
+      "detail": "10 woodwork hits",
+      "accept": [
+        "riyad mahrez",
+        "mahrez"
+      ]
+    },
+    {
+      "display": "Bernardo Silva",
+      "detail": "8 woodwork hits",
+      "accept": [
+        "bernardo silva",
+        "bernardo"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 23,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

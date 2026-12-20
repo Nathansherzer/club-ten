@@ -3,103 +3,104 @@
   "club": "liverpool",
   "clubLabel": "Liverpool:",
   "clubShort": "Liverpool",
-  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Liverpool",
-  "note": "PL only · combined appearances by football nationality · includes substitutes · data through 19 Dec 2026",
-  "placeholder": "Type a nationality…",
+  "question": "name the 10 players who scored the most Premier League away goals for Liverpool",
+  "note": "PL away goals only · since 1992/93 · ties broken by fewer away PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "England",
-      "detail": "6,552 appearances",
+      "display": "Mohamed Salah",
+      "detail": "83 away goals",
       "accept": [
-        "england",
-        "english"
+        "mohamed salah",
+        "mo salah",
+        "salah",
+        "mohammed salah"
       ]
     },
     {
-      "display": "Netherlands",
-      "detail": "1,174 appearances",
+      "display": "Michael Owen",
+      "detail": "55 away goals",
       "accept": [
-        "netherlands",
-        "holland",
-        "dutch",
-        "the netherlands"
+        "michael owen",
+        "owen"
       ]
     },
     {
-      "display": "Brazil",
-      "detail": "1,168 appearances",
+      "display": "Steven Gerrard",
+      "detail": "51 away goals",
       "accept": [
-        "brazil",
-        "brazilian"
+        "steven gerrard",
+        "steve gerrard",
+        "gerrard"
       ]
     },
     {
-      "display": "Spain",
-      "detail": "1,127 appearances",
+      "display": "Robbie Fowler",
+      "detail": "43 away goals",
       "accept": [
-        "spain",
-        "spanish"
+        "robbie fowler",
+        "fowler"
       ]
     },
     {
-      "display": "Scotland",
-      "detail": "599 appearances",
+      "display": "Roberto Firmino",
+      "detail": "42 away goals",
       "accept": [
-        "scotland",
-        "scottish",
-        "scots"
+        "roberto firmino",
+        "firmino",
+        "bobby firmino"
       ]
     },
     {
-      "display": "Republic of Ireland",
-      "detail": "519 appearances",
+      "display": "Luis Suárez",
+      "detail": "34 away goals",
       "accept": [
-        "republic of ireland",
-        "ireland",
-        "irish",
-        "roi",
-        "eire",
-        "rep of ireland"
+        "luis suárez",
+        "luis suarez",
+        "suarez",
+        "suárez"
       ]
     },
     {
-      "display": "Norway",
-      "detail": "509 appearances",
+      "display": "Sadio Mané",
+      "detail": "30 away goals",
       "accept": [
-        "norway",
-        "norwegian"
+        "sadio mané",
+        "sadio mane",
+        "mane",
+        "mané"
       ]
     },
     {
-      "display": "Germany",
-      "detail": "502 appearances",
+      "display": "Diogo Jota",
+      "detail": "24 away goals",
       "accept": [
-        "germany",
-        "german"
+        "diogo jota",
+        "jota"
       ]
     },
     {
-      "display": "France",
-      "detail": "485 appearances",
+      "display": "Steve McManaman",
+      "detail": "23 away goals",
       "accept": [
-        "france",
-        "french"
+        "steve mcmanaman",
+        "mcmanaman",
+        "macca"
       ]
     },
     {
-      "display": "Finland",
-      "detail": "344 appearances",
+      "display": "Daniel Sturridge",
+      "detail": "22 away goals",
       "accept": [
-        "finland",
-        "finnish"
+        "daniel sturridge",
+        "sturridge"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 24,
+    "updatedFromAugust": 32,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
-  },
-  "type": "nationalities"
+  }
 }

@@ -3,42 +3,31 @@
   "club": "liverpool",
   "clubLabel": "Liverpool:",
   "clubShort": "Liverpool",
-  "question": "name the 10 players who hit the woodwork most often for Liverpool in the Premier League since 2006/07",
-  "note": "PL only · since 2006/07 · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "question": "name the 10 players who scored the most headed Premier League goals for Liverpool since 2006/07",
+  "note": "Headed PL goals since 2006/07 · ties broken by fewer club PL appearances · data through 19 Dec 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Mohamed Salah",
-      "detail": "27 woodwork hits",
+      "display": "Virgil van Dijk",
+      "detail": "22 headed goals",
       "accept": [
-        "mohamed salah",
-        "mo salah",
-        "salah",
-        "mohammed salah"
+        "virgil van dijk",
+        "van dijk",
+        "vvd"
       ]
     },
     {
-      "display": "Steven Gerrard",
-      "detail": "26 woodwork hits",
+      "display": "Roberto Firmino",
+      "detail": "18 headed goals",
       "accept": [
-        "steven gerrard",
-        "steve gerrard",
-        "gerrard"
-      ]
-    },
-    {
-      "display": "Luis Suárez",
-      "detail": "26 woodwork hits",
-      "accept": [
-        "luis suárez",
-        "luis suarez",
-        "suarez",
-        "suárez"
+        "roberto firmino",
+        "firmino",
+        "bobby firmino"
       ]
     },
     {
       "display": "Sadio Mané",
-      "detail": "15 woodwork hits",
+      "detail": "14 headed goals",
       "accept": [
         "sadio mané",
         "sadio mane",
@@ -48,7 +37,7 @@
     },
     {
       "display": "Fernando Torres",
-      "detail": "15 woodwork hits",
+      "detail": "12 headed goals",
       "accept": [
         "fernando torres",
         "torres",
@@ -57,57 +46,62 @@
     },
     {
       "display": "Daniel Sturridge",
-      "detail": "14 woodwork hits",
+      "detail": "10 headed goals",
       "accept": [
         "daniel sturridge",
         "sturridge"
       ]
     },
     {
-      "display": "Darwin Núñez",
-      "detail": "14 woodwork hits",
+      "display": "Diogo Jota",
+      "detail": "10 headed goals",
       "accept": [
-        "darwin núñez",
-        "darwin nunez",
-        "nunez",
-        "núñez"
+        "diogo jota",
+        "jota"
       ]
     },
     {
-      "display": "Roberto Firmino",
-      "detail": "13 woodwork hits",
+      "display": "Luis Suárez",
+      "detail": "9 headed goals",
       "accept": [
-        "roberto firmino",
-        "firmino",
-        "bobby firmino"
+        "luis suárez",
+        "luis suarez",
+        "suarez",
+        "suárez"
       ]
     },
     {
-      "display": "Dirk Kuyt",
-      "detail": "13 woodwork hits",
+      "display": "Martin Škrtel",
+      "detail": "9 headed goals",
       "accept": [
-        "dirk kuyt",
-        "dirk kuijt",
-        "kuyt",
-        "kuijt"
+        "martin škrtel",
+        "martin skrtel",
+        "skrtel",
+        "škrtel"
       ]
     },
     {
-      "display": "Trent Alexander-Arnold",
-      "detail": "12 woodwork hits",
+      "display": "Mohamed Salah",
+      "detail": "9 headed goals",
       "accept": [
-        "trent alexander-arnold",
-        "trent alexander arnold",
-        "trent",
-        "taa",
-        "alexander arnold",
-        "alexander-arnold"
+        "mohamed salah",
+        "mo salah",
+        "salah",
+        "mohammed salah"
+      ]
+    },
+    {
+      "display": "Divock Origi",
+      "detail": "7 headed goals",
+      "accept": [
+        "divock origi",
+        "origi"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 23,
+    "updatedFromAugust": 29,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
   }

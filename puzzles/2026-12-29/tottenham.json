@@ -3,110 +3,102 @@
   "club": "tottenham",
   "clubLabel": "Spurs:",
   "clubShort": "Spurs",
-  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Tottenham Hotspur",
-  "note": "PL only · combined appearances by football nationality · includes substitutes · data through 19 Dec 2026",
-  "placeholder": "Type a nationality…",
+  "question": "name the 10 players who scored the most Premier League away goals for Tottenham Hotspur",
+  "note": "PL away goals only · since 1992/93 · ties broken by fewer away PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "England",
-      "detail": "7,494 appearances",
+      "display": "Harry Kane",
+      "detail": "112 away goals",
       "accept": [
-        "england",
-        "english"
+        "harry kane",
+        "kane"
       ]
     },
     {
-      "display": "France",
-      "detail": "1,209 appearances",
+      "display": "Son Heung-min",
+      "detail": "54 away goals",
       "accept": [
-        "france",
-        "french"
+        "son heung-min",
+        "son heung min",
+        "son heungmin",
+        "heung-min son",
+        "heung min son",
+        "son",
+        "sonny"
       ]
     },
     {
-      "display": "Wales",
-      "detail": "689 appearances",
+      "display": "Teddy Sheringham",
+      "detail": "49 away goals",
       "accept": [
-        "wales",
-        "welsh"
+        "teddy sheringham",
+        "sheringham"
       ]
     },
     {
-      "display": "Belgium",
-      "detail": "677 appearances",
+      "display": "Robbie Keane",
+      "detail": "36 away goals",
       "accept": [
-        "belgium",
-        "belgian"
+        "robbie keane",
+        "robert keane",
+        "keane"
       ]
     },
     {
-      "display": "Republic of Ireland",
-      "detail": "648 appearances",
+      "display": "Jermain Defoe",
+      "detail": "31 away goals",
       "accept": [
-        "republic of ireland",
-        "ireland",
-        "irish",
-        "roi",
-        "eire",
-        "rep of ireland"
+        "jermain defoe",
+        "defoe"
       ]
     },
     {
-      "display": "Brazil",
-      "detail": "580 appearances",
+      "display": "Dele Alli",
+      "detail": "30 away goals",
       "accept": [
-        "brazil",
-        "brazilian"
+        "dele alli",
+        "deli alli",
+        "alli"
       ]
     },
     {
-      "display": "Argentina",
-      "detail": "578 appearances",
+      "display": "Gareth Bale",
+      "detail": "24 away goals",
       "accept": [
-        "argentina",
-        "argentinian",
-        "argentinean",
-        "argentine"
+        "gareth bale",
+        "bale"
       ]
     },
     {
-      "display": "Denmark",
-      "detail": "468 appearances",
+      "display": "Christian Eriksen",
+      "detail": "24 away goals",
       "accept": [
-        "denmark",
-        "danish",
-        "danes"
+        "christian eriksen",
+        "eriksen"
       ]
     },
     {
-      "display": "South Korea",
-      "detail": "403 appearances",
+      "display": "Chris Armstrong",
+      "detail": "21 away goals",
       "accept": [
-        "south korea",
-        "korea republic",
-        "korea",
-        "republic of korea",
-        "south korean",
-        "korean",
-        "s korea"
+        "chris armstrong",
+        "armstrong"
       ]
     },
     {
-      "display": "Netherlands",
-      "detail": "372 appearances",
+      "display": "Emmanuel Adebayor",
+      "detail": "18 away goals",
       "accept": [
-        "netherlands",
-        "holland",
-        "dutch",
-        "the netherlands"
+        "emmanuel adebayor",
+        "adebayor"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 24,
+    "updatedFromAugust": 32,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
-  },
-  "type": "nationalities"
+  }
 }

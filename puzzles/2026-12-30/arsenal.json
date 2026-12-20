@@ -3,94 +3,100 @@
   "club": "arsenal",
   "clubLabel": "Arsenal:",
   "clubShort": "Arsenal",
-  "question": "name the 10 English players who scored the most Premier League goals for Arsenal",
-  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "question": "name the 10 non-English players who made the most Premier League appearances for Arsenal",
+  "note": "PL era · excludes English players · includes Scotland, Wales and Northern Ireland · ties broken by more club PL starts · data through 19 Dec 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Ian Wright",
-      "detail": "104 goals",
+      "display": "Dennis Bergkamp",
+      "detail": "Netherlands · 315 appearances",
       "accept": [
-        "ian wright",
-        "wright"
+        "dennis bergkamp",
+        "bergkamp"
       ]
     },
     {
-      "display": "Theo Walcott",
-      "detail": "65 goals",
+      "display": "Patrick Vieira",
+      "detail": "France · 279 appearances",
       "accept": [
-        "theo walcott",
-        "walcott"
+        "patrick vieira",
+        "vieira"
       ]
     },
     {
-      "display": "Bukayo Saka",
-      "detail": "63 goals",
+      "display": "Aaron Ramsey",
+      "detail": "Wales · 262 appearances",
       "accept": [
-        "bukayo saka",
-        "saka"
+        "aaron ramsey",
+        "ramsey"
       ]
     },
     {
-      "display": "Paul Merson",
-      "detail": "28 goals",
+      "display": "Thierry Henry",
+      "detail": "France · 258 appearances",
       "accept": [
-        "paul merson",
-        "merson"
+        "thierry henry",
+        "henry"
       ]
     },
     {
-      "display": "Kevin Campbell",
-      "detail": "23 goals",
+      "display": "Laurent Koscielny",
+      "detail": "France · 255 appearances",
       "accept": [
-        "kevin campbell",
-        "campbell"
+        "laurent koscielny",
+        "koscielny"
       ]
     },
     {
-      "display": "Ray Parlour",
-      "detail": "20 goals",
+      "display": "Granit Xhaka",
+      "detail": "Switzerland · 225 appearances",
       "accept": [
-        "ray parlour",
-        "parlour"
+        "granit xhaka",
+        "xhaka"
       ]
     },
     {
-      "display": "Eddie Nketiah",
-      "detail": "19 goals",
+      "display": "Kolo Touré",
+      "detail": "Ivory Coast · 225 appearances",
       "accept": [
-        "eddie nketiah",
-        "nketiah"
+        "kolo touré",
+        "kolo toure",
+        "kolo",
+        "toure",
+        "touré"
       ]
     },
     {
-      "display": "Danny Welbeck",
-      "detail": "16 goals",
+      "display": "Freddie Ljungberg",
+      "detail": "Sweden · 216 appearances",
       "accept": [
-        "danny welbeck",
-        "welbeck"
+        "freddie ljungberg",
+        "fredrik ljungberg",
+        "ljungberg"
       ]
     },
     {
-      "display": "Declan Rice",
-      "detail": "15 goals",
+      "display": "Bacary Sagna",
+      "detail": "France · 213 appearances",
       "accept": [
-        "declan rice",
-        "rice"
+        "bacary sagna",
+        "sagna"
       ]
     },
     {
-      "display": "David Platt",
-      "detail": "13 goals",
+      "display": "Cesc Fàbregas",
+      "detail": "Spain · 212 appearances",
       "accept": [
-        "david platt",
-        "platt"
+        "cesc fàbregas",
+        "cesc fabregas",
+        "cesc",
+        "fabregas"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 26,
+    "updatedFromAugust": 33,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
   }

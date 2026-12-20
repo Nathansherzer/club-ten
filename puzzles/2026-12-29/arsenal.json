@@ -3,102 +3,101 @@
   "club": "arsenal",
   "clubLabel": "Arsenal:",
   "clubShort": "Arsenal",
-  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Arsenal",
-  "note": "PL only · combined appearances by football nationality · includes substitutes · data through 19 Dec 2026",
-  "placeholder": "Type a nationality…",
+  "question": "name the 10 players who scored the most Premier League away goals for Arsenal",
+  "note": "PL away goals only · since 1992/93 · ties broken by fewer away PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "England",
-      "detail": "5,528 appearances",
+      "display": "Thierry Henry",
+      "detail": "55 away goals",
       "accept": [
-        "england",
-        "english"
+        "thierry henry",
+        "henry"
       ]
     },
     {
-      "display": "France",
-      "detail": "3,067 appearances",
+      "display": "Ian Wright",
+      "detail": "47 away goals",
       "accept": [
-        "france",
-        "french"
+        "ian wright",
+        "wright"
       ]
     },
     {
-      "display": "Spain",
-      "detail": "1,343 appearances",
+      "display": "Robin van Persie",
+      "detail": "45 away goals",
       "accept": [
-        "spain",
-        "spanish"
+        "robin van persie",
+        "rvp",
+        "van persie",
+        "persie"
       ]
     },
     {
-      "display": "Brazil",
-      "detail": "1,067 appearances",
+      "display": "Dennis Bergkamp",
+      "detail": "41 away goals",
       "accept": [
-        "brazil",
-        "brazilian"
+        "dennis bergkamp",
+        "bergkamp"
       ]
     },
     {
-      "display": "Germany",
-      "detail": "858 appearances",
+      "display": "Alexis Sánchez",
+      "detail": "33 away goals",
       "accept": [
-        "germany",
-        "german"
+        "alexis sánchez",
+        "alexis sanchez",
+        "alexis",
+        "sanchez"
       ]
     },
     {
-      "display": "Netherlands",
-      "detail": "761 appearances",
+      "display": "Olivier Giroud",
+      "detail": "33 away goals",
       "accept": [
-        "netherlands",
-        "holland",
-        "dutch",
-        "the netherlands"
+        "olivier giroud",
+        "giroud"
       ]
     },
     {
-      "display": "Ivory Coast",
-      "detail": "483 appearances",
+      "display": "Bukayo Saka",
+      "detail": "28 away goals",
       "accept": [
-        "ivory coast",
-        "cote d'ivoire",
-        "côte d'ivoire",
-        "cote divoire",
-        "cote d ivoire",
-        "ivorian"
+        "bukayo saka",
+        "saka"
       ]
     },
     {
-      "display": "Switzerland",
-      "detail": "389 appearances",
+      "display": "Theo Walcott",
+      "detail": "28 away goals",
       "accept": [
-        "switzerland",
-        "swiss"
+        "theo walcott",
+        "walcott"
       ]
     },
     {
-      "display": "Sweden",
-      "detail": "340 appearances",
+      "display": "Emmanuel Adebayor",
+      "detail": "25 away goals",
       "accept": [
-        "sweden",
-        "swedish"
+        "emmanuel adebayor",
+        "adebayor"
       ]
     },
     {
-      "display": "Wales",
-      "detail": "315 appearances",
+      "display": "Pierre-Emerick Aubameyang",
+      "detail": "25 away goals",
       "accept": [
-        "wales",
-        "welsh"
+        "pierre-emerick aubameyang",
+        "pierre emerick aubameyang",
+        "aubameyang",
+        "auba"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 24,
+    "updatedFromAugust": 32,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
-  },
-  "type": "nationalities"
+  }
 }

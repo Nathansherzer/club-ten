@@ -3,95 +3,99 @@
   "club": "manchester-united",
   "clubLabel": "Man United:",
   "clubShort": "Man United",
-  "question": "name the 10 English players who scored the most Premier League goals for Manchester United",
-  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "question": "name the 10 non-English players who made the most Premier League appearances for Manchester United",
+  "note": "PL era · excludes English players · includes Scotland, Wales and Northern Ireland · ties broken by more club PL starts · data through 19 Dec 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Wayne Rooney",
-      "detail": "183 goals",
+      "display": "Ryan Giggs",
+      "detail": "Wales · 632 appearances",
       "accept": [
-        "wayne rooney",
-        "rooney"
+        "ryan giggs",
+        "giggs"
       ]
     },
     {
-      "display": "Paul Scholes",
-      "detail": "107 goals",
+      "display": "David de Gea",
+      "detail": "Spain · 415 appearances",
       "accept": [
-        "paul scholes",
-        "scholes"
+        "david de gea",
+        "de gea",
+        "degea"
       ]
     },
     {
-      "display": "Andy Cole",
-      "detail": "93 goals",
+      "display": "Roy Keane",
+      "detail": "Republic of Ireland · 326 appearances",
       "accept": [
-        "andy cole",
-        "andrew cole",
-        "cole"
+        "roy keane",
+        "keane"
       ]
     },
     {
-      "display": "Marcus Rashford",
-      "detail": "87 goals",
+      "display": "Denis Irwin",
+      "detail": "Republic of Ireland · 296 appearances",
       "accept": [
-        "marcus rashford",
-        "rashford"
+        "denis irwin",
+        "irwin"
       ]
     },
     {
-      "display": "David Beckham",
-      "detail": "62 goals",
+      "display": "Patrice Evra",
+      "detail": "France · 273 appearances",
       "accept": [
-        "david beckham",
-        "beckham"
+        "patrice evra",
+        "evra"
       ]
     },
     {
-      "display": "Teddy Sheringham",
-      "detail": "31 goals",
+      "display": "John O'Shea",
+      "detail": "Republic of Ireland · 256 appearances",
       "accept": [
-        "teddy sheringham",
-        "sheringham"
+        "john o'shea",
+        "john oshea",
+        "o'shea",
+        "oshea"
       ]
     },
     {
-      "display": "Mason Greenwood",
-      "detail": "22 goals",
+      "display": "Peter Schmeichel",
+      "detail": "Denmark · 252 appearances",
       "accept": [
-        "mason greenwood",
-        "greenwood"
+        "peter schmeichel",
+        "schmeichel"
       ]
     },
     {
-      "display": "Nicky Butt",
-      "detail": "21 goals",
+      "display": "Mikaël Silvestre",
+      "detail": "France · 249 appearances",
       "accept": [
-        "nicky butt",
-        "butt"
+        "mikaël silvestre",
+        "mikael silvestre",
+        "silvestre"
       ]
     },
     {
-      "display": "Jesse Lingard",
-      "detail": "20 goals",
+      "display": "Bruno Fernandes",
+      "detail": "Portugal · 244 appearances",
       "accept": [
-        "jesse lingard",
-        "lingard"
+        "bruno fernandes",
+        "fernandes",
+        "bruno"
       ]
     },
     {
-      "display": "Danny Welbeck",
-      "detail": "20 goals",
+      "display": "Antonio Valencia",
+      "detail": "Ecuador · 241 appearances",
       "accept": [
-        "danny welbeck",
-        "welbeck"
+        "antonio valencia",
+        "valencia"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 26,
+    "updatedFromAugust": 33,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
   }

@@ -3,104 +3,104 @@
   "club": "manchester-united",
   "clubLabel": "Man United:",
   "clubShort": "Man United",
-  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Manchester United",
-  "note": "PL only · combined appearances by football nationality · includes substitutes · data through 19 Dec 2026",
-  "placeholder": "Type a nationality…",
+  "question": "name the 10 players who scored the most Premier League away goals for Manchester United",
+  "note": "PL away goals only · since 1992/93 · ties broken by fewer away PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "England",
-      "detail": "6,420 appearances",
+      "display": "Wayne Rooney",
+      "detail": "82 away goals",
       "accept": [
-        "england",
-        "english"
+        "wayne rooney",
+        "rooney"
       ]
     },
     {
-      "display": "France",
-      "detail": "1,461 appearances",
+      "display": "Ryan Giggs",
+      "detail": "59 away goals",
       "accept": [
-        "france",
-        "french"
+        "ryan giggs",
+        "giggs"
       ]
     },
     {
-      "display": "Republic of Ireland",
-      "detail": "920 appearances",
+      "display": "Paul Scholes",
+      "detail": "48 away goals",
       "accept": [
-        "republic of ireland",
-        "ireland",
-        "irish",
-        "roi",
-        "eire",
-        "rep of ireland"
+        "paul scholes",
+        "scholes"
       ]
     },
     {
-      "display": "Netherlands",
-      "detail": "916 appearances",
+      "display": "Ruud van Nistelrooy",
+      "detail": "47 away goals",
       "accept": [
-        "netherlands",
-        "holland",
-        "dutch",
-        "the netherlands"
+        "ruud van nistelrooy",
+        "ruud van nistelrooij",
+        "van nistelrooy",
+        "van nistelrooij",
+        "nistelrooy",
+        "nistelrooij"
       ]
     },
     {
-      "display": "Wales",
-      "detail": "819 appearances",
+      "display": "Andy Cole",
+      "detail": "44 away goals",
       "accept": [
-        "wales",
-        "welsh"
+        "andy cole",
+        "andrew cole",
+        "cole"
       ]
     },
     {
-      "display": "Portugal",
-      "detail": "816 appearances",
+      "display": "Ole Gunnar Solskjær",
+      "detail": "38 away goals",
       "accept": [
-        "portugal",
-        "portuguese"
+        "ole gunnar solskjær",
+        "ole gunnar solskjaer",
+        "solskjaer",
+        "solskjær"
       ]
     },
     {
-      "display": "Spain",
-      "detail": "767 appearances",
+      "display": "Marcus Rashford",
+      "detail": "37 away goals",
       "accept": [
-        "spain",
-        "spanish"
+        "marcus rashford",
+        "rashford"
       ]
     },
     {
-      "display": "Brazil",
-      "detail": "700 appearances",
+      "display": "David Beckham",
+      "detail": "36 away goals",
       "accept": [
-        "brazil",
-        "brazilian"
+        "david beckham",
+        "beckham"
       ]
     },
     {
-      "display": "Scotland",
-      "detail": "602 appearances",
+      "display": "Cristiano Ronaldo",
+      "detail": "32 away goals",
       "accept": [
-        "scotland",
-        "scottish",
-        "scots"
+        "cristiano ronaldo",
+        "ronaldo",
+        "cr7"
       ]
     },
     {
-      "display": "Denmark",
-      "detail": "462 appearances",
+      "display": "Bruno Fernandes",
+      "detail": "32 away goals",
       "accept": [
-        "denmark",
-        "danish",
-        "danes"
+        "bruno fernandes",
+        "fernandes",
+        "bruno"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 24,
+    "updatedFromAugust": 32,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
-  },
-  "type": "nationalities"
+  }
 }

@@ -3,97 +3,101 @@
   "club": "manchester-city",
   "clubLabel": "Man City:",
   "clubShort": "Man City",
-  "question": "name the 10 English players who scored the most Premier League goals for Manchester City",
-  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "question": "name the 10 non-English players who made the most Premier League appearances for Manchester City",
+  "note": "PL era · excludes English players · includes Scotland, Wales and Northern Ireland · ties broken by more club PL starts · data through 19 Dec 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Raheem Sterling",
-      "detail": "91 goals",
+      "display": "David Silva",
+      "detail": "Spain · 309 appearances",
       "accept": [
-        "raheem sterling",
-        "sterling"
+        "david silva"
       ]
     },
     {
-      "display": "Phil Foden",
-      "detail": "69 goals",
+      "display": "Bernardo Silva",
+      "detail": "Portugal · 304 appearances",
       "accept": [
-        "phil foden",
-        "foden"
+        "bernardo silva",
+        "bernardo"
       ]
     },
     {
-      "display": "Shaun Wright-Phillips",
-      "detail": "27 goals",
+      "display": "Kevin De Bruyne",
+      "detail": "Belgium · 285 appearances",
       "accept": [
-        "shaun wright-phillips",
-        "shaun wright phillips",
-        "wright phillips",
-        "wright-phillips",
-        "swp"
+        "kevin de bruyne",
+        "de bruyne",
+        "kdb",
+        "debruyne"
       ]
     },
     {
-      "display": "Robbie Fowler",
-      "detail": "21 goals",
+      "display": "Ederson",
+      "detail": "Brazil · 276 appearances",
       "accept": [
-        "robbie fowler",
-        "fowler"
+        "ederson"
       ]
     },
     {
-      "display": "Darius Vassell",
-      "detail": "17 goals",
+      "display": "Sergio Agüero",
+      "detail": "Argentina · 275 appearances",
       "accept": [
-        "darius vassell",
-        "vassell"
+        "sergio agüero",
+        "sergio aguero",
+        "aguero",
+        "agüero",
+        "kun aguero",
+        "kun"
       ]
     },
     {
-      "display": "Mike Sheron",
-      "detail": "17 goals",
+      "display": "Vincent Kompany",
+      "detail": "Belgium · 265 appearances",
       "accept": [
-        "mike sheron",
-        "sheron"
+        "vincent kompany",
+        "kompany"
       ]
     },
     {
-      "display": "David White",
-      "detail": "17 goals",
+      "display": "Fernandinho",
+      "detail": "Brazil · 264 appearances",
       "accept": [
-        "david white",
-        "white"
+        "fernandinho",
+        "fernando"
       ]
     },
     {
-      "display": "Paul Walsh",
-      "detail": "16 goals",
+      "display": "Richard Dunne",
+      "detail": "Republic of Ireland · 253 appearances",
       "accept": [
-        "paul walsh",
-        "walsh"
+        "richard dunne",
+        "dunne"
       ]
     },
     {
-      "display": "Joey Barton",
-      "detail": "15 goals",
+      "display": "Yaya Touré",
+      "detail": "Ivory Coast · 230 appearances",
       "accept": [
-        "joey barton",
-        "barton"
+        "yaya touré",
+        "yaya toure",
+        "yaya",
+        "toure",
+        "touré"
       ]
     },
     {
-      "display": "James Milner",
-      "detail": "13 goals",
+      "display": "Pablo Zabaleta",
+      "detail": "Argentina · 229 appearances",
       "accept": [
-        "james milner",
-        "milner"
+        "pablo zabaleta",
+        "zabaleta"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 26,
+    "updatedFromAugust": 33,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
   }

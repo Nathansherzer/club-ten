@@ -3,99 +3,98 @@
   "club": "chelsea",
   "clubLabel": "Chelsea:",
   "clubShort": "Chelsea",
-  "question": "name the 10 nationalities whose players made the most combined Premier League appearances for Chelsea",
-  "note": "PL only · combined appearances by football nationality · includes substitutes · data through 19 Dec 2026",
-  "placeholder": "Type a nationality…",
+  "question": "name the 10 players who scored the most Premier League away goals for Chelsea",
+  "note": "PL away goals only · since 1992/93 · ties broken by fewer away PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "England",
-      "detail": "5,025 appearances",
+      "display": "Frank Lampard",
+      "detail": "68 away goals",
       "accept": [
-        "england",
-        "english"
+        "frank lampard",
+        "lampard"
       ]
     },
     {
-      "display": "France",
-      "detail": "1,762 appearances",
+      "display": "Didier Drogba",
+      "detail": "35 away goals",
       "accept": [
-        "france",
-        "french"
+        "didier drogba",
+        "drogba"
       ]
     },
     {
-      "display": "Spain",
-      "detail": "1,596 appearances",
+      "display": "Eden Hazard",
+      "detail": "32 away goals",
       "accept": [
-        "spain",
-        "spanish"
+        "eden hazard",
+        "hazard"
       ]
     },
     {
-      "display": "Brazil",
-      "detail": "1,097 appearances",
+      "display": "Jimmy Floyd Hasselbaink",
+      "detail": "25 away goals",
       "accept": [
-        "brazil",
-        "brazilian"
+        "jimmy floyd hasselbaink",
+        "hasselbaink",
+        "jimmy hasselbaink"
       ]
     },
     {
-      "display": "Italy",
-      "detail": "870 appearances",
+      "display": "Diego Costa",
+      "detail": "22 away goals",
       "accept": [
-        "italy",
-        "italian"
+        "diego costa",
+        "costa"
       ]
     },
     {
-      "display": "Portugal",
-      "detail": "644 appearances",
+      "display": "Tore André Flo",
+      "detail": "22 away goals",
       "accept": [
-        "portugal",
-        "portuguese"
+        "tore andré flo",
+        "tore andre flo",
+        "flo"
       ]
     },
     {
-      "display": "Netherlands",
-      "detail": "631 appearances",
+      "display": "John Terry",
+      "detail": "21 away goals",
       "accept": [
-        "netherlands",
-        "holland",
-        "dutch",
-        "the netherlands"
+        "john terry",
+        "terry"
       ]
     },
     {
-      "display": "Belgium",
-      "detail": "507 appearances",
+      "display": "Cole Palmer",
+      "detail": "20 away goals",
       "accept": [
-        "belgium",
-        "belgian"
+        "cole palmer",
+        "palmer"
       ]
     },
     {
-      "display": "Scotland",
-      "detail": "485 appearances",
+      "display": "Eiður Guðjohnsen",
+      "detail": "20 away goals",
       "accept": [
-        "scotland",
-        "scottish",
-        "scots"
+        "eiður guðjohnsen",
+        "eidur gudjohnsen",
+        "gudjohnsen",
+        "guðjohnsen"
       ]
     },
     {
-      "display": "Germany",
-      "detail": "477 appearances",
+      "display": "Willian",
+      "detail": "20 away goals",
       "accept": [
-        "germany",
-        "german"
+        "willian"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 24,
+    "updatedFromAugust": 32,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
-  },
-  "type": "nationalities"
+  }
 }

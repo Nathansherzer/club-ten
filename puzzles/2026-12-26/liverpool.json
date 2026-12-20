@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-26",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 English players who scored the most Premier League goals for Liverpool",
+  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Robbie Fowler",
+      "detail": "128 goals",
+      "accept": [
+        "robbie fowler",
+        "fowler"
+      ]
+    },
+    {
+      "display": "Steven Gerrard",
+      "detail": "120 goals",
+      "accept": [
+        "steven gerrard",
+        "steve gerrard",
+        "gerrard"
+      ]
+    },
+    {
+      "display": "Michael Owen",
+      "detail": "118 goals",
+      "accept": [
+        "michael owen",
+        "owen"
+      ]
+    },
+    {
+      "display": "Daniel Sturridge",
+      "detail": "50 goals",
+      "accept": [
+        "daniel sturridge",
+        "sturridge"
+      ]
+    },
+    {
+      "display": "Steve McManaman",
+      "detail": "41 goals",
+      "accept": [
+        "steve mcmanaman",
+        "mcmanaman",
+        "macca"
+      ]
+    },
+    {
+      "display": "Emile Heskey",
+      "detail": "39 goals",
+      "accept": [
+        "emile heskey",
+        "heskey"
+      ]
+    },
+    {
+      "display": "Jordan Henderson",
+      "detail": "29 goals",
+      "accept": [
+        "jordan henderson",
+        "henderson",
+        "hendo"
+      ]
+    },
+    {
+      "display": "Jamie Redknapp",
+      "detail": "29 goals",
+      "accept": [
+        "jamie redknapp",
+        "redknapp"
+      ]
+    },
+    {
+      "display": "Stan Collymore",
+      "detail": "26 goals",
+      "accept": [
+        "stan collymore",
+        "collymore"
+      ]
+    },
+    {
+      "display": "Danny Murphy",
+      "detail": "25 goals",
+      "accept": [
+        "danny murphy",
+        "murphy"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "DRAFT_do_not_deploy",
+    "updatedFromAugust": 26,
+    "cutoff": "2026-12-19",
+    "verified": "See seven-quiz report, 20 Dec 2026."
+  }
+}

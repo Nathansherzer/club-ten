@@ -3,97 +3,105 @@
   "club": "liverpool",
   "clubLabel": "Liverpool:",
   "clubShort": "Liverpool",
-  "question": "name the 10 English players who scored the most Premier League goals for Liverpool",
-  "note": "PL goals for the club only · English players · ties broken by more club PL appearances · data through 19 Dec 2026",
+  "question": "name the 10 non-English players who made the most Premier League appearances for Liverpool",
+  "note": "PL era · excludes English players · includes Scotland, Wales and Northern Ireland · ties broken by more club PL starts · data through 19 Dec 2026",
   "placeholder": "Type a player's name…",
   "answers": [
     {
-      "display": "Robbie Fowler",
-      "detail": "128 goals",
+      "display": "Sami Hyypiä",
+      "detail": "Finland · 318 appearances",
       "accept": [
-        "robbie fowler",
-        "fowler"
+        "sami hyypiä",
+        "sami hyypia",
+        "hyypia",
+        "hyypiä"
       ]
     },
     {
-      "display": "Steven Gerrard",
-      "detail": "120 goals",
+      "display": "Mohamed Salah",
+      "detail": "Egypt · 315 appearances",
       "accept": [
-        "steven gerrard",
-        "steve gerrard",
-        "gerrard"
+        "mohamed salah",
+        "mo salah",
+        "salah",
+        "mohammed salah"
       ]
     },
     {
-      "display": "Michael Owen",
-      "detail": "118 goals",
+      "display": "Virgil van Dijk",
+      "detail": "Netherlands · 286 appearances",
       "accept": [
-        "michael owen",
-        "owen"
+        "virgil van dijk",
+        "van dijk",
+        "vvd"
       ]
     },
     {
-      "display": "Daniel Sturridge",
-      "detail": "50 goals",
+      "display": "Pepe Reina",
+      "detail": "Spain · 285 appearances",
       "accept": [
-        "daniel sturridge",
-        "sturridge"
+        "pepe reina",
+        "jose reina",
+        "reina"
       ]
     },
     {
-      "display": "Steve McManaman",
-      "detail": "41 goals",
+      "display": "Andy Robertson",
+      "detail": "Scotland · 275 appearances",
       "accept": [
-        "steve mcmanaman",
-        "mcmanaman",
-        "macca"
+        "andy robertson",
+        "andrew robertson",
+        "robertson"
       ]
     },
     {
-      "display": "Emile Heskey",
-      "detail": "39 goals",
+      "display": "Alisson",
+      "detail": "Brazil · 271 appearances",
       "accept": [
-        "emile heskey",
-        "heskey"
+        "alisson",
+        "alisson becker"
       ]
     },
     {
-      "display": "Jordan Henderson",
-      "detail": "29 goals",
+      "display": "Roberto Firmino",
+      "detail": "Brazil · 256 appearances",
       "accept": [
-        "jordan henderson",
-        "henderson",
-        "hendo"
+        "roberto firmino",
+        "firmino",
+        "bobby firmino"
       ]
     },
     {
-      "display": "Jamie Redknapp",
-      "detail": "29 goals",
+      "display": "Lucas Leiva",
+      "detail": "Brazil · 247 appearances",
       "accept": [
-        "jamie redknapp",
-        "redknapp"
+        "lucas leiva",
+        "lucas",
+        "leiva"
       ]
     },
     {
-      "display": "Stan Collymore",
-      "detail": "26 goals",
+      "display": "Martin Škrtel",
+      "detail": "Slovakia · 242 appearances",
       "accept": [
-        "stan collymore",
-        "collymore"
+        "martin škrtel",
+        "martin skrtel",
+        "skrtel",
+        "škrtel"
       ]
     },
     {
-      "display": "Danny Murphy",
-      "detail": "25 goals",
+      "display": "John Arne Riise",
+      "detail": "Norway · 234 appearances",
       "accept": [
-        "danny murphy",
-        "murphy"
+        "john arne riise",
+        "riise"
       ]
     }
   ],
   "editorial": {
     "status": "DRAFT_do_not_deploy",
-    "updatedFromAugust": 26,
+    "updatedFromAugust": 33,
     "cutoff": "2026-12-19",
     "verified": "See seven-quiz report, 20 Dec 2026."
   }
