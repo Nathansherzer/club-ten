@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-31",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 most recent players to leave Chelsea after making at least 200 appearances for the club",
+  "note": "All competitions · permanent departures only · ranked by departure date (most recent first) · ties broken by total appearances · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "César Azpilicueta",
+      "detail": "508 apps",
+      "accept": [
+        "césar azpilicueta",
+        "cesar azpilicueta",
+        "azpilicueta",
+        "azpi"
+      ]
+    },
+    {
+      "display": "N'Golo Kanté",
+      "detail": "269 apps",
+      "accept": [
+        "n'golo kanté",
+        "n'golo kante",
+        "ngolo kante",
+        "kante",
+        "kanté"
+      ]
+    },
+    {
+      "display": "Mateo Kovačić",
+      "detail": "221 apps",
+      "accept": [
+        "mateo kovačić",
+        "mateo kovacic",
+        "kovacic",
+        "kovačić"
+      ]
+    },
+    {
+      "display": "Jorginho",
+      "detail": "213 apps",
+      "accept": [
+        "jorginho"
+      ]
+    },
+    {
+      "display": "Marcos Alonso",
+      "detail": "212 apps",
+      "accept": [
+        "marcos alonso",
+        "alonso"
+      ]
+    },
+    {
+      "display": "Antonio Rüdiger",
+      "detail": "203 apps",
+      "accept": [
+        "antonio rüdiger",
+        "antonio rudiger",
+        "rudiger",
+        "rüdiger"
+      ]
+    },
+    {
+      "display": "Willian",
+      "detail": "339 apps",
+      "accept": [
+        "willian"
+      ]
+    },
+    {
+      "display": "Pedro",
+      "detail": "206 apps",
+      "accept": [
+        "pedro",
+        "pedro rodriguez",
+        "pedro rodríguez"
+      ]
+    },
+    {
+      "display": "David Luiz",
+      "detail": "248 apps",
+      "accept": [
+        "david luiz",
+        "luiz"
+      ]
+    },
+    {
+      "display": "Eden Hazard",
+      "detail": "352 apps",
+      "accept": [
+        "eden hazard",
+        "hazard"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_28_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Names checked against the name bank; totals sanity-checked against PL appearances (all-competition totals not verifiable locally). Departure order as supplied."
+  }
+}

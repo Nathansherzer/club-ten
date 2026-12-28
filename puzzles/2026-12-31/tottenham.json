@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-31",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 most recent players to leave Tottenham Hotspur after making at least 200 appearances for the club",
+  "note": "All competitions · permanent departures only · ranked by departure date (most recent first) · ties broken by total appearances · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Son Heung-min",
+      "detail": "454 apps",
+      "accept": [
+        "son heung-min",
+        "son heung min",
+        "son heungmin",
+        "heung-min son",
+        "heung min son",
+        "son",
+        "sonny"
+      ]
+    },
+    {
+      "display": "Eric Dier",
+      "detail": "365 apps",
+      "accept": [
+        "eric dier",
+        "dier"
+      ]
+    },
+    {
+      "display": "Hugo Lloris",
+      "detail": "447 apps",
+      "accept": [
+        "hugo lloris",
+        "lloris"
+      ]
+    },
+    {
+      "display": "Davinson Sánchez",
+      "detail": "207 apps",
+      "accept": [
+        "davinson sánchez",
+        "davinson sanchez",
+        "sanchez",
+        "sánchez"
+      ]
+    },
+    {
+      "display": "Harry Kane",
+      "detail": "435 apps",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Harry Winks",
+      "detail": "203 apps",
+      "accept": [
+        "harry winks",
+        "winks"
+      ]
+    },
+    {
+      "display": "Lucas Moura",
+      "detail": "221 apps",
+      "accept": [
+        "lucas moura",
+        "moura",
+        "lucas"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "269 apps",
+      "accept": [
+        "dele alli",
+        "deli alli",
+        "alli"
+      ]
+    },
+    {
+      "display": "Moussa Sissoko",
+      "detail": "202 apps",
+      "accept": [
+        "moussa sissoko",
+        "sissoko"
+      ]
+    },
+    {
+      "display": "Toby Alderweireld",
+      "detail": "236 apps",
+      "accept": [
+        "toby alderweireld",
+        "alderweireld"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_28_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Names checked against the name bank; totals sanity-checked against PL appearances (all-competition totals not verifiable locally). Departure order as supplied."
+  }
+}

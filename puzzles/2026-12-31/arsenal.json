@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-31",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 most recent players to leave Arsenal after making at least 200 appearances for the club",
+  "note": "All competitions · permanent departures only · ranked by departure date (most recent first) · ties broken by total appearances · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Gabriel Martinelli",
+      "detail": "278 apps",
+      "accept": [
+        "gabriel martinelli",
+        "martinelli",
+        "gabi martinelli"
+      ]
+    },
+    {
+      "display": "Granit Xhaka",
+      "detail": "297 apps",
+      "accept": [
+        "granit xhaka",
+        "xhaka"
+      ]
+    },
+    {
+      "display": "Héctor Bellerín",
+      "detail": "239 apps",
+      "accept": [
+        "héctor bellerín",
+        "hector bellerin",
+        "bellerin",
+        "bellerín"
+      ]
+    },
+    {
+      "display": "Alexandre Lacazette",
+      "detail": "206 apps",
+      "accept": [
+        "alexandre lacazette",
+        "lacazette",
+        "laca"
+      ]
+    },
+    {
+      "display": "Mesut Özil",
+      "detail": "254 apps",
+      "accept": [
+        "mesut özil",
+        "mesut ozil",
+        "ozil",
+        "özil"
+      ]
+    },
+    {
+      "display": "Nacho Monreal",
+      "detail": "251 apps",
+      "accept": [
+        "nacho monreal",
+        "monreal"
+      ]
+    },
+    {
+      "display": "Laurent Koscielny",
+      "detail": "353 apps",
+      "accept": [
+        "laurent koscielny",
+        "koscielny"
+      ]
+    },
+    {
+      "display": "Aaron Ramsey",
+      "detail": "369 apps",
+      "accept": [
+        "aaron ramsey",
+        "ramsey"
+      ]
+    },
+    {
+      "display": "Per Mertesacker",
+      "detail": "221 apps",
+      "accept": [
+        "per mertesacker",
+        "mertesacker",
+        "big per"
+      ]
+    },
+    {
+      "display": "Olivier Giroud",
+      "detail": "253 apps",
+      "accept": [
+        "olivier giroud",
+        "giroud"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_28_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Names checked against the name bank; totals sanity-checked against PL appearances (all-competition totals not verifiable locally). Departure order as supplied."
+  }
+}
