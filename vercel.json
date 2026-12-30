@@ -25,6 +25,11 @@
       "permanent": false
     },
     {
+      "source": "/untold",
+      "destination": "/arsenal?partner=untold&utm_source=untold-arsenal&utm_medium=referral&utm_campaign=untold-link",
+      "permanent": false
+    },
+    {
       "source": "/arseblog",
       "destination": "/arsenal?partner=arseblog&utm_source=arseblog&utm_medium=referral&utm_campaign=arseblog-referral",
       "permanent": false

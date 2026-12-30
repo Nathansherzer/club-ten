@@ -1254,6 +1254,14 @@ if (window.visualViewport) {
       html: (url, label) =>
         `In partnership with <a href="${url}" target="_blank" rel="noopener noreferrer" style="color:#EF0107;font-weight:600">${label}</a>`
     },
+    untold: {
+      label:  'Untold Arsenal',
+      url:    'https://untold-arsenal.com',
+      color:  '#4caf6d',
+      border: '#4caf6d',
+      html: (url, label) =>
+        `In partnership with <a href="${url}" target="_blank" rel="noopener noreferrer" style="color:#4caf6d;font-weight:600">${label}</a>`
+    },
     cityxtra: {
       url:    'https://cityxtra.co.uk',
       border: '#6CADDF',

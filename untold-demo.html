@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Club Ten quiz preview for Untold Arsenal</title>
+  <style>
+    :root { --ink:#1b2230; --muted:#5d6a80; --line:#dfe4ec; --bg:#eef1f6; --card:#ffffff; --green:#2e9b5e; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 Georgia,"Times New Roman",serif; }
+    .note { background:#12161f; color:#dfe7f5; font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; padding:12px 16px; text-align:center; }
+    .note b { color:#7fd6a2; }
+    .layout { max-width:1060px; margin:24px auto; padding:0 16px; display:grid; grid-template-columns:minmax(0,1fr) 280px; gap:24px; }
+    .article { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:28px 32px 36px; }
+    .meta { font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--muted); margin-bottom:6px; }
+    h1 { font:700 30px/1.25 Georgia,"Times New Roman",serif; margin:0 0 16px; }
+    p { margin:0 0 16px; }
+    .embed { margin:26px 0; }
+    .embed iframe { width:100%; max-width:480px; height:860px; border:0; display:block; margin:0 auto; }
+    .side { font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    .widget { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:16px 18px; margin-bottom:16px; color:var(--muted); }
+    .widget h3 { margin:0 0 8px; font-size:15px; color:var(--ink); }
+    .widget div { height:10px; background:var(--line); border-radius:3px; margin:8px 0; }
+    @media (max-width: 860px) { .layout { grid-template-columns:minmax(0,1fr); } .article { padding:20px 18px 28px; } h1 { font-size:25px; } }
+  </style>
+</head>
+<body>
+  <div class="note"><b>Preview only.</b> This shows how the Club Ten Arsenal quiz looks inside an article page. It is a Club Ten demo page, not an Untold Arsenal page.</div>
+  <div class="layout">
+    <main class="article">
+      <div class="meta">Example article page</div>
+      <h1>Your article headline goes here</h1>
+      <p>Your article text sits above the quiz as usual. The quiz is a small frame inside the page, so readers can play without leaving it. Everything above and below stays exactly as you wrote it.</p>
+      <p>You can put the quiz between paragraphs, at the end of an article, or on a page of its own. It fills the width of the column up to 480 pixels and works on phones.</p>
+      <div class="embed">
+        <iframe src="/arsenal?partner=untold&amp;utm_source=untold-arsenal&amp;utm_medium=embed&amp;utm_campaign=untold-demo" title="Club Ten: daily Arsenal Top 10 quiz" loading="lazy"></iframe>
+      </div>
+      <p>Your article text carries on below the quiz. The puzzle changes every day at midnight UK time, so there is nothing for you to update.</p>
+    </main>
+    <aside class="side" aria-hidden="true">
+      <div class="widget"><h3>Recent posts</h3><div></div><div></div><div></div><div></div></div>
+      <div class="widget"><h3>Archives</h3><div></div><div></div><div></div></div>
+    </aside>
+  </div>
+</body>
+</html>
