@@ -1,0 +1,102 @@
+{
+  "date": "2027-01-01",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 most recent players to make their senior England debut while playing for Manchester City",
+  "note": "Senior England debuts only · includes friendlies · based on club affiliation at the time of debut (loan players count for their loan club) · unused substitutes excluded · same-day ties by England legacy number · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "James Trafford",
+      "detail": "27 Mar 2026",
+      "accept": [
+        "james trafford",
+        "trafford"
+      ]
+    },
+    {
+      "display": "Nico O'Reilly",
+      "detail": "13 Nov 2025",
+      "accept": [
+        "nico o'reilly",
+        "nico oreilly",
+        "o'reilly",
+        "oreilly"
+      ]
+    },
+    {
+      "display": "Rico Lewis",
+      "detail": "20 Nov 2023",
+      "accept": [
+        "rico lewis",
+        "lewis"
+      ]
+    },
+    {
+      "display": "Phil Foden",
+      "detail": "5 Sep 2020",
+      "accept": [
+        "phil foden",
+        "philip foden",
+        "foden"
+      ]
+    },
+    {
+      "display": "Adam Johnson",
+      "detail": "24 May 2010",
+      "accept": [
+        "adam johnson",
+        "johnson"
+      ]
+    },
+    {
+      "display": "Joe Hart",
+      "detail": "1 Jun 2008",
+      "accept": [
+        "joe hart",
+        "hart"
+      ]
+    },
+    {
+      "display": "Joey Barton",
+      "detail": "7 Feb 2007",
+      "accept": [
+        "joey barton",
+        "barton"
+      ]
+    },
+    {
+      "display": "Micah Richards",
+      "detail": "15 Nov 2006",
+      "accept": [
+        "micah richards",
+        "richards"
+      ]
+    },
+    {
+      "display": "Shaun Wright-Phillips",
+      "detail": "18 Aug 2004",
+      "accept": [
+        "shaun wright-phillips",
+        "shaun wright phillips",
+        "wright-phillips",
+        "wright phillips",
+        "swp"
+      ]
+    },
+    {
+      "display": "David White",
+      "detail": "9 Sep 1992",
+      "accept": [
+        "david white",
+        "white"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_29_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Supplied by Nathan (EnglandStats, EnglandFootball, club sites). Spot-checked on Wikipedia: Ramsdale 15 Nov 2021, Maitland-Niles 8 Sep 2020, Curtis Jones 14 Nov 2024 (Liverpool), Ben White debuted for Brighton so is not listed."
+  }
+}

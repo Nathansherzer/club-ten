@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 most recent players to make their senior England debut while playing for Tottenham Hotspur",
+  "note": "Senior England debuts only · includes friendlies · based on club affiliation at the time of debut (loan players count for their loan club) · unused substitutes excluded · same-day ties by England legacy number · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Djed Spence",
+      "detail": "9 Sep 2025",
+      "accept": [
+        "djed spence",
+        "spence"
+      ]
+    },
+    {
+      "display": "Harry Winks",
+      "detail": "8 Oct 2017",
+      "accept": [
+        "harry winks",
+        "winks"
+      ]
+    },
+    {
+      "display": "Kieran Trippier",
+      "detail": "13 Jun 2017",
+      "accept": [
+        "kieran trippier",
+        "trippier"
+      ]
+    },
+    {
+      "display": "Danny Rose",
+      "detail": "26 Mar 2016",
+      "accept": [
+        "danny rose",
+        "rose"
+      ]
+    },
+    {
+      "display": "Eric Dier",
+      "detail": "13 Nov 2015",
+      "accept": [
+        "eric dier",
+        "dier"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "9 Oct 2015",
+      "accept": [
+        "dele alli",
+        "deli alli",
+        "alli"
+      ]
+    },
+    {
+      "display": "Ryan Mason",
+      "detail": "31 Mar 2015",
+      "accept": [
+        "ryan mason",
+        "mason"
+      ]
+    },
+    {
+      "display": "Harry Kane",
+      "detail": "27 Mar 2015",
+      "accept": [
+        "harry kane",
+        "kane"
+      ]
+    },
+    {
+      "display": "Andros Townsend",
+      "detail": "11 Oct 2013",
+      "accept": [
+        "andros townsend",
+        "townsend"
+      ]
+    },
+    {
+      "display": "Steven Caulker",
+      "detail": "14 Nov 2012",
+      "accept": [
+        "steven caulker",
+        "steve caulker",
+        "caulker"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_29_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Supplied by Nathan (EnglandStats, EnglandFootball, club sites). Spot-checked on Wikipedia: Ramsdale 15 Nov 2021, Maitland-Niles 8 Sep 2020, Curtis Jones 14 Nov 2024 (Liverpool), Ben White debuted for Brighton so is not listed."
+  }
+}

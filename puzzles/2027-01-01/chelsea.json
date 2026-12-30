@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-01",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 most recent players to make their senior England debut while playing for Chelsea",
+  "note": "Senior England debuts only · includes friendlies · based on club affiliation at the time of debut (loan players count for their loan club) · unused substitutes excluded · same-day ties by England legacy number · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Trevoh Chalobah",
+      "detail": "10 Jun 2025",
+      "accept": [
+        "trevoh chalobah",
+        "chalobah"
+      ]
+    },
+    {
+      "display": "Noni Madueke",
+      "detail": "10 Sep 2024",
+      "accept": [
+        "noni madueke",
+        "madueke"
+      ]
+    },
+    {
+      "display": "Cole Palmer",
+      "detail": "17 Nov 2023",
+      "accept": [
+        "cole palmer",
+        "palmer"
+      ]
+    },
+    {
+      "display": "Levi Colwill",
+      "detail": "13 Oct 2023",
+      "accept": [
+        "levi colwill",
+        "colwill"
+      ]
+    },
+    {
+      "display": "Reece James",
+      "detail": "8 Oct 2020",
+      "accept": [
+        "reece james",
+        "james"
+      ]
+    },
+    {
+      "display": "Fikayo Tomori",
+      "detail": "17 Nov 2019",
+      "accept": [
+        "fikayo tomori",
+        "tomori"
+      ]
+    },
+    {
+      "display": "Mason Mount",
+      "detail": "7 Sep 2019",
+      "accept": [
+        "mason mount",
+        "mount"
+      ]
+    },
+    {
+      "display": "Callum Hudson-Odoi",
+      "detail": "22 Mar 2019",
+      "accept": [
+        "callum hudson-odoi",
+        "callum hudson odoi",
+        "hudson-odoi",
+        "hudson odoi",
+        "cho"
+      ]
+    },
+    {
+      "display": "Ryan Bertrand",
+      "detail": "15 Aug 2012",
+      "accept": [
+        "ryan bertrand",
+        "bertrand"
+      ]
+    },
+    {
+      "display": "Daniel Sturridge",
+      "detail": "15 Nov 2011",
+      "accept": [
+        "daniel sturridge",
+        "dan sturridge",
+        "sturridge"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_29_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Supplied by Nathan (EnglandStats, EnglandFootball, club sites). Spot-checked on Wikipedia: Ramsdale 15 Nov 2021, Maitland-Niles 8 Sep 2020, Curtis Jones 14 Nov 2024 (Liverpool), Ben White debuted for Brighton so is not listed."
+  }
+}

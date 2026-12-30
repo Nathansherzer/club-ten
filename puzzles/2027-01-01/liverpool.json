@@ -1,0 +1,104 @@
+{
+  "date": "2027-01-01",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 most recent players to make their senior England debut while playing for Liverpool",
+  "note": "Senior England debuts only · includes friendlies · based on club affiliation at the time of debut (loan players count for their loan club) · unused substitutes excluded · same-day ties by England legacy number · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Rio Ngumoha",
+      "detail": "6 Jun 2026",
+      "accept": [
+        "rio ngumoha",
+        "ngumoha"
+      ]
+    },
+    {
+      "display": "Curtis Jones",
+      "detail": "14 Nov 2024",
+      "accept": [
+        "curtis jones",
+        "jones"
+      ]
+    },
+    {
+      "display": "Trent Alexander-Arnold",
+      "detail": "7 Jun 2018",
+      "accept": [
+        "trent alexander-arnold",
+        "trent alexander arnold",
+        "alexander arnold",
+        "alexander-arnold",
+        "trent",
+        "taa"
+      ]
+    },
+    {
+      "display": "Dominic Solanke",
+      "detail": "14 Nov 2017",
+      "accept": [
+        "dominic solanke",
+        "dom solanke",
+        "solanke",
+        "solanke-mitchell"
+      ]
+    },
+    {
+      "display": "Joe Gomez",
+      "detail": "10 Nov 2017",
+      "accept": [
+        "joe gomez",
+        "joseph gomez",
+        "gomez"
+      ]
+    },
+    {
+      "display": "Danny Ings",
+      "detail": "12 Oct 2015",
+      "accept": [
+        "danny ings",
+        "ings"
+      ]
+    },
+    {
+      "display": "Jon Flanagan",
+      "detail": "4 Jun 2014",
+      "accept": [
+        "jon flanagan",
+        "jonathan flanagan",
+        "flanagan"
+      ]
+    },
+    {
+      "display": "Raheem Sterling",
+      "detail": "14 Nov 2012",
+      "accept": [
+        "raheem sterling",
+        "sterling"
+      ]
+    },
+    {
+      "display": "Jonjo Shelvey",
+      "detail": "12 Oct 2012",
+      "accept": [
+        "jonjo shelvey",
+        "shelvey"
+      ]
+    },
+    {
+      "display": "Martin Kelly",
+      "detail": "26 May 2012",
+      "accept": [
+        "martin kelly",
+        "kelly"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_29_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Supplied by Nathan (EnglandStats, EnglandFootball, club sites). Spot-checked on Wikipedia: Ramsdale 15 Nov 2021, Maitland-Niles 8 Sep 2020, Curtis Jones 14 Nov 2024 (Liverpool), Ben White debuted for Brighton so is not listed."
+  }
+}

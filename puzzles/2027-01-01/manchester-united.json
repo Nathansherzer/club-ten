@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-01",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 most recent players to make their senior England debut while playing for Manchester United",
+  "note": "Senior England debuts only · includes friendlies · based on club affiliation at the time of debut (loan players count for their loan club) · unused substitutes excluded · same-day ties by England legacy number · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Kobbie Mainoo",
+      "detail": "23 Mar 2024",
+      "accept": [
+        "kobbie mainoo",
+        "mainoo"
+      ]
+    },
+    {
+      "display": "Dean Henderson",
+      "detail": "12 Nov 2020",
+      "accept": [
+        "dean henderson",
+        "henderson"
+      ]
+    },
+    {
+      "display": "Mason Greenwood",
+      "detail": "5 Sep 2020",
+      "accept": [
+        "mason greenwood",
+        "greenwood"
+      ]
+    },
+    {
+      "display": "Jesse Lingard",
+      "detail": "8 Oct 2016",
+      "accept": [
+        "jesse lingard",
+        "lingard",
+        "jlingz"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "27 May 2016",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "Tom Cleverley",
+      "detail": "15 Aug 2012",
+      "accept": [
+        "tom cleverley",
+        "tommy cleverley",
+        "cleverley"
+      ]
+    },
+    {
+      "display": "Phil Jones",
+      "detail": "7 Oct 2011",
+      "accept": [
+        "phil jones",
+        "philip jones",
+        "jones"
+      ]
+    },
+    {
+      "display": "Chris Smalling",
+      "detail": "2 Sep 2011",
+      "accept": [
+        "chris smalling",
+        "christopher smalling",
+        "smalling"
+      ]
+    },
+    {
+      "display": "Kieran Richardson",
+      "detail": "28 May 2005",
+      "accept": [
+        "kieran richardson",
+        "richardson"
+      ]
+    },
+    {
+      "display": "Wes Brown",
+      "detail": "28 Apr 1999",
+      "accept": [
+        "wes brown",
+        "wesley brown",
+        "brown"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_29_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Supplied by Nathan (EnglandStats, EnglandFootball, club sites). Spot-checked on Wikipedia: Ramsdale 15 Nov 2021, Maitland-Niles 8 Sep 2020, Curtis Jones 14 Nov 2024 (Liverpool), Ben White debuted for Brighton so is not listed."
+  }
+}

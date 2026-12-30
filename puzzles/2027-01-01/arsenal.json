@@ -1,0 +1,110 @@
+{
+  "date": "2027-01-01",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 most recent players to make their senior England debut while playing for Arsenal",
+  "note": "Senior England debuts only · includes friendlies · based on club affiliation at the time of debut (loan players count for their loan club) · unused substitutes excluded · same-day ties by England legacy number · data as of 28 December 2026",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Myles Lewis-Skelly",
+      "detail": "21 Mar 2025",
+      "accept": [
+        "myles lewis-skelly",
+        "myles lewis skelly",
+        "lewis-skelly",
+        "lewis skelly",
+        "skelly"
+      ]
+    },
+    {
+      "display": "Eddie Nketiah",
+      "detail": "13 Oct 2023",
+      "accept": [
+        "eddie nketiah",
+        "edward nketiah",
+        "nketiah"
+      ]
+    },
+    {
+      "display": "Aaron Ramsdale",
+      "detail": "15 Nov 2021",
+      "accept": [
+        "aaron ramsdale",
+        "ramsdale"
+      ]
+    },
+    {
+      "display": "Emile Smith Rowe",
+      "detail": "12 Nov 2021",
+      "accept": [
+        "emile smith rowe",
+        "emile smith-rowe",
+        "smith rowe",
+        "smith-rowe",
+        "esr"
+      ]
+    },
+    {
+      "display": "Bukayo Saka",
+      "detail": "8 Oct 2020",
+      "accept": [
+        "bukayo saka",
+        "saka"
+      ]
+    },
+    {
+      "display": "Ainsley Maitland-Niles",
+      "detail": "8 Sep 2020",
+      "accept": [
+        "ainsley maitland-niles",
+        "ainsley maitland niles",
+        "maitland-niles",
+        "maitland niles",
+        "amn"
+      ]
+    },
+    {
+      "display": "Calum Chambers",
+      "detail": "3 Sep 2014",
+      "accept": [
+        "calum chambers",
+        "chambers"
+      ]
+    },
+    {
+      "display": "Carl Jenkinson",
+      "detail": "14 Nov 2012",
+      "accept": [
+        "carl jenkinson",
+        "jenkinson"
+      ]
+    },
+    {
+      "display": "Alex Oxlade-Chamberlain",
+      "detail": "26 May 2012",
+      "accept": [
+        "alex oxlade-chamberlain",
+        "alex oxlade chamberlain",
+        "oxlade-chamberlain",
+        "oxlade chamberlain",
+        "the ox",
+        "ox"
+      ]
+    },
+    {
+      "display": "Jack Wilshere",
+      "detail": "11 Aug 2010",
+      "accept": [
+        "jack wilshere",
+        "wilshere"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_29_dec_2026",
+    "cutoff": "2026-12-28",
+    "verified": "Supplied by Nathan (EnglandStats, EnglandFootball, club sites). Spot-checked on Wikipedia: Ramsdale 15 Nov 2021, Maitland-Niles 8 Sep 2020, Curtis Jones 14 Nov 2024 (Liverpool), Ben White debuted for Brighton so is not listed."
+  }
+}
