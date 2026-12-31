@@ -1,0 +1,94 @@
+{
+  "date": "2027-01-03",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the last 10 different clubs Chelsea played in the Premier League match week containing Boxing Day",
+  "note": "Premier League only · Boxing Day fixture round (24 to 28 Dec) · Most recent first · Each club counted once, using its most recent Boxing Day match · Includes 2026/27 · data as of 30 December 2026",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Coventry City",
+      "detail": "27 Dec 2026",
+      "accept": [
+        "coventry city",
+        "coventry"
+      ]
+    },
+    {
+      "display": "Aston Villa",
+      "detail": "27 Dec 2025",
+      "accept": [
+        "aston villa",
+        "villa"
+      ]
+    },
+    {
+      "display": "Fulham",
+      "detail": "26 Dec 2024",
+      "accept": [
+        "fulham"
+      ]
+    },
+    {
+      "display": "Crystal Palace",
+      "detail": "27 Dec 2023",
+      "accept": [
+        "crystal palace",
+        "palace"
+      ]
+    },
+    {
+      "display": "Wolverhampton Wanderers",
+      "detail": "24 Dec 2023",
+      "accept": [
+        "wolverhampton wanderers",
+        "wolves"
+      ]
+    },
+    {
+      "display": "Bournemouth",
+      "detail": "27 Dec 2022",
+      "accept": [
+        "bournemouth",
+        "afc bournemouth"
+      ]
+    },
+    {
+      "display": "Arsenal",
+      "detail": "26 Dec 2020",
+      "accept": [
+        "arsenal"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "26 Dec 2019",
+      "accept": [
+        "southampton"
+      ]
+    },
+    {
+      "display": "Watford",
+      "detail": "26 Dec 2018",
+      "accept": [
+        "watford"
+      ]
+    },
+    {
+      "display": "Brighton & Hove Albion",
+      "detail": "26 Dec 2017",
+      "accept": [
+        "brighton & hove albion",
+        "brighton",
+        "brighton and hove albion",
+        "brighton hove albion"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "supplied_by_nathan_31_dec_2026",
+    "verified": "Recomputed from PL match data 1992/93 to 2025/26 plus 2026/27 round 17 fixtures from Wikipedia season pages; all six lists identical to the supplied lists."
+  }
+}

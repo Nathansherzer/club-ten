@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-03",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the last 10 different clubs Arsenal played in the Premier League match week containing Boxing Day",
+  "note": "Premier League only · Boxing Day fixture round (24 to 28 Dec) · Most recent first · Each club counted once, using its most recent Boxing Day match · Includes 2026/27 · data as of 30 December 2026",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Crystal Palace",
+      "detail": "27 Dec 2026",
+      "accept": [
+        "crystal palace",
+        "palace"
+      ]
+    },
+    {
+      "display": "Brighton & Hove Albion",
+      "detail": "27 Dec 2025",
+      "accept": [
+        "brighton & hove albion",
+        "brighton",
+        "brighton and hove albion",
+        "brighton hove albion"
+      ]
+    },
+    {
+      "display": "Ipswich Town",
+      "detail": "27 Dec 2024",
+      "accept": [
+        "ipswich town",
+        "ipswich"
+      ]
+    },
+    {
+      "display": "West Ham United",
+      "detail": "28 Dec 2023",
+      "accept": [
+        "west ham united",
+        "west ham"
+      ]
+    },
+    {
+      "display": "Norwich City",
+      "detail": "26 Dec 2021",
+      "accept": [
+        "norwich city",
+        "norwich"
+      ]
+    },
+    {
+      "display": "Chelsea",
+      "detail": "26 Dec 2020",
+      "accept": [
+        "chelsea"
+      ]
+    },
+    {
+      "display": "Bournemouth",
+      "detail": "26 Dec 2019",
+      "accept": [
+        "bournemouth",
+        "afc bournemouth"
+      ]
+    },
+    {
+      "display": "West Bromwich Albion",
+      "detail": "26 Dec 2016",
+      "accept": [
+        "west bromwich albion",
+        "west brom",
+        "wba"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "26 Dec 2015",
+      "accept": [
+        "southampton"
+      ]
+    },
+    {
+      "display": "Queens Park Rangers",
+      "detail": "26 Dec 2014",
+      "accept": [
+        "queens park rangers",
+        "qpr"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "supplied_by_nathan_31_dec_2026",
+    "verified": "Recomputed from PL match data 1992/93 to 2025/26 plus 2026/27 round 17 fixtures from Wikipedia season pages; all six lists identical to the supplied lists."
+  }
+}
