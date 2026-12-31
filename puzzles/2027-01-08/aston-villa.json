@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-08",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 most recent different players to have scored a Premier League goal both for and against Aston Villa",
+  "note": "Premier League only · Ranked by the date the player first completed both parts · Each player appears once · Own goals do not qualify · Same-match completions ranked by the later qualifying goal · Through 5 Dec 2026 · Source: historical Premier League goals and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "João Gomes",
+      "detail": "28 Nov 2026",
+      "accept": [
+        "joão gomes",
+        "joao gomes",
+        "gomes"
+      ]
+    },
+    {
+      "display": "Youri Tielemans",
+      "detail": "8 Nov 2026",
+      "accept": [
+        "youri tielemans",
+        "tielemans"
+      ]
+    },
+    {
+      "display": "Nicolas Jackson",
+      "detail": "19 Sep 2026",
+      "accept": [
+        "nicolas jackson",
+        "jackson"
+      ]
+    },
+    {
+      "display": "Tammy Abraham",
+      "detail": "21 Feb 2026",
+      "accept": [
+        "tammy abraham",
+        "abraham"
+      ]
+    },
+    {
+      "display": "Marcus Rashford",
+      "detail": "2 Apr 2025",
+      "accept": [
+        "marcus rashford",
+        "rashford"
+      ]
+    },
+    {
+      "display": "Leander Dendoncker",
+      "detail": "26 Dec 2023",
+      "accept": [
+        "leander dendoncker",
+        "dendoncker"
+      ]
+    },
+    {
+      "display": "Calum Chambers",
+      "detail": "10 Mar 2022",
+      "accept": [
+        "calum chambers",
+        "chambers"
+      ]
+    },
+    {
+      "display": "Danny Ings",
+      "detail": "14 Aug 2021",
+      "accept": [
+        "danny ings",
+        "ings"
+      ]
+    },
+    {
+      "display": "Christian Benteke",
+      "detail": "16 May 2021",
+      "accept": [
+        "christian benteke",
+        "benteke"
+      ]
+    },
+    {
+      "display": "Ross Barkley",
+      "detail": "4 Oct 2020",
+      "accept": [
+        "ross barkley",
+        "barkley"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 46,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

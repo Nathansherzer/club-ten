@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-05",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players who scored the most Premier League goals for Newcastle after turning 30",
+  "note": "Premier League only · Goals scored on the player's 30th birthday count · Ties by fewer PL appearances for the club after turning 30, then older age at the final goal · Through 5 Dec 2026 · Sources: historical player-match records and player birth dates",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alan Shearer",
+      "detail": "84 goals",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Peter Beardsley",
+      "detail": "46 goals",
+      "accept": [
+        "peter beardsley",
+        "beardsley"
+      ]
+    },
+    {
+      "display": "Callum Wilson",
+      "detail": "29 goals",
+      "accept": [
+        "callum wilson",
+        "wilson"
+      ]
+    },
+    {
+      "display": "Gary Speed",
+      "detail": "21 goals",
+      "accept": [
+        "gary speed",
+        "speed"
+      ]
+    },
+    {
+      "display": "Fabian Schär",
+      "detail": "11 goals",
+      "accept": [
+        "fabian schär",
+        "fabian schar",
+        "schar"
+      ]
+    },
+    {
+      "display": "Rob Lee",
+      "detail": "11 goals",
+      "accept": [
+        "rob lee",
+        "lee",
+        "robert lee"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "9 goals",
+      "accept": [
+        "les ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "8 goals",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Mark Viduka",
+      "detail": "7 goals",
+      "accept": [
+        "mark viduka",
+        "viduka"
+      ]
+    },
+    {
+      "display": "Jacob Murphy",
+      "detail": "7 goals",
+      "accept": [
+        "jacob murphy",
+        "murphy"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 43,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

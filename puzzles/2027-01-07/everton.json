@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-07",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 stadiums where Everton have scored the most Premier League goals",
+  "note": "Premier League only · Home and away matches count · Opposition own goals count towards club goals · Different sponsorship names for the same stadium count as one · White Hart Lane and Tottenham Hotspur Stadium are separate · Ties by fewer matches at the stadium, then most recent goal · Through 5 Dec 2026 · Source: historical Premier League match and venue records",
+  "placeholder": "Type a stadium name…",
+  "type": "stadiums",
+  "answers": [
+    {
+      "display": "Goodison Park",
+      "detail": "945 goals",
+      "accept": [
+        "goodison park",
+        "goodison"
+      ]
+    },
+    {
+      "display": "St James' Park",
+      "detail": "39 goals",
+      "accept": [
+        "st james' park",
+        "st james park",
+        "st james",
+        "sports direct arena"
+      ]
+    },
+    {
+      "display": "Hill Dickinson Stadium",
+      "detail": "35 goals",
+      "accept": [
+        "hill dickinson stadium",
+        "bramley-moore dock",
+        "bramley moore dock",
+        "bramley moore"
+      ]
+    },
+    {
+      "display": "Selhurst Park",
+      "detail": "35 goals",
+      "accept": [
+        "selhurst park",
+        "selhurst"
+      ]
+    },
+    {
+      "display": "Boleyn Ground",
+      "detail": "34 goals",
+      "accept": [
+        "boleyn ground",
+        "upton park",
+        "the boleyn ground",
+        "boleyn"
+      ]
+    },
+    {
+      "display": "Villa Park",
+      "detail": "31 goals",
+      "accept": [
+        "villa park"
+      ]
+    },
+    {
+      "display": "White Hart Lane",
+      "detail": "29 goals",
+      "accept": [
+        "white hart lane"
+      ]
+    },
+    {
+      "display": "Old Trafford",
+      "detail": "26 goals",
+      "accept": [
+        "old trafford"
+      ]
+    },
+    {
+      "display": "Stamford Bridge",
+      "detail": "24 goals",
+      "accept": [
+        "stamford bridge"
+      ]
+    },
+    {
+      "display": "Anfield",
+      "detail": "23 goals",
+      "accept": [
+        "anfield"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 45,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-06",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 different opponents against whom Everton recorded their biggest Premier League victories",
+  "note": "Premier League only · Ranked by winning margin, then goals scored, then most recent match · Each opponent appears once · Home and away matches count · Through 5 Dec 2026 · Source: historical Premier League match results",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Sunderland",
+      "detail": "7-1",
+      "accept": [
+        "sunderland"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "7-1",
+      "accept": [
+        "southampton",
+        "saints"
+      ]
+    },
+    {
+      "display": "West Ham United",
+      "detail": "6-0",
+      "accept": [
+        "west ham united",
+        "west ham"
+      ]
+    },
+    {
+      "display": "Middlesbrough",
+      "detail": "5-0",
+      "accept": [
+        "middlesbrough",
+        "boro"
+      ]
+    },
+    {
+      "display": "Swindon Town",
+      "detail": "6-2",
+      "accept": [
+        "swindon town",
+        "swindon"
+      ]
+    },
+    {
+      "display": "Brighton & Hove Albion",
+      "detail": "5-1",
+      "accept": [
+        "brighton & hove albion",
+        "brighton",
+        "brighton and hove albion",
+        "brighton hove albion"
+      ]
+    },
+    {
+      "display": "Burnley",
+      "detail": "5-1",
+      "accept": [
+        "burnley"
+      ]
+    },
+    {
+      "display": "Hull City",
+      "detail": "5-1",
+      "accept": [
+        "hull city",
+        "hull"
+      ]
+    },
+    {
+      "display": "Leicester City",
+      "detail": "4-0",
+      "accept": [
+        "leicester city",
+        "leicester"
+      ]
+    },
+    {
+      "display": "Wolverhampton Wanderers",
+      "detail": "4-0",
+      "accept": [
+        "wolverhampton wanderers",
+        "wolves"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 44,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-08",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 most recent different players to have scored a Premier League goal both for and against Newcastle",
+  "note": "Premier League only · Ranked by the date the player first completed both parts · Each player appears once · Own goals do not qualify · Same-match completions ranked by the later qualifying goal · Through 5 Dec 2026 · Source: historical Premier League goals and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Anthony Elanga",
+      "detail": "23 Aug 2026",
+      "accept": [
+        "anthony elanga",
+        "elanga"
+      ]
+    },
+    {
+      "display": "Jacob Ramsey",
+      "detail": "10 Feb 2026",
+      "accept": [
+        "jacob ramsey",
+        "ramsey"
+      ]
+    },
+    {
+      "display": "Yoane Wissa",
+      "detail": "30 Dec 2025",
+      "accept": [
+        "yoane wissa",
+        "wissa"
+      ]
+    },
+    {
+      "display": "Mikel Merino",
+      "detail": "28 Sep 2025",
+      "accept": [
+        "mikel merino",
+        "merino"
+      ]
+    },
+    {
+      "display": "Andros Townsend",
+      "detail": "23 Dec 2023",
+      "accept": [
+        "andros townsend",
+        "townsend"
+      ]
+    },
+    {
+      "display": "Chris Wood",
+      "detail": "10 Mar 2022",
+      "accept": [
+        "chris wood",
+        "wood"
+      ]
+    },
+    {
+      "display": "Jeff Hendrick",
+      "detail": "12 Sep 2020",
+      "accept": [
+        "jeff hendrick",
+        "hendrick"
+      ]
+    },
+    {
+      "display": "Ayoze Pérez",
+      "detail": "1 Jan 2020",
+      "accept": [
+        "ayoze pérez",
+        "ayoze perez",
+        "perez"
+      ]
+    },
+    {
+      "display": "Jonjo Shelvey",
+      "detail": "7 Apr 2018",
+      "accept": [
+        "jonjo shelvey",
+        "shelvey"
+      ]
+    },
+    {
+      "display": "Dan Gosling",
+      "detail": "24 Feb 2018",
+      "accept": [
+        "dan gosling",
+        "gosling"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 46,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

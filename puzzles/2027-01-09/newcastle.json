@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-09",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players with the longest time between their first and last Premier League goals for Newcastle",
+  "note": "Premier League only · Ranked by exact calendar days · Separate spells at the same club count, as does time away from the club · Ties by more total PL goals for the club · Through 5 Dec 2026 · Source: historical Premier League goal and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Shola Ameobi",
+      "detail": "4,858 days",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    },
+    {
+      "display": "Lee Clark",
+      "detail": "4,489 days",
+      "accept": [
+        "lee clark",
+        "clark"
+      ]
+    },
+    {
+      "display": "Andy Carroll",
+      "detail": "4,376 days",
+      "accept": [
+        "andy carroll",
+        "carroll",
+        "andrew carroll"
+      ]
+    },
+    {
+      "display": "Robbie Elliott",
+      "detail": "3,717 days",
+      "accept": [
+        "robbie elliott",
+        "elliott"
+      ]
+    },
+    {
+      "display": "Alan Shearer",
+      "detail": "3,526 days",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Jacob Murphy",
+      "detail": "3,213 days",
+      "accept": [
+        "jacob murphy",
+        "murphy"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "2,996 days",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Steven Taylor",
+      "detail": "2,945 days",
+      "accept": [
+        "steven taylor",
+        "taylor",
+        "steve taylor"
+      ]
+    },
+    {
+      "display": "Jamaal Lascelles",
+      "detail": "2,863 days",
+      "accept": [
+        "jamaal lascelles",
+        "lascelles"
+      ]
+    },
+    {
+      "display": "Kieron Dyer",
+      "detail": "2,818 days",
+      "accept": [
+        "kieron dyer",
+        "dyer"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 47,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-05",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players who scored the most Premier League goals for Aston Villa after turning 30",
+  "note": "Premier League only · Goals scored on the player's 30th birthday count · Ties by fewer PL appearances for the club after turning 30, then older age at the final goal · Through 5 Dec 2026 · Sources: historical player-match records and player birth dates",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Dion Dublin",
+      "detail": "37 goals",
+      "accept": [
+        "dion dublin",
+        "dublin"
+      ]
+    },
+    {
+      "display": "Paul Merson",
+      "detail": "18 goals",
+      "accept": [
+        "paul merson",
+        "merson"
+      ]
+    },
+    {
+      "display": "Ian Taylor",
+      "detail": "16 goals",
+      "accept": [
+        "ian taylor",
+        "taylor"
+      ]
+    },
+    {
+      "display": "Dean Saunders",
+      "detail": "15 goals",
+      "accept": [
+        "dean saunders",
+        "saunders"
+      ]
+    },
+    {
+      "display": "Ollie Watkins",
+      "detail": "11 goals",
+      "accept": [
+        "ollie watkins",
+        "watkins",
+        "oliver watkins"
+      ]
+    },
+    {
+      "display": "John Carew",
+      "detail": "10 goals",
+      "accept": [
+        "john carew",
+        "carew"
+      ]
+    },
+    {
+      "display": "Emile Heskey",
+      "detail": "9 goals",
+      "accept": [
+        "emile heskey",
+        "heskey"
+      ]
+    },
+    {
+      "display": "John McGinn",
+      "detail": "8 goals",
+      "accept": [
+        "john mcginn",
+        "mcginn"
+      ]
+    },
+    {
+      "display": "Andy Townsend",
+      "detail": "8 goals",
+      "accept": [
+        "andy townsend",
+        "townsend",
+        "andrew townsend"
+      ]
+    },
+    {
+      "display": "Juan Pablo Ángel",
+      "detail": "7 goals",
+      "accept": [
+        "juan pablo ángel",
+        "juan pablo angel",
+        "angel",
+        "jp angel"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 43,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-04",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players who scored against the most different Premier League opponents for Newcastle",
+  "note": "Premier League only · Counts distinct opponents scored against, not total goals · Ties by more club PL goals, then fewer club PL appearances · Through 5 Dec 2026 · Source: historical Premier League player-match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alan Shearer",
+      "detail": "31 opponents",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Shola Ameobi",
+      "detail": "23 opponents",
+      "accept": [
+        "shola ameobi",
+        "ameobi"
+      ]
+    },
+    {
+      "display": "Alexander Isak",
+      "detail": "21 opponents",
+      "accept": [
+        "alexander isak",
+        "isak",
+        "alex isak"
+      ]
+    },
+    {
+      "display": "Peter Beardsley",
+      "detail": "21 opponents",
+      "accept": [
+        "peter beardsley",
+        "beardsley"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "21 opponents",
+      "accept": [
+        "les ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Nolberto Solano",
+      "detail": "21 opponents",
+      "accept": [
+        "nolberto solano",
+        "solano"
+      ]
+    },
+    {
+      "display": "Andy Cole",
+      "detail": "19 opponents",
+      "accept": [
+        "andy cole",
+        "cole",
+        "andrew cole"
+      ]
+    },
+    {
+      "display": "Ayoze Pérez",
+      "detail": "19 opponents",
+      "accept": [
+        "ayoze pérez",
+        "ayoze perez",
+        "perez"
+      ]
+    },
+    {
+      "display": "Gary Speed",
+      "detail": "19 opponents",
+      "accept": [
+        "gary speed",
+        "speed"
+      ]
+    },
+    {
+      "display": "Callum Wilson",
+      "detail": "18 opponents",
+      "accept": [
+        "callum wilson",
+        "wilson"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 42,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

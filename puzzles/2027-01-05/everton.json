@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-05",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players who scored the most Premier League goals for Everton after turning 30",
+  "note": "Premier League only · Goals scored on the player's 30th birthday count · Ties by fewer PL appearances for the club after turning 30, then older age at the final goal · Through 5 Dec 2026 · Sources: historical player-match records and player birth dates",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Louis Saha",
+      "detail": "27 goals",
+      "accept": [
+        "louis saha",
+        "saha"
+      ]
+    },
+    {
+      "display": "Kevin Campbell",
+      "detail": "26 goals",
+      "accept": [
+        "kevin campbell",
+        "campbell",
+        "kev campbell"
+      ]
+    },
+    {
+      "display": "Paul Rideout",
+      "detail": "20 goals",
+      "accept": [
+        "paul rideout",
+        "rideout"
+      ]
+    },
+    {
+      "display": "Tim Cahill",
+      "detail": "18 goals",
+      "accept": [
+        "tim cahill",
+        "cahill",
+        "timothy cahill"
+      ]
+    },
+    {
+      "display": "Abdoulaye Doucouré",
+      "detail": "15 goals",
+      "accept": [
+        "abdoulaye doucouré",
+        "abdoulaye doucoure",
+        "doucoure"
+      ]
+    },
+    {
+      "display": "Duncan Ferguson",
+      "detail": "15 goals",
+      "accept": [
+        "duncan ferguson",
+        "ferguson"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "15 goals",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "10 goals",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Peter Beardsley",
+      "detail": "10 goals",
+      "accept": [
+        "peter beardsley",
+        "beardsley"
+      ]
+    },
+    {
+      "display": "Steven Pienaar",
+      "detail": "10 goals",
+      "accept": [
+        "steven pienaar",
+        "pienaar",
+        "steve pienaar"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 43,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

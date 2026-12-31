@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-09",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players with the longest time between their first and last Premier League goals for Aston Villa",
+  "note": "Premier League only · Ranked by exact calendar days · Separate spells at the same club count, as does time away from the club · Ties by more total PL goals for the club · Through 5 Dec 2026 · Source: historical Premier League goal and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ashley Young",
+      "detail": "5,731 days",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Gareth Barry",
+      "detail": "3,641 days",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Gabriel Agbonlahor",
+      "detail": "3,612 days",
+      "accept": [
+        "gabriel agbonlahor",
+        "agbonlahor",
+        "gabby agbonlahor"
+      ]
+    },
+    {
+      "display": "Lee Hendrie",
+      "detail": "2,961 days",
+      "accept": [
+        "lee hendrie",
+        "hendrie"
+      ]
+    },
+    {
+      "display": "Ian Taylor",
+      "detail": "2,649 days",
+      "accept": [
+        "ian taylor",
+        "taylor"
+      ]
+    },
+    {
+      "display": "John McGinn",
+      "detail": "2,647 days",
+      "accept": [
+        "john mcginn",
+        "mcginn"
+      ]
+    },
+    {
+      "display": "Douglas Luiz",
+      "detail": "2,391 days",
+      "accept": [
+        "douglas luiz",
+        "luiz"
+      ]
+    },
+    {
+      "display": "Mark Delaney",
+      "detail": "2,316 days",
+      "accept": [
+        "mark delaney",
+        "delaney"
+      ]
+    },
+    {
+      "display": "Dwight Yorke",
+      "detail": "2,073 days",
+      "accept": [
+        "dwight yorke",
+        "yorke"
+      ]
+    },
+    {
+      "display": "Ollie Watkins",
+      "detail": "2,058 days",
+      "accept": [
+        "ollie watkins",
+        "watkins",
+        "oliver watkins"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 47,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

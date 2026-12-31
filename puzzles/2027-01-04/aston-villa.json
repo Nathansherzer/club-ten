@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-04",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players who scored against the most different Premier League opponents for Aston Villa",
+  "note": "Premier League only · Counts distinct opponents scored against, not total goals · Ties by more club PL goals, then fewer club PL appearances · Through 5 Dec 2026 · Source: historical Premier League player-match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Gabriel Agbonlahor",
+      "detail": "32 opponents",
+      "accept": [
+        "gabriel agbonlahor",
+        "agbonlahor",
+        "gabby agbonlahor"
+      ]
+    },
+    {
+      "display": "Ollie Watkins",
+      "detail": "23 opponents",
+      "accept": [
+        "ollie watkins",
+        "watkins",
+        "oliver watkins"
+      ]
+    },
+    {
+      "display": "Dwight Yorke",
+      "detail": "22 opponents",
+      "accept": [
+        "dwight yorke",
+        "yorke"
+      ]
+    },
+    {
+      "display": "Juan Pablo Ángel",
+      "detail": "21 opponents",
+      "accept": [
+        "juan pablo ángel",
+        "juan pablo angel",
+        "angel",
+        "jp angel"
+      ]
+    },
+    {
+      "display": "Gareth Barry",
+      "detail": "21 opponents",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "John Carew",
+      "detail": "21 opponents",
+      "accept": [
+        "john carew",
+        "carew"
+      ]
+    },
+    {
+      "display": "Julian Joachim",
+      "detail": "20 opponents",
+      "accept": [
+        "julian joachim",
+        "joachim"
+      ]
+    },
+    {
+      "display": "Dion Dublin",
+      "detail": "18 opponents",
+      "accept": [
+        "dion dublin",
+        "dublin"
+      ]
+    },
+    {
+      "display": "Dean Saunders",
+      "detail": "18 opponents",
+      "accept": [
+        "dean saunders",
+        "saunders"
+      ]
+    },
+    {
+      "display": "Darius Vassell",
+      "detail": "18 opponents",
+      "accept": [
+        "darius vassell",
+        "vassell"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 42,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-06",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 different opponents against whom Newcastle recorded their biggest Premier League victories",
+  "note": "Premier League only · Ranked by winning margin, then goals scored, then most recent match · Each opponent appears once · Home and away matches count · Through 5 Dec 2026 · Source: historical Premier League match results",
+  "placeholder": "Type a club name…",
+  "type": "clubs",
+  "answers": [
+    {
+      "display": "Sheffield United",
+      "detail": "8-0",
+      "accept": [
+        "sheffield united",
+        "sheff utd",
+        "sheffield utd"
+      ]
+    },
+    {
+      "display": "Sheffield Wednesday",
+      "detail": "8-0",
+      "accept": [
+        "sheffield wednesday",
+        "sheff wed",
+        "sheffield wed"
+      ]
+    },
+    {
+      "display": "Tottenham Hotspur",
+      "detail": "7-1",
+      "accept": [
+        "tottenham hotspur",
+        "tottenham",
+        "spurs"
+      ]
+    },
+    {
+      "display": "Swindon Town",
+      "detail": "7-1",
+      "accept": [
+        "swindon town",
+        "swindon"
+      ]
+    },
+    {
+      "display": "Aston Villa",
+      "detail": "6-0",
+      "accept": [
+        "aston villa",
+        "villa"
+      ]
+    },
+    {
+      "display": "Wimbledon",
+      "detail": "6-1",
+      "accept": [
+        "wimbledon",
+        "wimbledon fc"
+      ]
+    },
+    {
+      "display": "Crystal Palace",
+      "detail": "5-0",
+      "accept": [
+        "crystal palace",
+        "palace"
+      ]
+    },
+    {
+      "display": "West Ham United",
+      "detail": "5-0",
+      "accept": [
+        "west ham united",
+        "west ham"
+      ]
+    },
+    {
+      "display": "Southampton",
+      "detail": "5-0",
+      "accept": [
+        "southampton",
+        "saints"
+      ]
+    },
+    {
+      "display": "Nottingham Forest",
+      "detail": "5-0",
+      "accept": [
+        "nottingham forest",
+        "forest"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 44,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

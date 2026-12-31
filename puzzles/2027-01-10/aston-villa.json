@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-10",
+  "club": "aston-villa",
+  "clubLabel": "Aston Villa:",
+  "clubShort": "Aston Villa",
+  "question": "name the 10 players who scored the most Premier League goals for Aston Villa against the traditional Big Six",
+  "note": "Premier League only · Goals against Arsenal, Chelsea, Liverpool, Man City, Man United and Spurs, throughout the Premier League era · Only goals for Aston Villa count · Ties by fewer appearances against those six, then most recent qualifying goal · Through 5 Dec 2026 · Source: historical Premier League player-match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ollie Watkins",
+      "detail": "26 goals",
+      "accept": [
+        "ollie watkins",
+        "watkins",
+        "oliver watkins"
+      ]
+    },
+    {
+      "display": "Dion Dublin",
+      "detail": "15 goals",
+      "accept": [
+        "dion dublin",
+        "dublin"
+      ]
+    },
+    {
+      "display": "Gabriel Agbonlahor",
+      "detail": "14 goals",
+      "accept": [
+        "gabriel agbonlahor",
+        "agbonlahor",
+        "gabby agbonlahor"
+      ]
+    },
+    {
+      "display": "Dwight Yorke",
+      "detail": "13 goals",
+      "accept": [
+        "dwight yorke",
+        "yorke"
+      ]
+    },
+    {
+      "display": "Christian Benteke",
+      "detail": "12 goals",
+      "accept": [
+        "christian benteke",
+        "benteke"
+      ]
+    },
+    {
+      "display": "Dean Saunders",
+      "detail": "9 goals",
+      "accept": [
+        "dean saunders",
+        "saunders"
+      ]
+    },
+    {
+      "display": "John McGinn",
+      "detail": "9 goals",
+      "accept": [
+        "john mcginn",
+        "mcginn"
+      ]
+    },
+    {
+      "display": "Gareth Barry",
+      "detail": "9 goals",
+      "accept": [
+        "gareth barry",
+        "barry"
+      ]
+    },
+    {
+      "display": "Dalian Atkinson",
+      "detail": "7 goals",
+      "accept": [
+        "dalian atkinson",
+        "atkinson"
+      ]
+    },
+    {
+      "display": "Morgan Rogers",
+      "detail": "7 goals",
+      "accept": [
+        "morgan rogers",
+        "rogers"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 50,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "date": "2027-01-04",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players who scored against the most different Premier League opponents for West Ham",
+  "note": "Premier League only · Counts distinct opponents scored against, not total goals · Ties by more club PL goals, then fewer club PL appearances · Through 5 Dec 2026 · Source: historical Premier League player-match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Michail Antonio",
+      "detail": "26 opponents",
+      "accept": [
+        "michail antonio",
+        "antonio",
+        "mike antonio"
+      ]
+    },
+    {
+      "display": "Jarrod Bowen",
+      "detail": "26 opponents",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Carlton Cole",
+      "detail": "25 opponents",
+      "accept": [
+        "carlton cole",
+        "cole"
+      ]
+    },
+    {
+      "display": "Mark Noble",
+      "detail": "23 opponents",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    },
+    {
+      "display": "Paolo Di Canio",
+      "detail": "22 opponents",
+      "accept": [
+        "paolo di canio",
+        "di canio",
+        "dicanio",
+        "paolo dicanio"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "21 opponents",
+      "accept": [
+        "tomáš souček",
+        "tomas soucek",
+        "soucek"
+      ]
+    },
+    {
+      "display": "Trevor Sinclair",
+      "detail": "21 opponents",
+      "accept": [
+        "trevor sinclair",
+        "sinclair"
+      ]
+    },
+    {
+      "display": "Frédéric Kanouté",
+      "detail": "19 opponents",
+      "accept": [
+        "frédéric kanouté",
+        "frederic kanoute",
+        "kanoute"
+      ]
+    },
+    {
+      "display": "Frank Lampard",
+      "detail": "18 opponents",
+      "accept": [
+        "frank lampard",
+        "lampard",
+        "frank lampard jr"
+      ]
+    },
+    {
+      "display": "Andy Carroll",
+      "detail": "15 opponents",
+      "accept": [
+        "andy carroll",
+        "carroll",
+        "andrew carroll"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 42,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

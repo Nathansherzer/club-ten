@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-10",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 players who scored the most Premier League goals for Newcastle against the traditional Big Six",
+  "note": "Premier League only · Goals against Arsenal, Chelsea, Liverpool, Man City, Man United and Spurs, throughout the Premier League era · Only goals for Newcastle count · Ties by fewer appearances against those six, then most recent qualifying goal · Through 5 Dec 2026 · Source: historical Premier League player-match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alan Shearer",
+      "detail": "33 goals",
+      "accept": [
+        "alan shearer",
+        "shearer"
+      ]
+    },
+    {
+      "display": "Alexander Isak",
+      "detail": "15 goals",
+      "accept": [
+        "alexander isak",
+        "isak",
+        "alex isak"
+      ]
+    },
+    {
+      "display": "Anthony Gordon",
+      "detail": "15 goals",
+      "accept": [
+        "anthony gordon",
+        "gordon"
+      ]
+    },
+    {
+      "display": "Les Ferdinand",
+      "detail": "13 goals",
+      "accept": [
+        "les ferdinand",
+        "ferdinand"
+      ]
+    },
+    {
+      "display": "Andy Cole",
+      "detail": "11 goals",
+      "accept": [
+        "andy cole",
+        "cole",
+        "andrew cole"
+      ]
+    },
+    {
+      "display": "Papiss Cissé",
+      "detail": "9 goals",
+      "accept": [
+        "papiss cissé",
+        "papiss cisse",
+        "cisse"
+      ]
+    },
+    {
+      "display": "Laurent Robert",
+      "detail": "9 goals",
+      "accept": [
+        "laurent robert",
+        "robert"
+      ]
+    },
+    {
+      "display": "Obafemi Martins",
+      "detail": "8 goals",
+      "accept": [
+        "obafemi martins",
+        "martins"
+      ]
+    },
+    {
+      "display": "Harvey Barnes",
+      "detail": "8 goals",
+      "accept": [
+        "harvey barnes",
+        "barnes"
+      ]
+    },
+    {
+      "display": "Peter Beardsley",
+      "detail": "8 goals",
+      "accept": [
+        "peter beardsley",
+        "beardsley"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 50,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

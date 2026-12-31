@@ -1,0 +1,104 @@
+{
+  "date": "2027-01-10",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players who scored the most Premier League goals for Everton against the traditional Big Six",
+  "note": "Premier League only · Goals against Arsenal, Chelsea, Liverpool, Man City, Man United and Spurs, throughout the Premier League era · Only goals for Everton count · Ties by fewer appearances against those six, then most recent qualifying goal · Through 5 Dec 2026 · Source: historical Premier League player-match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Tim Cahill",
+      "detail": "19 goals",
+      "accept": [
+        "tim cahill",
+        "cahill",
+        "timothy cahill"
+      ]
+    },
+    {
+      "display": "Duncan Ferguson",
+      "detail": "14 goals",
+      "accept": [
+        "duncan ferguson",
+        "ferguson"
+      ]
+    },
+    {
+      "display": "Kevin Campbell",
+      "detail": "12 goals",
+      "accept": [
+        "kevin campbell",
+        "campbell",
+        "kev campbell"
+      ]
+    },
+    {
+      "display": "Dominic Calvert-Lewin",
+      "detail": "12 goals",
+      "accept": [
+        "dominic calvert-lewin",
+        "dominic calvert lewin",
+        "lewin",
+        "calvert lewin",
+        "calvert-lewin",
+        "dcl"
+      ]
+    },
+    {
+      "display": "Steven Naismith",
+      "detail": "11 goals",
+      "accept": [
+        "steven naismith",
+        "naismith",
+        "steve naismith"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "10 goals",
+      "accept": [
+        "richarlison"
+      ]
+    },
+    {
+      "display": "Romelu Lukaku",
+      "detail": "10 goals",
+      "accept": [
+        "romelu lukaku",
+        "lukaku"
+      ]
+    },
+    {
+      "display": "David Unsworth",
+      "detail": "10 goals",
+      "accept": [
+        "david unsworth",
+        "unsworth",
+        "dave unsworth"
+      ]
+    },
+    {
+      "display": "Tomasz Radzinski",
+      "detail": "8 goals",
+      "accept": [
+        "tomasz radzinski",
+        "radzinski"
+      ]
+    },
+    {
+      "display": "Louis Saha",
+      "detail": "8 goals",
+      "accept": [
+        "louis saha",
+        "saha"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 50,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

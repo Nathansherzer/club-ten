@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-09",
+  "club": "west-ham",
+  "clubLabel": "West Ham:",
+  "clubShort": "West Ham",
+  "question": "name the 10 players with the longest time between their first and last Premier League goals for West Ham",
+  "note": "Premier League only · Ranked by exact calendar days · Separate spells at the same club count, as does time away from the club · Ties by more total PL goals for the club · Through 5 Dec 2026 · Source: historical Premier League goal and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Mark Noble",
+      "detail": "5,413 days",
+      "accept": [
+        "mark noble",
+        "noble"
+      ]
+    },
+    {
+      "display": "Joe Cole",
+      "detail": "5,068 days",
+      "accept": [
+        "joe cole"
+      ]
+    },
+    {
+      "display": "James Collins",
+      "detail": "4,383 days",
+      "accept": [
+        "james collins",
+        "collins"
+      ]
+    },
+    {
+      "display": "Michail Antonio",
+      "detail": "3,204 days",
+      "accept": [
+        "michail antonio",
+        "antonio",
+        "mike antonio"
+      ]
+    },
+    {
+      "display": "Carlton Cole",
+      "detail": "2,982 days",
+      "accept": [
+        "carlton cole"
+      ]
+    },
+    {
+      "display": "Manuel Lanzini",
+      "detail": "2,822 days",
+      "accept": [
+        "manuel lanzini",
+        "lanzini"
+      ]
+    },
+    {
+      "display": "Aaron Cresswell",
+      "detail": "2,682 days",
+      "accept": [
+        "aaron cresswell",
+        "cresswell"
+      ]
+    },
+    {
+      "display": "Don Hutchison",
+      "detail": "2,580 days",
+      "accept": [
+        "don hutchison",
+        "hutchison"
+      ]
+    },
+    {
+      "display": "Jarrod Bowen",
+      "detail": "2,276 days",
+      "accept": [
+        "jarrod bowen",
+        "bowen"
+      ]
+    },
+    {
+      "display": "Tomáš Souček",
+      "detail": "2,124 days",
+      "accept": [
+        "tomáš souček",
+        "tomas soucek",
+        "soucek"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 47,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

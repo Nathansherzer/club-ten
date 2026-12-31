@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-08",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 most recent different players to have scored a Premier League goal both for and against Everton",
+  "note": "Premier League only · Ranked by the date the player first completed both parts · Each player appears once · Own goals do not qualify · Same-match completions ranked by the later qualifying goal · Through 5 Dec 2026 · Source: historical Premier League goals and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ashley Young",
+      "detail": "4 Dec 2024",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Kurt Zouma",
+      "detail": "2 Mar 2024",
+      "accept": [
+        "kurt zouma",
+        "zouma"
+      ]
+    },
+    {
+      "display": "Dwight McNeil",
+      "detail": "1 Oct 2022",
+      "accept": [
+        "dwight mcneil",
+        "mcneil"
+      ]
+    },
+    {
+      "display": "Conor Coady",
+      "detail": "1 Oct 2022",
+      "accept": [
+        "conor coady",
+        "coady"
+      ]
+    },
+    {
+      "display": "Neal Maupay",
+      "detail": "18 Sep 2022",
+      "accept": [
+        "neal maupay",
+        "maupay"
+      ]
+    },
+    {
+      "display": "Salomón Rondón",
+      "detail": "12 Dec 2021",
+      "accept": [
+        "salomón rondón",
+        "salomon rondon",
+        "rondon"
+      ]
+    },
+    {
+      "display": "Demarai Gray",
+      "detail": "21 Aug 2021",
+      "accept": [
+        "demarai gray",
+        "gray"
+      ]
+    },
+    {
+      "display": "Abdoulaye Doucouré",
+      "detail": "22 Nov 2020",
+      "accept": [
+        "abdoulaye doucouré",
+        "abdoulaye doucoure",
+        "doucoure"
+      ]
+    },
+    {
+      "display": "Alex Iwobi",
+      "detail": "1 Sep 2019",
+      "accept": [
+        "alex iwobi",
+        "iwobi",
+        "alexander iwobi"
+      ]
+    },
+    {
+      "display": "Richarlison",
+      "detail": "11 Aug 2018",
+      "accept": [
+        "richarlison"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 46,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

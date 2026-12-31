@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-07",
+  "club": "newcastle",
+  "clubLabel": "Newcastle:",
+  "clubShort": "Newcastle",
+  "question": "name the 10 stadiums where Newcastle have scored the most Premier League goals",
+  "note": "Premier League only · Home and away matches count · Opposition own goals count towards club goals · Different sponsorship names for the same stadium count as one · White Hart Lane and Tottenham Hotspur Stadium are separate · Ties by fewer matches at the stadium, then most recent goal · Through 5 Dec 2026 · Source: historical Premier League match and venue records",
+  "placeholder": "Type a stadium name…",
+  "type": "stadiums",
+  "answers": [
+    {
+      "display": "St James' Park",
+      "detail": "1,002 goals",
+      "accept": [
+        "st james' park",
+        "st james park",
+        "st james",
+        "sports direct arena"
+      ]
+    },
+    {
+      "display": "Goodison Park",
+      "detail": "32 goals",
+      "accept": [
+        "goodison park",
+        "goodison"
+      ]
+    },
+    {
+      "display": "White Hart Lane",
+      "detail": "27 goals",
+      "accept": [
+        "white hart lane"
+      ]
+    },
+    {
+      "display": "Selhurst Park",
+      "detail": "27 goals",
+      "accept": [
+        "selhurst park",
+        "selhurst"
+      ]
+    },
+    {
+      "display": "Anfield",
+      "detail": "27 goals",
+      "accept": [
+        "anfield"
+      ]
+    },
+    {
+      "display": "Villa Park",
+      "detail": "26 goals",
+      "accept": [
+        "villa park"
+      ]
+    },
+    {
+      "display": "Elland Road",
+      "detail": "25 goals",
+      "accept": [
+        "elland road"
+      ]
+    },
+    {
+      "display": "Boleyn Ground",
+      "detail": "25 goals",
+      "accept": [
+        "boleyn ground",
+        "upton park",
+        "the boleyn ground",
+        "boleyn"
+      ]
+    },
+    {
+      "display": "Old Trafford",
+      "detail": "25 goals",
+      "accept": [
+        "old trafford"
+      ]
+    },
+    {
+      "display": "Craven Cottage",
+      "detail": "23 goals",
+      "accept": [
+        "craven cottage"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 45,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-09",
+  "club": "everton",
+  "clubLabel": "Everton:",
+  "clubShort": "Everton",
+  "question": "name the 10 players with the longest time between their first and last Premier League goals for Everton",
+  "note": "Premier League only · Ranked by exact calendar days · Separate spells at the same club count, as does time away from the club · Ties by more total PL goals for the club · Through 5 Dec 2026 · Source: historical Premier League goal and match records",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Wayne Rooney",
+      "detail": "5,539 days",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Séamus Coleman",
+      "detail": "4,487 days",
+      "accept": [
+        "séamus coleman",
+        "seamus coleman",
+        "coleman"
+      ]
+    },
+    {
+      "display": "Duncan Ferguson",
+      "detail": "4,185 days",
+      "accept": [
+        "duncan ferguson",
+        "ferguson"
+      ]
+    },
+    {
+      "display": "Phil Jagielka",
+      "detail": "4,075 days",
+      "accept": [
+        "phil jagielka",
+        "jagielka"
+      ]
+    },
+    {
+      "display": "Leon Osman",
+      "detail": "4,033 days",
+      "accept": [
+        "leon osman",
+        "osman"
+      ]
+    },
+    {
+      "display": "David Unsworth",
+      "detail": "3,449 days",
+      "accept": [
+        "david unsworth",
+        "unsworth",
+        "dave unsworth"
+      ]
+    },
+    {
+      "display": "Idrissa Gueye",
+      "detail": "3,178 days",
+      "accept": [
+        "idrissa gueye",
+        "gueye",
+        "idrissa gana gueye",
+        "gana gueye"
+      ]
+    },
+    {
+      "display": "Leighton Baines",
+      "detail": "3,164 days",
+      "accept": [
+        "leighton baines",
+        "baines"
+      ]
+    },
+    {
+      "display": "Dominic Calvert-Lewin",
+      "detail": "2,864 days",
+      "accept": [
+        "dominic calvert-lewin",
+        "dominic calvert lewin",
+        "lewin",
+        "calvert lewin",
+        "calvert-lewin",
+        "dcl"
+      ]
+    },
+    {
+      "display": "Tim Cahill",
+      "detail": "2,786 days",
+      "accept": [
+        "tim cahill",
+        "cahill",
+        "timothy cahill"
+      ]
+    }
+  ],
+  "editorial": {
+    "questionNumber": 47,
+    "status": "approved_by_nathan_pending_push",
+    "cutoff": "2026-12-05",
+    "verified": "Supplied by Nathan. Independently recomputed 31 Dec 2026 from PL match/player CSVs (to 24 May 2026) plus 2026/27 league results through 5 Dec 2026 from Wikipedia club season pages; all lists matched the supplied order and figures."
+  }
+}
