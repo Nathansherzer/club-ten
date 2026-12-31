@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-02",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the first 10 permanent signings to join Spurs during Mauricio Pochettino's reign who made at least one Premier League appearance for the club",
+  "note": "Permanent transfers only · ranked by effective transfer date · same-day transfers ranked alphabetically by surname",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Ben Davies",
+      "detail": "Jul 2014",
+      "accept": [
+        "ben davies",
+        "davies"
+      ]
+    },
+    {
+      "display": "Michel Vorm",
+      "detail": "Jul 2014",
+      "accept": [
+        "michel vorm",
+        "vorm"
+      ]
+    },
+    {
+      "display": "Eric Dier",
+      "detail": "Aug 2014",
+      "accept": [
+        "eric dier",
+        "dier"
+      ]
+    },
+    {
+      "display": "Federico Fazio",
+      "detail": "Aug 2014",
+      "accept": [
+        "federico fazio",
+        "fazio"
+      ]
+    },
+    {
+      "display": "Benjamin Stambouli",
+      "detail": "Sep 2014",
+      "accept": [
+        "benjamin stambouli",
+        "stambouli",
+        "benji stambouli"
+      ]
+    },
+    {
+      "display": "DeAndre Yedlin",
+      "detail": "Jan 2015",
+      "accept": [
+        "deandre yedlin",
+        "yedlin"
+      ]
+    },
+    {
+      "display": "Dele Alli",
+      "detail": "Feb 2015",
+      "accept": [
+        "dele alli",
+        "dele",
+        "alli"
+      ]
+    },
+    {
+      "display": "Kieran Trippier",
+      "detail": "Jul 2015",
+      "accept": [
+        "kieran trippier",
+        "trippier"
+      ]
+    },
+    {
+      "display": "Kevin Wimmer",
+      "detail": "Jul 2015",
+      "accept": [
+        "kevin wimmer",
+        "wimmer"
+      ]
+    },
+    {
+      "display": "Toby Alderweireld",
+      "detail": "Jul 2015",
+      "accept": [
+        "toby alderweireld",
+        "alderweireld"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "supplied_by_nathan_31_dec_2026",
+    "verified": "Supplied by Nathan (Transfermarkt, PremierLeague.com, club announcements, LFCHistory). Spot-checked: Nuno Morais 2 PL apps 2004-05; Runarsson announced 21 Sep 2020; Stambouli 1 Sep 2014."
+  }
+}

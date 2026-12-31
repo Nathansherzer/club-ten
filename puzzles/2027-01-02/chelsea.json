@@ -1,0 +1,102 @@
+{
+  "date": "2027-01-02",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the first 10 permanent signings to join Chelsea during José Mourinho's first reign who made at least one Premier League appearance for the club",
+  "note": "Permanent transfers only · ranked by effective transfer date · same-day transfers ranked alphabetically by surname",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Alex",
+      "detail": "Jul 2004",
+      "accept": [
+        "alex",
+        "alex sandro"
+      ]
+    },
+    {
+      "display": "Petr Čech",
+      "detail": "Jul 2004",
+      "accept": [
+        "petr čech",
+        "petr cech",
+        "cech",
+        "čech"
+      ]
+    },
+    {
+      "display": "Paulo Ferreira",
+      "detail": "Jul 2004",
+      "accept": [
+        "paulo ferreira",
+        "ferreira"
+      ]
+    },
+    {
+      "display": "Arjen Robben",
+      "detail": "Jul 2004",
+      "accept": [
+        "arjen robben",
+        "robben"
+      ]
+    },
+    {
+      "display": "Mateja Kežman",
+      "detail": "Jul 2004",
+      "accept": [
+        "mateja kežman",
+        "mateja kezman",
+        "kezman",
+        "kežman"
+      ]
+    },
+    {
+      "display": "Didier Drogba",
+      "detail": "Jul 2004",
+      "accept": [
+        "didier drogba",
+        "drogba"
+      ]
+    },
+    {
+      "display": "Tiago Mendes",
+      "detail": "Jul 2004",
+      "accept": [
+        "tiago mendes",
+        "tiago",
+        "mendes"
+      ]
+    },
+    {
+      "display": "Ricardo Carvalho",
+      "detail": "Jul 2004",
+      "accept": [
+        "ricardo carvalho",
+        "carvalho"
+      ]
+    },
+    {
+      "display": "Nuno Morais",
+      "detail": "Aug 2004",
+      "accept": [
+        "nuno morais",
+        "morais"
+      ]
+    },
+    {
+      "display": "Jiří Jarošík",
+      "detail": "Jan 2005",
+      "accept": [
+        "jiří jarošík",
+        "jiri jarosik",
+        "jarosik",
+        "jarošík"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "supplied_by_nathan_31_dec_2026",
+    "verified": "Supplied by Nathan (Transfermarkt, PremierLeague.com, club announcements, LFCHistory). Spot-checked: Nuno Morais 2 PL apps 2004-05; Runarsson announced 21 Sep 2020; Stambouli 1 Sep 2014."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-02",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the first 10 permanent signings to join Arsenal during Mikel Arteta's reign who made at least one Premier League appearance for the club",
+  "note": "Permanent transfers only · ranked by effective transfer date · same-day transfers ranked alphabetically by surname",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Pablo Marí",
+      "detail": "Jul 2020",
+      "accept": [
+        "pablo marí",
+        "pablo mari",
+        "mari"
+      ]
+    },
+    {
+      "display": "Cédric Soares",
+      "detail": "Jul 2020",
+      "accept": [
+        "cédric soares",
+        "cedric soares",
+        "cedric",
+        "soares"
+      ]
+    },
+    {
+      "display": "Willian",
+      "detail": "Aug 2020",
+      "accept": [
+        "willian"
+      ]
+    },
+    {
+      "display": "Gabriel Magalhães",
+      "detail": "Sep 2020",
+      "accept": [
+        "gabriel magalhães",
+        "gabriel magalhaes",
+        "gabriel",
+        "magalhaes"
+      ]
+    },
+    {
+      "display": "Rúnar Alex Rúnarsson",
+      "detail": "Sep 2020",
+      "accept": [
+        "rúnar alex rúnarsson",
+        "runar alex runarsson",
+        "runar alex",
+        "alex runarsson",
+        "runarsson",
+        "alex runar",
+        "rúnar alex"
+      ]
+    },
+    {
+      "display": "Thomas Partey",
+      "detail": "Oct 2020",
+      "accept": [
+        "thomas partey",
+        "partey"
+      ]
+    },
+    {
+      "display": "Nuno Tavares",
+      "detail": "Jul 2021",
+      "accept": [
+        "nuno tavares",
+        "tavares"
+      ]
+    },
+    {
+      "display": "Albert Sambi Lokonga",
+      "detail": "Jul 2021",
+      "accept": [
+        "albert sambi lokonga",
+        "albert lokonga",
+        "sambi lokonga",
+        "sambi",
+        "lokonga"
+      ]
+    },
+    {
+      "display": "Ben White",
+      "detail": "Jul 2021",
+      "accept": [
+        "ben white",
+        "white"
+      ]
+    },
+    {
+      "display": "Martin Ødegaard",
+      "detail": "Aug 2021",
+      "accept": [
+        "martin ødegaard",
+        "martin odegaard",
+        "odegaard",
+        "ødegaard"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "supplied_by_nathan_31_dec_2026",
+    "verified": "Supplied by Nathan (Transfermarkt, PremierLeague.com, club announcements, LFCHistory). Spot-checked: Nuno Morais 2 PL apps 2004-05; Runarsson announced 21 Sep 2020; Stambouli 1 Sep 2014."
+  }
+}

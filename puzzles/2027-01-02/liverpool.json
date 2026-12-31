@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-02",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the first 10 permanent signings to join Liverpool during Jürgen Klopp's reign who made at least one Premier League appearance for the club",
+  "note": "Permanent transfers only · ranked by effective transfer date · same-day transfers ranked alphabetically by surname",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Marko Grujić",
+      "detail": "Jan 2016",
+      "accept": [
+        "marko grujić",
+        "marko grujic",
+        "grujic",
+        "grujić"
+      ]
+    },
+    {
+      "display": "Loris Karius",
+      "detail": "Jul 2016",
+      "accept": [
+        "loris karius",
+        "karius"
+      ]
+    },
+    {
+      "display": "Sadio Mané",
+      "detail": "Jul 2016",
+      "accept": [
+        "sadio mané",
+        "sadio mane",
+        "mane",
+        "mané"
+      ]
+    },
+    {
+      "display": "Joël Matip",
+      "detail": "Jul 2016",
+      "accept": [
+        "joël matip",
+        "joel matip",
+        "matip"
+      ]
+    },
+    {
+      "display": "Ragnar Klavan",
+      "detail": "Jul 2016",
+      "accept": [
+        "ragnar klavan",
+        "klavan"
+      ]
+    },
+    {
+      "display": "Georginio Wijnaldum",
+      "detail": "Jul 2016",
+      "accept": [
+        "georginio wijnaldum",
+        "wijnaldum",
+        "gini wijnaldum",
+        "gini"
+      ]
+    },
+    {
+      "display": "Mohamed Salah",
+      "detail": "Jul 2017",
+      "accept": [
+        "mohamed salah",
+        "salah",
+        "mo salah"
+      ]
+    },
+    {
+      "display": "Dominic Solanke",
+      "detail": "Jul 2017",
+      "accept": [
+        "dominic solanke",
+        "solanke"
+      ]
+    },
+    {
+      "display": "Andrew Robertson",
+      "detail": "Jul 2017",
+      "accept": [
+        "andrew robertson",
+        "robertson",
+        "andy robertson"
+      ]
+    },
+    {
+      "display": "Alex Oxlade-Chamberlain",
+      "detail": "Aug 2017",
+      "accept": [
+        "alex oxlade-chamberlain",
+        "oxlade-chamberlain",
+        "oxlade chamberlain",
+        "alex oxlade chamberlain",
+        "chamberlain",
+        "the ox",
+        "ox"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "supplied_by_nathan_31_dec_2026",
+    "verified": "Supplied by Nathan (Transfermarkt, PremierLeague.com, club announcements, LFCHistory). Spot-checked: Nuno Morais 2 PL apps 2004-05; Runarsson announced 21 Sep 2020; Stambouli 1 Sep 2014."
+  }
+}
