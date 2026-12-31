@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-04",
+  "club": "manchester-city",
+  "clubLabel": "Man City:",
+  "clubShort": "Man City",
+  "question": "name the 10 players who played alongside both Joe Hart and Phil Foden in the Premier League for Man City",
+  "note": "Premier League only · Must have appeared in the same match as each player for the club · The two featured players need not have played together · Ranked by combined matches alongside both (shown as with first + with second) · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "David Silva",
+      "detail": "210 matches (180 + 30)",
+      "accept": [
+        "david silva",
+        "silva"
+      ]
+    },
+    {
+      "display": "Yaya Touré",
+      "detail": "185 matches (184 + 1)",
+      "accept": [
+        "yaya touré",
+        "yaya toure",
+        "toure"
+      ]
+    },
+    {
+      "display": "Vincent Kompany",
+      "detail": "185 matches (178 + 7)",
+      "accept": [
+        "vincent kompany",
+        "kompany"
+      ]
+    },
+    {
+      "display": "Sergio Agüero",
+      "detail": "174 matches (139 + 35)",
+      "accept": [
+        "sergio agüero",
+        "sergio aguero",
+        "aguero",
+        "kun aguero"
+      ]
+    },
+    {
+      "display": "Kevin De Bruyne",
+      "detail": "157 matches (22 + 135)",
+      "accept": [
+        "kevin de bruyne",
+        "de bruyne",
+        "debruyne",
+        "kdb",
+        "bruyne"
+      ]
+    },
+    {
+      "display": "Fernandinho",
+      "detail": "148 matches (88 + 60)",
+      "accept": [
+        "fernandinho"
+      ]
+    },
+    {
+      "display": "Raheem Sterling",
+      "detail": "106 matches (29 + 77)",
+      "accept": [
+        "raheem sterling",
+        "sterling"
+      ]
+    },
+    {
+      "display": "Eliaquim Mangala",
+      "detail": "46 matches (45 + 1)",
+      "accept": [
+        "eliaquim mangala",
+        "mangala"
+      ]
+    },
+    {
+      "display": "Nicolás Otamendi",
+      "detail": "46 matches (27 + 19)",
+      "accept": [
+        "nicolás otamendi",
+        "nicolas otamendi",
+        "otamendi"
+      ]
+    },
+    {
+      "display": "Fabian Delph",
+      "detail": "23 matches (16 + 7)",
+      "accept": [
+        "fabian delph",
+        "delph"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_pending_push",
+    "verified": "Supplied by Nathan; recomputed 31 Dec 2026 from player_matches.csv (every appearance row counts). Order and names match the supplied lists. Equal combined totals (supplied order kept): Arsenal Flamini/Ramsey 88; Chelsea Courtois/Zouma 35; Man City Yaya/Kompany 185; Spurs Defoe/Kaboul 79."
+  }
+}

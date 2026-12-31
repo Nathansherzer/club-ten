@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-04",
+  "club": "chelsea",
+  "clubLabel": "Chelsea:",
+  "clubShort": "Chelsea",
+  "question": "name the 10 players who played alongside both Didier Drogba and Olivier Giroud in the Premier League for Chelsea",
+  "note": "Premier League only · Must have appeared in the same match as each player for the club · The two featured players need not have played together · Ranked by combined matches alongside both (shown as with first + with second) · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "César Azpilicueta",
+      "detail": "89 matches (23 + 66)",
+      "accept": [
+        "césar azpilicueta",
+        "cesar azpilicueta",
+        "azpilicueta",
+        "azpi"
+      ]
+    },
+    {
+      "display": "Willian",
+      "detail": "78 matches (28 + 50)",
+      "accept": [
+        "willian"
+      ]
+    },
+    {
+      "display": "Eden Hazard",
+      "detail": "67 matches (28 + 39)",
+      "accept": [
+        "eden hazard",
+        "hazard"
+      ]
+    },
+    {
+      "display": "David Luiz",
+      "detail": "52 matches (25 + 27)",
+      "accept": [
+        "david luiz",
+        "luiz"
+      ]
+    },
+    {
+      "display": "Gary Cahill",
+      "detail": "45 matches (34 + 11)",
+      "accept": [
+        "gary cahill",
+        "cahill"
+      ]
+    },
+    {
+      "display": "Cesc Fàbregas",
+      "detail": "38 matches (24 + 14)",
+      "accept": [
+        "cesc fàbregas",
+        "cesc fabregas",
+        "fabregas",
+        "cesc"
+      ]
+    },
+    {
+      "display": "Thibaut Courtois",
+      "detail": "35 matches (24 + 11)",
+      "accept": [
+        "thibaut courtois",
+        "courtois"
+      ]
+    },
+    {
+      "display": "Kurt Zouma",
+      "detail": "35 matches (12 + 23)",
+      "accept": [
+        "kurt zouma",
+        "zouma"
+      ]
+    },
+    {
+      "display": "Andreas Christensen",
+      "detail": "31 matches (1 + 30)",
+      "accept": [
+        "andreas christensen",
+        "christensen"
+      ]
+    },
+    {
+      "display": "Ruben Loftus-Cheek",
+      "detail": "24 matches (1 + 23)",
+      "accept": [
+        "ruben loftus-cheek",
+        "loftus-cheek",
+        "loftus cheek",
+        "ruben loftus cheek"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_pending_push",
+    "verified": "Supplied by Nathan; recomputed 31 Dec 2026 from player_matches.csv (every appearance row counts). Order and names match the supplied lists. Equal combined totals (supplied order kept): Arsenal Flamini/Ramsey 88; Chelsea Courtois/Zouma 35; Man City Yaya/Kompany 185; Spurs Defoe/Kaboul 79."
+  }
+}

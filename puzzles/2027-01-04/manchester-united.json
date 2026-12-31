@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-04",
+  "club": "manchester-united",
+  "clubLabel": "Man United:",
+  "clubShort": "Man United",
+  "question": "name the 10 players who played alongside both Paul Scholes and Marcus Rashford in the Premier League for Man United",
+  "note": "Premier League only · Must have appeared in the same match as each player for the club · The two featured players need not have played together · Ranked by combined matches alongside both (shown as with first + with second) · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "David de Gea",
+      "detail": "248 matches (23 + 225)",
+      "accept": [
+        "david de gea",
+        "de gea",
+        "degea",
+        "gea"
+      ]
+    },
+    {
+      "display": "Wayne Rooney",
+      "detail": "193 matches (168 + 25)",
+      "accept": [
+        "wayne rooney",
+        "rooney"
+      ]
+    },
+    {
+      "display": "Cristiano Ronaldo",
+      "detail": "163 matches (131 + 32)",
+      "accept": [
+        "cristiano ronaldo",
+        "ronaldo",
+        "cr7"
+      ]
+    },
+    {
+      "display": "Michael Carrick",
+      "detail": "152 matches (124 + 28)",
+      "accept": [
+        "michael carrick",
+        "carrick"
+      ]
+    },
+    {
+      "display": "Paul Pogba",
+      "detail": "136 matches (3 + 133)",
+      "accept": [
+        "paul pogba",
+        "pogba"
+      ]
+    },
+    {
+      "display": "Antonio Valencia",
+      "detail": "117 matches (55 + 62)",
+      "accept": [
+        "antonio valencia",
+        "valencia"
+      ]
+    },
+    {
+      "display": "Ashley Young",
+      "detail": "98 matches (18 + 80)",
+      "accept": [
+        "ashley young",
+        "young"
+      ]
+    },
+    {
+      "display": "Chris Smalling",
+      "detail": "92 matches (21 + 71)",
+      "accept": [
+        "chris smalling",
+        "smalling"
+      ]
+    },
+    {
+      "display": "Jonny Evans",
+      "detail": "87 matches (61 + 26)",
+      "accept": [
+        "jonny evans",
+        "johnny evans",
+        "evans"
+      ]
+    },
+    {
+      "display": "Phil Jones",
+      "detail": "68 matches (14 + 54)",
+      "accept": [
+        "phil jones",
+        "jones"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_pending_push",
+    "verified": "Supplied by Nathan; recomputed 31 Dec 2026 from player_matches.csv (every appearance row counts). Order and names match the supplied lists. Equal combined totals (supplied order kept): Arsenal Flamini/Ramsey 88; Chelsea Courtois/Zouma 35; Man City Yaya/Kompany 185; Spurs Defoe/Kaboul 79."
+  }
+}

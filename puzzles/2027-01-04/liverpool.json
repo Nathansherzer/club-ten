@@ -1,0 +1,107 @@
+{
+  "date": "2027-01-04",
+  "club": "liverpool",
+  "clubLabel": "Liverpool:",
+  "clubShort": "Liverpool",
+  "question": "name the 10 players who played alongside both Xabi Alonso and Luis Suárez in the Premier League for Liverpool",
+  "note": "Premier League only · Must have appeared in the same match as each player for the club · The two featured players need not have played together · Ranked by combined matches alongside both (shown as with first + with second) · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Steven Gerrard",
+      "detail": "198 matches (119 + 79)",
+      "accept": [
+        "steven gerrard",
+        "gerrard",
+        "steve gerrard"
+      ]
+    },
+    {
+      "display": "Jamie Carragher",
+      "detail": "188 matches (137 + 51)",
+      "accept": [
+        "jamie carragher",
+        "carragher",
+        "james carragher"
+      ]
+    },
+    {
+      "display": "Pepe Reina",
+      "detail": "180 matches (112 + 68)",
+      "accept": [
+        "pepe reina",
+        "reina",
+        "jose reina",
+        "josé reina"
+      ]
+    },
+    {
+      "display": "Daniel Agger",
+      "detail": "121 matches (48 + 73)",
+      "accept": [
+        "daniel agger",
+        "agger"
+      ]
+    },
+    {
+      "display": "Dirk Kuyt",
+      "detail": "120 matches (79 + 41)",
+      "accept": [
+        "dirk kuyt",
+        "kuijt",
+        "dirk kuijt",
+        "kuyt"
+      ]
+    },
+    {
+      "display": "Martin Škrtel",
+      "detail": "119 matches (24 + 95)",
+      "accept": [
+        "martin škrtel",
+        "martin skrtel",
+        "skrtel"
+      ]
+    },
+    {
+      "display": "Lucas Leiva",
+      "detail": "95 matches (27 + 68)",
+      "accept": [
+        "lucas leiva",
+        "leiva"
+      ]
+    },
+    {
+      "display": "Fábio Aurélio",
+      "detail": "49 matches (43 + 6)",
+      "accept": [
+        "fábio aurélio",
+        "fabio aurelio",
+        "aurelio"
+      ]
+    },
+    {
+      "display": "Craig Bellamy",
+      "detail": "44 matches (23 + 21)",
+      "accept": [
+        "craig bellamy",
+        "bellamy"
+      ]
+    },
+    {
+      "display": "David N'Gog",
+      "detail": "21 matches (14 + 7)",
+      "accept": [
+        "david n'gog",
+        "ngog",
+        "david ngog",
+        "n’gog",
+        "n'gog",
+        "david n’gog"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_pending_push",
+    "verified": "Supplied by Nathan; recomputed 31 Dec 2026 from player_matches.csv (every appearance row counts). Order and names match the supplied lists. Equal combined totals (supplied order kept): Arsenal Flamini/Ramsey 88; Chelsea Courtois/Zouma 35; Man City Yaya/Kompany 185; Spurs Defoe/Kaboul 79."
+  }
+}

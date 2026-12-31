@@ -1,0 +1,103 @@
+{
+  "date": "2027-01-04",
+  "club": "arsenal",
+  "clubLabel": "Arsenal:",
+  "clubShort": "Arsenal",
+  "question": "name the 10 players who played alongside both Thierry Henry and Alexis Sánchez in the Premier League for Arsenal",
+  "note": "Premier League only · Must have appeared in the same match as each player for the club · The two featured players need not have played together · Ranked by combined matches alongside both (shown as with first + with second) · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Laurent Koscielny",
+      "detail": "104 matches (4 + 100)",
+      "accept": [
+        "laurent koscielny",
+        "koscielny"
+      ]
+    },
+    {
+      "display": "Mathieu Flamini",
+      "detail": "88 matches (57 + 31)",
+      "accept": [
+        "mathieu flamini",
+        "flamini"
+      ]
+    },
+    {
+      "display": "Aaron Ramsey",
+      "detail": "88 matches (3 + 85)",
+      "accept": [
+        "aaron ramsey",
+        "ramsey"
+      ]
+    },
+    {
+      "display": "Francis Coquelin",
+      "detail": "83 matches (1 + 82)",
+      "accept": [
+        "francis coquelin",
+        "coquelin"
+      ]
+    },
+    {
+      "display": "Theo Walcott",
+      "detail": "75 matches (12 + 63)",
+      "accept": [
+        "theo walcott",
+        "walcott"
+      ]
+    },
+    {
+      "display": "Alex Oxlade-Chamberlain",
+      "detail": "70 matches (4 + 66)",
+      "accept": [
+        "alex oxlade-chamberlain",
+        "oxlade-chamberlain",
+        "oxlade chamberlain",
+        "chamberlain",
+        "the ox",
+        "alex oxlade chamberlain"
+      ]
+    },
+    {
+      "display": "Per Mertesacker",
+      "detail": "57 matches (4 + 53)",
+      "accept": [
+        "per mertesacker",
+        "mertesacker"
+      ]
+    },
+    {
+      "display": "Tomáš Rosický",
+      "detail": "30 matches (18 + 12)",
+      "accept": [
+        "tomáš rosický",
+        "tomas rosicky",
+        "rosicky",
+        "tomas rosický"
+      ]
+    },
+    {
+      "display": "Wojciech Szczęsny",
+      "detail": "20 matches (4 + 16)",
+      "accept": [
+        "wojciech szczęsny",
+        "wojciech szczesny",
+        "szczesny",
+        "wojtek szczesny"
+      ]
+    },
+    {
+      "display": "Mikel Arteta",
+      "detail": "17 matches (3 + 14)",
+      "accept": [
+        "mikel arteta",
+        "arteta"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_pending_push",
+    "verified": "Supplied by Nathan; recomputed 31 Dec 2026 from player_matches.csv (every appearance row counts). Order and names match the supplied lists. Equal combined totals (supplied order kept): Arsenal Flamini/Ramsey 88; Chelsea Courtois/Zouma 35; Man City Yaya/Kompany 185; Spurs Defoe/Kaboul 79."
+  }
+}

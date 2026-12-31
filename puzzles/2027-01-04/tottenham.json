@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-04",
+  "club": "tottenham",
+  "clubLabel": "Spurs:",
+  "clubShort": "Spurs",
+  "question": "name the 10 players who played alongside both Luka Modrić and Christian Eriksen in the Premier League for Spurs",
+  "note": "Premier League only · Must have appeared in the same match as each player for the club · The two featured players need not have played together · Ranked by combined matches alongside both (shown as with first + with second) · Through the end of 2025/26",
+  "placeholder": "Type a player's name…",
+  "answers": [
+    {
+      "display": "Danny Rose",
+      "detail": "148 matches (16 + 132)",
+      "accept": [
+        "danny rose",
+        "rose",
+        "daniel rose",
+        "dan rose"
+      ]
+    },
+    {
+      "display": "Kyle Walker",
+      "detail": "129 matches (37 + 92)",
+      "accept": [
+        "kyle walker",
+        "walker"
+      ]
+    },
+    {
+      "display": "Aaron Lennon",
+      "detail": "116 matches (91 + 25)",
+      "accept": [
+        "aaron lennon",
+        "lennon"
+      ]
+    },
+    {
+      "display": "Michael Dawson",
+      "detail": "81 matches (61 + 20)",
+      "accept": [
+        "michael dawson",
+        "dawson"
+      ]
+    },
+    {
+      "display": "Jermain Defoe",
+      "detail": "79 matches (72 + 7)",
+      "accept": [
+        "jermain defoe",
+        "defoe"
+      ]
+    },
+    {
+      "display": "Younès Kaboul",
+      "detail": "79 matches (59 + 20)",
+      "accept": [
+        "younès kaboul",
+        "younes kaboul",
+        "kaboul"
+      ]
+    },
+    {
+      "display": "Emmanuel Adebayor",
+      "detail": "61 matches (32 + 29)",
+      "accept": [
+        "emmanuel adebayor",
+        "adebayor"
+      ]
+    },
+    {
+      "display": "Sandro",
+      "detail": "46 matches (39 + 7)",
+      "accept": [
+        "sandro",
+        "sandro ramirez",
+        "sandro raniere"
+      ]
+    },
+    {
+      "display": "Brad Friedel",
+      "detail": "37 matches (36 + 1)",
+      "accept": [
+        "brad friedel",
+        "friedel"
+      ]
+    },
+    {
+      "display": "Kyle Naughton",
+      "detail": "22 matches (1 + 21)",
+      "accept": [
+        "kyle naughton",
+        "naughton"
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "approved_by_nathan_pending_push",
+    "verified": "Supplied by Nathan; recomputed 31 Dec 2026 from player_matches.csv (every appearance row counts). Order and names match the supplied lists. Equal combined totals (supplied order kept): Arsenal Flamini/Ramsey 88; Chelsea Courtois/Zouma 35; Man City Yaya/Kompany 185; Spurs Defoe/Kaboul 79."
+  }
+}
